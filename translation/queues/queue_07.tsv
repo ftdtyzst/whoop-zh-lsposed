@@ -1,0 +1,140 @@
+1286	drag_to_reorder_exercise_cd	drag to reorder exercise
+225	Drawer.Logout	Logout
+226	Drawer.Settings	Settings
+1287	drawer_create_team	Create Team
+1288	drawer_whoop_labs	Digital WHOOP Labs
+1289	dropdown_arrow	Dropdown Arrow
+1290	dropdown_menu	Dropdown menu
+1291	duration	duration
+1292	edit_biomarkers_changes_saved_description	Your biomarker changes have been saved successfully.
+1293	edit_biomarkers_changes_saved_title	Changes Saved
+1294	edit_email_body_text	This will change the account email you use to sign in with WHOOP and where you receive notifications.
+1295	edit_email_error_title	UNABLE TO UPDATE EMAIL
+1296	edit_email_existing_error_title	Email address not available
+1298	edit_email_subtitle	Edit Email
+1300	edit_email_title	EDIT EMAIL
+1301	edit_message	edit message
+1302	edit_profile_picture	Edit Profile Picture
+1304	education_content_description	Education
+1306	education_error_launching_podcast	Unable to open %1$s
+1310	education_three_dot_menu_content_desc	Open menu
+1311	elevated	elevated
+1313	enable	ENABLE
+1314	enable_location_permissions	Enable location permissions
+1315	enable_location_services	Enable Location Services
+1316	end_nap	End Nap
+1317	end_set	End Set
+1318	end_sleep	End Sleep
+1319	end_workout	End Workout
+1320	endpoint_button_error_label	"COULDN'T ADD"
+1322	english	English
+1323	ensure_your_whoop_in_range	Ensure your WHOOP is in range and discoverable.
+1324	enter_invite_code	Enter Invite Code
+1325	equipment	Equipment
+1326	erase_strap_data_failure	Failed to erase device data
+1327	erase_strap_data_positive_button	Erase
+1328	erase_strap_data_success	Device data erased successfully
+1329	erase_strap_data_without_time_message	This will permanently erase all of the data your WHOOP has collected.
+1330	error	Error
+1331	error_a11y_label	Error: invalid
+1333	error_enabling_location_services	Error enabling Location Services. Please enable Location and try again
+1337	error_journal_unavailable	Journal unavailable
+1339	error_modal_default_title	Unable to process payment
+1345	error_strap_not_connected	Strap not connected
+1347	exact_time_subtitle	Wake up at a specific time.
+1348	exercise_details	EXERCISE DETAILS
+1349	exercise_tile_add_set	ADD SET
+1350	exercise_tile_reps	REPS
+1351	exercise_tile_time	TIME (m:ss)
+1352	exercise_tile_weight_kg	WEIGHT (kg)
+1353	exercise_tile_weight_lbs	WEIGHT (lbs)
+1355	exercises_tab	EXERCISES
+1356	exo_controls_cc_disabled_description	Enable subtitles
+1357	exo_controls_cc_enabled_description	Disable subtitles
+1358	exo_controls_custom_playback_speed	%1$.2fx
+36	exo_controls_fastforward_by_amount_description[one]	Fast forward %d second
+37	exo_controls_fastforward_by_amount_description[other]	Fast forward %d seconds
+1359	exo_controls_fastforward_description	Fast forward
+1360	exo_controls_fullscreen_enter_description	Enter fullscreen
+1361	exo_controls_fullscreen_exit_description	Exit fullscreen
+1362	exo_controls_hide	Hide player controls
+1364	exo_controls_overflow_hide_description	Hide additional settings
+1365	exo_controls_overflow_show_description	Show additional settings
+1366	exo_controls_pause_description	Pause
+1367	exo_controls_play_description	Play
+1368	exo_controls_playback_speed	Speed
+13	exo_controls_playback_speeds[3]	Normal
+16	exo_controls_playback_speeds[6]	2x
+1369	exo_controls_previous_description	Previous
+1370	exo_controls_repeat_all_description	Current mode: Repeat all. Toggle repeat mode.
+1371	exo_controls_repeat_off_description	Current mode: Repeat none. Toggle repeat mode.
+1372	exo_controls_repeat_one_description	Current mode: Repeat one. Toggle repeat mode.
+38	exo_controls_rewind_by_amount_description[one]	Rewind %d second
+39	exo_controls_rewind_by_amount_description[other]	Rewind %d seconds
+1373	exo_controls_rewind_description	Rewind
+1374	exo_controls_seek_bar_description	Playback progress
+1376	exo_controls_show	Show player controls
+1377	exo_controls_shuffle_off_description	Enable shuffle mode
+1378	exo_controls_shuffle_on_description	Disable shuffle mode
+1381	exo_controls_vr_description	VR mode
+1382	exo_download_completed	Download completed
+1383	exo_download_description	Download
+1384	exo_download_downloading	Downloading
+1385	exo_download_failed	Download failed
+1386	exo_download_notification_channel_name	Downloads
+1387	exo_download_paused	Downloads paused
+1388	exo_download_paused_for_network	Downloads waiting for network
+1389	exo_download_paused_for_wifi	Downloads waiting for WiFi
+1390	exo_download_removing	Removing downloads
+1392	exo_track_bitrate	%1$.2f Mbps
+1393	exo_track_mono	Mono
+1394	exo_track_resolution	%1$d × %2$d
+1395	exo_track_role_alternate	Alternate
+1396	exo_track_role_closed_captions	CC
+1397	exo_track_role_commentary	Commentary
+1398	exo_track_role_supplementary	Supplementary
+1399	exo_track_selection_auto	Auto
+1401	exo_track_selection_title_audio	Audio
+1402	exo_track_selection_title_text	Text
+1404	exo_track_stereo	Stereo
+1405	exo_track_surround	Surround sound
+1406	exo_track_surround_5_point_1	5.1 surround sound
+1407	exo_track_surround_7_point_1	7.1 surround sound
+1408	exo_track_unknown	Unknown
+1409	exo_track_unknown_name	Unknown (%1$s)
+1410	expand_cd	expand
+1414	exporting_logs	Collecting diagnostic data…
+1415	exposed_dropdown_menu_content_description	Show dropdown menu
+1416	external_storage_permission_description	Files and media permissions are required to upload image. Please allow WHOOP to access to your photos
+1418	fab_add_to_journal	ADD TO MY JOURNAL
+1419	fab_complete_journal	COMPLETE YOUR JOURNAL
+1420	fab_create_whoop_live	CREATE WHOOP LIVE
+1421	fab_my_journal	MY JOURNAL
+1422	fab_start_activity	START ACTIVITY
+1423	fab_transformation_scrim_behavior	com.google.android.material.transformation.FabTransformationScrimBehavior
+1424	fab_transformation_sheet_behavior	com.google.android.material.transformation.FabTransformationSheetBehavior
+1425	fab_workout_library	STRENGTH TRAINER
+1426	fahrenheit	F
+1427	failed_to_accept	Failed to accept all invites
+1428	failed_to_decline	Failed to decline all invites
+1429	fallback_menu_item_copy_link	Copy link
+1430	fallback_menu_item_open_in_browser	Open in browser
+1431	fallback_menu_item_share_link	Share link
+1432	fallback_vow_blood_oxygen_edit	Blood oxygen levels measure how much oxygen your red blood cells are carrying. This metric indicates how well your lungs, heart, and circulatory system are working.
+1433	fallback_vow_hrv_edit	Heart rate variability (HRV), the variance in time between heartbeats, is an indicator of how well your body can perform and adapt to its environment.
+1434	fallback_vow_resp_rate_edit	Respiratory rate (RR), the amount of breaths you take per minute while at rest, is a general indicator of cardiovascular fitness.
+1435	fallback_vow_rhr_edit	Resting heart rate (RHR), the number of times your heart beats per minute when at rest, is an indicator of cardiovascular health.
+1436	fallback_vow_skin_temp_edit	Skin temperature, the temperature of the surface of your body, indicates how your body is regulating heat and varies day-to-day, unlike your core body temperature.
+1437	fcm_fallback_notification_channel_label	Miscellaneous
+1438	feature_flag_settings	Feature Flag Settings
+227	Feet.ShortLabel	ft
+1440	fertility_card_info_icon_content_description	Fertility card info
+1441	file_viewer_unsupported_file_type	Unsupported file type
+1442	filters	FILTERS
+1443	filters_tab_title_equipment	EQUIPMENT
+1444	filters_tab_title_movement	MOVEMENT
+1445	filters_tab_title_muscles	MUSCLES
+1449	firmware_update_available	Firmware Update Available
+1451	firmware_update_notification_message_complete	Firmware Update Completed
+1452	firmware_update_notification_message_failed	Firmware Update Failed
+1453	firmware_update_notification_message_in_progress	In progress…

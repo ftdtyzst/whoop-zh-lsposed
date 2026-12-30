@@ -1,0 +1,140 @@
+376	abc_action_bar_home_description	Navigate home
+377	abc_action_bar_up_description	Navigate up
+378	abc_action_menu_overflow_description	More options
+379	abc_action_mode_done	Done
+380	abc_activity_chooser_view_see_all	See all
+381	abc_activitychooserview_choose_application	Choose an app
+382	abc_capital_off	OFF
+383	abc_capital_on	ON
+384	abc_menu_alt_shortcut_label	Alt+
+385	abc_menu_ctrl_shortcut_label	Ctrl+
+386	abc_menu_delete_shortcut_label	delete
+387	abc_menu_enter_shortcut_label	enter
+388	abc_menu_function_shortcut_label	Function+
+389	abc_menu_meta_shortcut_label	Meta+
+390	abc_menu_shift_shortcut_label	Shift+
+391	abc_menu_space_shortcut_label	space
+392	abc_menu_sym_shortcut_label	Sym+
+393	abc_prepend_shortcut_label	Menu+
+394	abc_search_hint	Search…
+395	abc_searchview_description_clear	Clear query
+396	abc_searchview_description_query	Search query
+397	abc_searchview_description_search	Search
+398	abc_searchview_description_submit	Submit query
+399	abc_searchview_description_voice	Voice search
+400	abc_shareactionprovider_share_with	Share with
+401	abc_shareactionprovider_share_with_application	Share with %s
+402	abc_toolbar_collapse_description	Collapse
+403	about	about
+404	acc_add_key_statistic	Add key statistic
+405	acc_back_button_description	Back
+406	acc_bottom_tile_alert	Alert notification
+407	acc_calendar_nav_next_month	Next Month
+408	acc_calendar_nav_previous_month	Previous Month
+409	acc_community_tile	Community Tile
+410	acc_date_pill_completed	Completed
+411	acc_date_pill_in_progress	In progress
+412	acc_date_pill_open_calendar	Open calendar
+413	acc_delete	Delete
+414	acc_drag_to_reorder	Drag to reorder
+415	acc_edit_profile	Edit Profile
+416	acc_fab_add_activity	Add Activity
+417	acc_fab_journal	Journal
+419	acc_fab_whoop_live	Whoop Live
+420	acc_graph_plane_button_left	Previous Graph
+421	acc_graph_plane_button_right	Next Graph
+422	acc_graph_plane_button_zoom	Zoom Graph
+423	acc_health_tile	Health Tile
+424	acc_home_tile	Home Tile
+425	acc_hr_zones_row	Heart rate zones
+426	acc_member_level_profile_badge	User profile badge
+427	acc_menu_tile	Menu Tile
+428	acc_profile_locked_icon	Profile locked icon
+429	acc_qa_comment_overflow	Reply overflow menu options
+430	acc_rating_picker_option	Rate %1$d of %2$d
+431	acc_recommended_target_badge	WHOOP Coach
+432	acc_strap_indicator_status_charging	strap charging and WHOOP data up-to-date
+433	acc_strap_indicator_status_charging_data_catching_up	strap charging and WHOOP data catching up
+434	acc_strap_indicator_status_disconnected	strap disconnected
+435	acc_strap_indicator_status_low	strap battery low and WHOOP data catching up
+436	acc_strap_indicator_status_low_data_caught_up	strap battery low and WHOOP data up-to-date
+437	acc_strap_indicator_status_ready	WHOOP connected and WHOOP data up-to-date
+438	acc_strap_indicator_status_ready_data_catching_up	WHOOP connected and WHOOP data catching up
+439	acc_strap_indicator_whoop_server_maintenance	Whoop Server Maintenance
+440	acc_strap_off_body	WHOOP strap off-body
+441	acc_target_card_edit	Edit target
+442	achievement_icon_content_description	Achievement Icon
+443	achievements	Achievements
+445	action_cancel	Cancel
+446	action_close	Close
+447	action_confirm	Confirm
+449	action_continue	Continue
+450	action_decline	Decline
+451	action_default_name	Default Name
+453	action_do_this_later	Do this later
+454	action_got_it	Got it
+455	action_help	Help
+456	action_learn_more	Learn More
+457	action_lets_go	"Let's Go"
+458	action_next	Next
+459	action_no	No
+461	action_okay	OK
+464	action_yes	Yes
+465	activation_back_to_login	BACK TO LOGIN
+466	activation_back_to_sign_in	BACK TO SIGN IN
+467	activation_birthday_label	BIRTHDAY
+468	activation_button_connected	CONNECTED
+469	activation_button_loading	LOADING…
+470	activation_button_processing	PROCESSING…
+471	activation_button_retry	RETRY
+472	activation_check_your_inbox_description	"If the email doesn't appear, check other folders such as junk, spam, or social."
+473	activation_check_your_inbox_subtitle	"We've sent a link to **%1$s**"
+474	activation_check_your_inbox_title	Check Your Inbox
+475	activation_email_format_error	Email is invalid.
+476	activation_email_in_use_dialog_message	The email address has already been taken. Enter another email address or sign in if this is yours
+477	activation_email_in_use_dialog_title	EMAIL IN USE
+478	activation_email_taken	Email is already in use.
+479	activation_enter_email_label	EMAIL ADDRESS
+480	activation_enter_email_subtitle	Log in or create an account.
+481	activation_enter_password_label	PASSWORD
+482	activation_enter_password_subtitle	Enter the password linked to this email to continue: **%1$s**
+483	activation_enter_password_title	Enter Your Password
+484	activation_enter_your_email_subtitle	Get started by entering your email. If you already have an account, use the same email to login.
+485	activation_enter_your_email_title	Enter Your Email
+486	activation_error_fetching_term_details	Failed to load
+487	activation_error_title	SOMETHING WENT WRONG
+488	activation_expand	Expand
+489	activation_forgot_password	FORGOT PASSWORD?
+490	activation_forgot_password_button	RESET PASSWORD
+491	activation_forgot_password_label	EMAIL
+492	activation_forgot_password_subtitle	Enter your email address you signed up with to receive a reset link.
+493	activation_forgot_password_title	Forgot Your Password?
+494	activation_gender_baseline	Physiological Baseline:
+495	activation_gender_baseline_edit	edit
+496	activation_generic_error_description	Something went wrong. Please try again later.
+497	activation_go_back_content_description	Go Back
+498	activation_help_center_content_description	Navigate to help center
+499	activation_incorrect_email_or_password	Invalid or expired password, try again or reset your password
+500	activation_log_in	LOG IN
+501	activation_membership_services_button	VISIT SUPPORT HUB
+502	activation_membership_services_error_title	Something Went Wrong
+503	activation_network_error_description	Network issue. Please check your connection.
+505	activation_no_email_app_error	No email app found
+507	activation_open_email	OPEN EMAIL
+508	activation_open_email_chooser_title	Open Email
+509	activation_password_alert	Password too short, it must be at least %1$d characters
+510	activation_password_attempt_exceeded_title	Login is disabled, try again in 15 minutes
+511	activation_password_compliance_subtitle	Update your password to help us keep your account safe & ensure it meets our latest security standards.
+512	activation_password_compliance_title	Reset your Password
+513	activation_password_policy_error	Password does not meet security requirements.
+514	activation_password_reused_error	Password must not match any of your last 5 passwords.
+515	activation_refer_a_friend_title	Refer A Friend
+516	activation_retry	Retry
+517	activation_try_again	TRY AGAIN
+518	activation_username_error	Must be 15 characters or less with no special characters.
+519	activation_username_taken_error	Username taken.
+520	activation_welcome_screen_device_required	A WHOOP Device Is Required
+521	activation_welcome_screen_get_started	GET STARTED
+522	activation_welcome_screen_i_do_not_have_a_whoop_device	I DO NOT HAVE A WHOOP DEVICE
+523	activation_welcome_screen_i_have_a_whoop_device	I HAVE A WHOOP DEVICE
+525	activities	Activities

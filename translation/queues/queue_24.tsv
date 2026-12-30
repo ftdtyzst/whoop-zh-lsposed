@@ -1,0 +1,140 @@
+4381	stripe_paymentsheet_bacs_mandate_title	Confirm your Direct Debit details
+4382	stripe_paymentsheet_bacs_modify_details_button_label	Modify details
+4383	stripe_paymentsheet_bacs_notice_default_payer	Stripe
+4384	stripe_paymentsheet_bacs_notice_mandate	"Additionally, you will receive two days advance notice via email of any amount to be debited under this instruction. Payments will show as '%s' on your bank statement."
+4385	stripe_paymentsheet_bacs_protection_mandate	Your payments are protected by the %s.
+4386	stripe_paymentsheet_bacs_support_address_format	%1$s<br>%2$s<br><a href=%3$s>%4$s</a>
+4387	stripe_paymentsheet_bacs_support_default_address_line_one	Stripe, 7th Floor The Bower Warehouse
+4388	stripe_paymentsheet_bacs_support_default_address_line_two	207–211 Old St, London EC1V 9NR
+4390	stripe_paymentsheet_bank_account_details_cannot_be_changed	Bank account details cannot be changed.
+4393	stripe_paymentsheet_bank_payment_promo_for_payment	Get %s back when you pay by bank. <a href="https://link.com/promotion-terms">See&#160;terms</a>
+4394	stripe_paymentsheet_bank_payment_promo_for_setup	Get %s back when you pay for the first time with your bank. <a href="https://link.com/promotion-terms">See&#160;terms</a>
+4395	stripe_paymentsheet_bank_payment_promo_ineligible	No %s promo
+4396	stripe_paymentsheet_card_details_cannot_be_changed	Card details cannot be changed.
+4397	stripe_paymentsheet_card_mandate	By providing your card information, you allow %s to charge your card for future payments in accordance with their terms.
+4398	stripe_paymentsheet_card_mandate_signup_toggle_off	By continuing, you agree to save your information for future purchases with %s.
+4399	stripe_paymentsheet_card_mandate_signup_toggle_on	"By continuing, you agree to save your information for future purchases with %s and <link>Link</link>. You also agree to Link's <terms>Terms</terms> and <privacy>Privacy</privacy>."
+4400	stripe_paymentsheet_card_mandate_signup_toggle_on_v2	By continuing, you agree to save your information for future purchases with %s and <link>Link</link> (see <terms>Terms</terms> and <privacy>Privacy</privacy>).
+4401	stripe_paymentsheet_card_mandate_signup_toggle_on_v3	By continuing, you agree to save your information for future purchases with %s and <link>Link</link> according to Link <terms>terms</terms> and <privacy>privacy</privacy>.
+4402	stripe_paymentsheet_card_mandate_signup_toggle_on_v3_branded	By continuing, you agree to save your information for future purchases with %1$s and <link>%2$s</link> according to %2$s <terms>terms</terms> and <privacy>privacy</privacy>.
+4403	stripe_paymentsheet_card_updates_failed_error_message	Card was not updated. Please try again.
+4404	stripe_paymentsheet_choose_payment_method	Choose a payment method
+4407	stripe_paymentsheet_confirm_your_cvc	Confirm your CVC
+4410	stripe_paymentsheet_invalid_deferred_intent_usage	"The payment method on the intent doesn't match the one provided in the createIntentCallback. When using deferred intent creation, ensure you're either creating a new intent with the correct payment method or updating an existing intent with the new payment method ID."
+4411	stripe_paymentsheet_manage_bank_account	Manage US bank account
+4412	stripe_paymentsheet_manage_card	Manage card
+4413	stripe_paymentsheet_manage_cards	Manage cards
+4414	stripe_paymentsheet_manage_international_bank_account	Manage bank account
+4415	stripe_paymentsheet_manage_payment_method	Manage payment method
+4416	stripe_paymentsheet_manage_payment_methods	Manage payment methods
+4417	stripe_paymentsheet_manage_sepa_debit	Manage SEPA debit
+4418	stripe_paymentsheet_manage_your_payment_methods	Manage your payment methods
+4419	stripe_paymentsheet_microdeposit	Stripe will deposit $0.01 to your account in 1-2 business days. Then you’ll get an email with instructions to complete payment to %s.
+4420	stripe_paymentsheet_modify_pm	Edit %s
+4421	stripe_paymentsheet_new_card	New card
+4422	stripe_paymentsheet_new_pm	New payment method
+4423	stripe_paymentsheet_only_card_brand_can_be_changed	Only card brand can be changed.
+4424	stripe_paymentsheet_or_pay_using	Or pay using
+4425	stripe_paymentsheet_or_pay_with_card	Or pay with a card
+4426	stripe_paymentsheet_or_use	Or use
+4427	stripe_paymentsheet_or_use_a_card	Or use a card
+4428	stripe_paymentsheet_pay_button_label	Pay
+4429	stripe_paymentsheet_pay_using	Pay using
+4430	stripe_paymentsheet_pay_with_bank_title	Pay with your bank account in just a few steps.
+4431	stripe_paymentsheet_payment_method_affirm	Affirm
+4432	stripe_paymentsheet_payment_method_afterpay	Afterpay
+4433	stripe_paymentsheet_payment_method_alipay	Alipay
+4434	stripe_paymentsheet_payment_method_alma	Alma
+4435	stripe_paymentsheet_payment_method_amazon_pay	Amazon Pay
+4436	stripe_paymentsheet_payment_method_au_becs_debit	AU BECS Direct Debit
+4437	stripe_paymentsheet_payment_method_bacs_debit	Bacs Direct Debit
+4438	stripe_paymentsheet_payment_method_bancontact	Bancontact
+4439	stripe_paymentsheet_payment_method_billie	Billie
+4440	stripe_paymentsheet_payment_method_blik	BLIK
+4441	stripe_paymentsheet_payment_method_boleto	Boleto
+4442	stripe_paymentsheet_payment_method_card	Card
+4443	stripe_paymentsheet_payment_method_cashapp	Cash App Pay
+4444	stripe_paymentsheet_payment_method_clearpay	Clearpay
+4445	stripe_paymentsheet_payment_method_crypto	Crypto
+4446	stripe_paymentsheet_payment_method_eps	EPS
+4448	stripe_paymentsheet_payment_method_grabpay	GrabPay
+4449	stripe_paymentsheet_payment_method_ideal	iDEAL | Wero
+4452	stripe_paymentsheet_payment_method_klarna	Klarna
+4453	stripe_paymentsheet_payment_method_konbini	Konbini
+4454	stripe_paymentsheet_payment_method_mobile_pay	MobilePay
+4455	stripe_paymentsheet_payment_method_multibanco	Multibanco
+4456	stripe_paymentsheet_payment_method_oxxo	OXXO
+4457	stripe_paymentsheet_payment_method_p24	Przelewy24
+4458	stripe_paymentsheet_payment_method_pay_by_bank	Pay by Bank
+4459	stripe_paymentsheet_payment_method_paynow	PayNow
+4460	stripe_paymentsheet_payment_method_paypal	PayPal
+4461	stripe_paymentsheet_payment_method_paypay	PayPay
+4462	stripe_paymentsheet_payment_method_promptpay	PromptPay
+4463	stripe_paymentsheet_payment_method_revolut_pay	Revolut Pay
+4464	stripe_paymentsheet_payment_method_satispay	Satispay
+4465	stripe_paymentsheet_payment_method_sepa_debit	SEPA Debit
+4466	stripe_paymentsheet_payment_method_sunbit	Sunbit
+4467	stripe_paymentsheet_payment_method_swish	Swish
+4468	stripe_paymentsheet_payment_method_twint	TWINT
+4469	stripe_paymentsheet_payment_method_us_bank_account	US bank account
+4470	stripe_paymentsheet_payment_method_wechat	WeChat Pay
+4471	stripe_paymentsheet_payment_method_wero	Wero
+4472	stripe_paymentsheet_payment_method_zip	Zip
+4474	stripe_paymentsheet_remove_bank_account_question_title	Remove bank account?
+4475	stripe_paymentsheet_remove_bank_account_title	Remove bank account
+4476	stripe_paymentsheet_remove_card	Remove card
+4477	stripe_paymentsheet_remove_card_title	Remove card?
+4478	stripe_paymentsheet_remove_partial_description	This payment method will be removed but will remain available for %s subscriptions.
+4479	stripe_paymentsheet_remove_pm	Remove %s
+4480	stripe_paymentsheet_remove_pm_title	Remove payment method
+4482	stripe_paymentsheet_save_a_new_payment_method	Save a new payment method
+4483	stripe_paymentsheet_save_bank_title	Save your bank account in just a few steps.
+4484	stripe_paymentsheet_save_for_future_payments	Save for future payments
+4485	stripe_paymentsheet_save_this_card_with_merchant_name	Save this card for future %s payments
+4487	stripe_paymentsheet_saved_card	Saved card
+4488	stripe_paymentsheet_select_card	Select card
+4489	stripe_paymentsheet_select_payment_method	Select payment method
+4490	stripe_paymentsheet_select_your_payment_method	Select your payment method
+4491	stripe_paymentsheet_sepa_debit_details_cannot_be_changed	SEPA debit details cannot be changed.
+4492	stripe_paymentsheet_set_default_payment_method_failed_error_message	Default payment method was not changed. Please try again.
+4493	stripe_paymentsheet_test_mode_indicator	TEST
+4494	stripe_paymentsheet_total_amount	Total: %s
+4495	stripe_paymentsheet_unknown_details_cannot_be_changed	Payment method details cannot be changed.
+4496	stripe_paymentsheet_update_card_brand_failed_error_message	Card brand was not updated. Please try again.
+4497	stripe_paynow_confirm_payment	Confirm the payment in your bank or payment app within %s to complete the purchase.
+4498	stripe_paypal_mandate	By confirming your payment with PayPal, you allow %s to charge your PayPal account for future payments in accordance with their terms.
+4499	stripe_pm_set_as_default	Set as default payment method
+4501	stripe_price_free	Free
+4502	stripe_processing_error	There was an error processing your card -- try again in a few seconds
+4505	stripe_remove_bank_account_ending_in	Remove bank account ending in %s
+4506	stripe_removed	Removed %s
+4507	stripe_request_error	Something went wrong. Request ID: %1$s
+4508	stripe_revolut_mandate	By confirming your payment with RevolutPay, you allow %s to charge your RevolutPay account for future payments in accordance with their terms.
+4509	stripe_satispay_mandate	By continuing, you authorize %1$s to automatically debit your Satispay Balance on a recurring basis in accordance with your purchase or subscription plan.
+4510	stripe_save_for_future_payments_with_merchant_name	Save for future %s payments
+4511	stripe_save_payment_details_to_merchant_name	Save payment details to %s for future purchases
+4512	stripe_scan_card	Scan card
+4513	stripe_scanned_card_pill_clear_content_description	Clear scanned card
+4516	stripe_sepa_mandate	By providing your payment information and confirming this payment, you authorise (A) %s and Stripe, our payment service provider, to send instructions to your bank to debit your account and (B) your bank to debit your account in accordance with those instructions. As part of your rights, you are entitled to a refund from your bank under the terms and conditions of your agreement with your bank. A refund must be claimed within 8 weeks starting from the date on which your account was debited. Your rights are explained in a statement that you can obtain from your bank. You agree to receive notifications for future debits up to 2 days before they occur.
+4519	stripe_shop_pay_button_description	Shop Pay button
+4520	stripe_show_menu	Show menu
+4521	stripe_sign_out_link	Sign out of Link
+4522	stripe_sign_out_with_brand	Sign out of %s
+4523	stripe_sign_up	Join Link
+4524	stripe_sign_up_header	Secure 1⁠-⁠click checkout
+4525	stripe_sign_up_message	Pay faster at %s and thousands of businesses.
+4526	stripe_sign_up_terms	By joining Link, you agree to the <terms>Terms</terms> and <privacy>Privacy Policy</privacy>.
+4527	stripe_sign_up_terms_alternative	By providing your email, you agree to create a Link account and save your payment info to Link, according to the <terms>Link Terms</terms> and <privacy>Privacy Policy</privacy>.
+4528	stripe_sign_up_terms_alternative_branded	By providing your email, you agree to create a %1$s account and save your payment info to %1$s, according to the <terms>%1$s Terms</terms> and <privacy>Privacy Policy</privacy>.
+4529	stripe_sign_up_terms_alternative_with_phone_number	By providing your phone number, you agree to create a Link account and save your payment info to Link, according to the <terms>Link Terms</terms> and <privacy>Privacy Policy</privacy>.
+4530	stripe_sign_up_terms_alternative_with_phone_number_branded	By providing your phone number, you agree to create a %1$s account and save your payment info to %1$s, according to the <terms>%1$s Terms</terms> and <privacy>Privacy Policy</privacy>.
+4531	stripe_sign_up_terms_branded	By joining %1$s, you agree to the <terms>Terms</terms> and <privacy>Privacy Policy</privacy>.
+4532	stripe_sign_up_terms_default_opt_in	By providing phone number and email, you agree to create a Link account subject to the Link <terms>Terms</terms> and <privacy>Privacy Policy</privacy>.
+4533	stripe_sign_up_terms_default_opt_in_branded	By providing phone number and email, you agree to create a %1$s account subject to the %1$s <terms>Terms</terms> and <privacy>Privacy Policy</privacy>.
+4534	stripe_signup_deactivated_account_message	Your account has been deactivated
+4536	stripe_successful_transaction_description	Transaction complete
+4537	stripe_tap_to_add_card_added_title	Card added
+4538	stripe_tap_to_add_card_button_label	Tap to add
+4539	stripe_tap_to_add_card_declined_error_title	Card declined
+4540	stripe_tap_to_add_card_default_error_action	Try tapping your card again
+4541	stripe_tap_to_add_card_not_supported_error_title	Card not supported

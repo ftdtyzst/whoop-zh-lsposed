@@ -1,0 +1,140 @@
+2667	overview_gauge_sleep_performance	"SLEEP\nPERFORMANCE"
+2669	overview_process_now_message	"Process your Sleep now to calculate Recovery. \n\n Or, get more rest and WHOOP will automatically extend your Sleep."
+2670	pace	pace
+2672	pair_your_whoop_4_0	Pair your WHOOP 4.0
+2673	pairing_connected_button_scooter_trial	Start Free Trial
+2674	pairing_connected_message_scooter_trial	WHOOP detects an upcycled Strap
+102	pairing_connected_title_scooter_trial[one]	Join with %1$d month free
+103	pairing_connected_title_scooter_trial[other]	Join with %1$d months free
+2676	pairing_help	Pairing Help
+2677	password_toggle_content_description	Show password
+2678	patents	Patents
+2680	path_password_eye	M12,4.5C7,4.5 2.73,7.61 1,12c1.73,4.39 6,7.5 11,7.5s9.27,-3.11 11,-7.5c-1.73,-4.39 -6,-7.5 -11,-7.5zM12,17c-2.76,0 -5,-2.24 -5,-5s2.24,-5 5,-5 5,2.24 5,5 -2.24,5 -5,5zM12,9c-1.66,0 -3,1.34 -3,3s1.34,3 3,3 3,-1.34 3,-3 -1.34,-3 -3,-3z
+2681	path_password_eye_mask_strike_through	M2,4.27 L19.73,22 L22.27,19.46 L4.54,1.73 L4.54,1 L23,1 L23,23 L1,23 L1,4.27 Z
+2682	path_password_eye_mask_visible	M2,4.27 L2,4.27 L4.54,1.73 L4.54,1.73 L4.54,1 L23,1 L23,23 L1,23 L1,4.27 Z
+2683	path_password_strike_through	M3.27,4.27 L19.74,20.74
+2684	payments_card_cvv_error	Invalid credit card CVV
+2686	payments_card_expiration_error	Invalid expiration date
+2687	payments_card_expiration_placeholder	MM/YY
+2688	payments_card_number	CARD NUMBER
+2689	payments_card_number_error	Invalid credit card number
+2691	payments_card_zip_error	Invalid ZIP code
+2692	payments_current_card	USE %1$s ENDING IN %2$s
+2693	payments_cvv	CVV
+2696	payments_expiration_date	EXPIRATION DATE
+2697	payments_method_management_set_default_error_description	Something went wrong, please resubmit
+2699	payments_method_management_set_default_loading_title	Processing…
+2700	payments_method_management_set_default_success_title	Payment added
+2702	payments_safety	Your payment information will be stored securely.
+2703	payments_save_error_help_text	Please resubmit your information
+2705	payments_saved_help_text	Payment information has been updated.
+2706	payments_saving	SAVING…
+2707	payments_screen_title	PAYMENT METHOD
+2708	payments_temporary_hold	There will be a temporary $1 hold while we verify the card.
+2709	payments_update_card	UPDATE PAYMENT METHOD
+2710	payments_zip_code	ZIP CODE
+2711	peak	Peak
+2712	peak_strain	Peak Strain
+2713	pending_invites	Pending Invites
+2714	pending_invites_label	%1$d pending invites
+2718	perform	Perform
+2719	permission_rationale_cancel_toast	Feature cannot work without required permissions.
+2720	permission_rationale_message_format	This feature requires the following permissions to function correctly: %1$s. Please grant these permissions to proceed.
+2721	permission_rationale_request_again_button	Request Again
+2722	permission_required_title	Permissions Required
+2723	permission_settings_cancel_toast	Feature disabled. Please grant permissions in settings.
+2724	permission_settings_message_format	The following required permissions were permanently denied: %1$s. You need to grant them in app settings to use this feature.
+2725	permissionx_access_background_location	Background location
+2726	permissionx_body_sensor_background	Background body sensors
+2727	permissionx_manage_external_storage	All files access
+2728	permissionx_post_notification	Notifications
+2729	permissionx_request_install_packages	Install unknown apps
+2730	permissionx_system_alert_window	Display over other apps
+2731	permissionx_write_settings	Modify system settings
+2732	personal_records_mini_arch_navigate_to_exercise_details	Navigate to exercise details
+2733	personal_records_mini_arch_show_more	SHOW MORE
+2734	pillar_gauge_content_description_help	more information
+2740	play_video	Play Video
+2741	please_enable_location	Device scan cannot proceed without Location turned on; please enable Location and try again
+2742	portuguese	Portuguese (Portugal)
+2743	positive_covid19_test	I recently tested positive for covid-19
+2744	possible_shepherd_high_hr_title	Possible Atrial Fibrillation - High Heart Rate
+2745	possible_shepherd_title	Possible Atrial Fibrillation
+2746	post	Post
+2747	post_a_question	Post a question
+2748	post_a_reply	Post a reply
+2749	post_error_message	! Post failed. Tap to try again.
+2750	post_something	Post something
+2751	post_successful	"  Post successful"
+2752	posting_to	Posting to
+271	Pounds.ShortLabel	lbs
+2754	pre_session_gps_permission_prompt_body	Enable location tracking for richer activity maps and route-based insights that help you train smarter.
+2755	pre_session_gps_permission_prompt_enable	ENABLE LOCATION
+2756	pre_session_gps_permission_prompt_maybe_later	MAYBE LATER
+2757	pre_session_gps_permission_prompt_title	Get More from Every Route
+2758	pre_session_status_bluetooth_off_body	Turn on bluetooth to reconnect.
+2759	pre_session_status_bluetooth_off_title	Bluetooth is off
+2760	pre_session_status_device_disconnected_body	Ensure your device is connected to your phone to proceed.
+2761	pre_session_status_device_disconnected_title	Device disconnected
+2762	pre_session_status_off_body_body	Put on your WHOOP to track your heart rate during this activity.
+2763	pre_session_status_off_body_title	Device is Off Body
+2764	pre_session_widget_gps_label	GPS
+2765	pre_session_widget_select_activity_content_description	Selected Activity
+2767	preferences_license_summary	License details for open source software
+2768	pregnancy_cd_share_feedback	SHARE FEEDBACK
+2770	pregnancy_coaching_title	PREGNANCY INSIGHTS
+2771	pregnancy_due_date_resubmit_button	RESUBMIT
+2772	pregnancy_due_date_resubmit_title	Please try submitting your due date again
+2773	pregnancy_due_date_save_progress	SAVING DUE DATE
+2779	preview_tag	PREVIEW
+2781	privacy	Privacy
+2783	privacy_consent_community	COMMUNITY
+2784	privacy_consent_data_is_not_shared	Your data is not shared with your organization
+2785	privacy_consent_deactivation	DEACTIVATION
+2786	privacy_consent_delete_account	DELETE WHOOP ACCOUNT
+2788	privacy_consent_enterprise_program_settings_title	ENTERPRISE PROGRAM SETTINGS
+2790	privacy_consent_friends_team_invitation	APPEAR IN COMMUNITY SEARCH
+2791	privacy_consent_friends_team_invitation_description	Let other members find you when searching for friends on WHOOP.
+2793	privacy_consent_general_retry_title	If this issue persists, please contact WHOOP Membership Services
+2794	privacy_consent_learn_more	To learn more about how your data is collected, stored, and used, please refer to our %s.
+2795	privacy_consent_mutual_community_sharing_description	"When you add or accept a community member, you'll both see each other's data."
+2796	privacy_consent_mutual_community_sharing_title	MUTUAL SHARING
+2797	privacy_consent_privacy_policy	Privacy Policy
+2799	privacy_consent_recommendations	PERSONALIZED RECOMMENDATIONS
+2800	privacy_consent_recommendations_description	Allow personalized product recommendations based on your WHOOP data.
+2801	privacy_consent_recommendations_title	PRODUCT RECOMMENDATIONS
+2802	privacy_consent_team_invitation	RECEIVE TEAM INVITATION
+2803	privacy_consent_team_invitation_description	Allow other members to invite you to community teams.
+2804	privacy_consent_title	PRIVACY
+2807	processing_order_support_text	Please wait a moment.
+2808	processing_order_title	Your order is being processed
+272	Profile.Load.Error.Message	Failed to load Profile Information. Check your network connection and try again.
+273	Profile.Title	Profile Information
+274	Profile_AgeGate_Error_Message	Failed to load Minimum Age Information. Check your network connection and try again.
+2811	profile_avatar_content_description	Profile avatar
+2812	profile_avatar_delete_photo	Delete Photo
+2813	profile_avatar_edit_title	Edit Profile Photo
+2816	profile_avatar_select_library	Select from Library
+2818	profile_avatar_take_photo	Take Photo
+2819	profile_avatar_unable_to_upload	UNABLE TO UPLOAD
+2820	profile_avatar_upload	Upload
+2821	profile_avatar_upload_error_message	There was a problem uploading your profile image.
+2822	profile_avatar_upload_success	Photo updated successfully!
+2823	profile_avatar_uploading	Uploading your photo...
+2824	profile_avatar_uploading_profile_image	UPLOADING PROFILE IMAGE…
+2825	profile_avatar_zoom_and_move_photo	Zoom and move photo to save your section.
+2826	profile_baseline_female	Female Baseline
+2827	profile_baseline_male	Male Baseline
+2828	profile_baseline_prefer_not_to_specify	Prefer Not To Specify
+2829	profile_bottom_sheet_icon_content_description	Profile Bottom Sheet Icon
+2833	profile_discard_changes_discard	DISCARD
+2834	profile_discard_changes_message	You have unsaved changes to your profile. Are you sure you want to go back?
+2835	profile_discard_changes_title	Discard changes?
+2836	profile_edit_avatar_button	Edit profile photo
+2838	profile_edit_city_invalid_characters	City can only contain letters, spaces, hyphens, and apostrophes
+2839	profile_edit_city_label	City
+2840	profile_edit_city_too_long	City must be less than 50 characters
+2841	profile_edit_city_too_short	City is too short
+2843	profile_edit_email_cannot_be_used	This email cannot be used. Please try a different email.
+2844	profile_edit_email_invalid	Please enter a valid email address
+2845	profile_edit_email_label	Email

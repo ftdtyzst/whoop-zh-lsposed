@@ -1,0 +1,140 @@
+3424	sleep_coach_sleep_need_radio_perform_selected	85% of my Sleep Need - Perform
+3425	sleep_coach_sleep_need_radio_weekly_plan	%1$s%% - Weekly Goal
+3426	sleep_coach_sleep_planner	Sleep Planner
+3427	sleep_coach_sleep_planner_alarm_toggle_tooltip_description	Sleep Planner can wake you with silent vibration alarms.
+3428	sleep_coach_sleep_planner_bed_time_suggestion_tooltip_description	Sleep Planer will recommend a bedtime based on your sleep need, sleep goal, and wake time.
+3429	sleep_coach_sleep_planner_button_tooltip_description	Sleep Planner identifies the ideal amount of sleep your body needs for peak performance based on your activity.
+3430	sleep_coach_sleep_planner_check_out	Check out sleep planner
+3431	sleep_coach_sleep_planner_onboarding_screen_one_description_sleep_coach_calculates	Sleep Planner calculates sleep need based on your unique physiology, daily strain, naps, and sleep debt for personalized insights.
+3432	sleep_coach_sleep_planner_onboarding_screen_two_description_sleep_bed_and_wake_time	Sleep Planner offers bed and wake time suggestions based on your unique physiology.
+3278	sleep_coach_SleepCoach_Mode_Alarm_GetBy	Get By Mode
+3279	sleep_coach_SleepCoach_Mode_Alarm_Peak	Peak Mode
+3280	sleep_coach_SleepCoach_Mode_Alarm_Perform	Perform Mode
+3281	sleep_coach_SleepCoach_Mode_Alarm_WeeklyPlan	Weekly Plan Mode
+3282	sleep_coach_SleepCoach_Mode_OptimizeSleep	Optimize Sleep
+3434	sleep_coach_smart_alarm_saving_description	Keep your WHOOP near your phone while the alarm saves.
+3435	sleep_coach_smart_alarm_set	Your alarm is set.
+3436	sleep_coach_smart_alarm_set_exact_time	Alarm Set! Your WHOOP will wake you up at %1$s.
+3437	sleep_coach_smart_alarm_set_sleep_goal	Alarm set! Your WHOOP will wake you up between %1$s and %2$s.
+3438	sleep_coach_smart_alarm_sleep_planner_save_gen3_description	Your Sleep Planner settings have been saved.
+3442	sleep_coach_strap_not_connected_description	Please connect your WHOOP and try again.
+3445	sleep_coach_time_in_bed	Time in Bed
+3446	sleep_coach_time_in_bed_formatted	time in bed
+3447	sleep_coach_time_in_bed_value_formatted	(to %1$s)
+3449	sleep_coach_tomorrow_i_want_to	Tomorrow I want to
+3451	sleep_coach_turn_off_alarm_error_description	Your alarm is still on. Please try again.
+3453	sleep_coach_turn_off_alarm_error_title	Failed
+3455	sleep_coach_turn_off_all_modal_body	Turning off your alarm will also disable your schedule.
+3456	sleep_coach_turn_off_all_modal_positive_button	Turn Off Both
+3457	sleep_coach_turn_off_all_modal_title	Turn off alarm and schedule?
+3458	sleep_coach_turn_off_schedule_modal_body	Turning off your schedule will keep your alarm on.
+3459	sleep_coach_turn_off_schedule_modal_positive_button	Turn Off Schedule
+3460	sleep_coach_turn_off_schedule_modal_title	Turn off schedule?
+3461	sleep_coach_turning_off	Turning Off…
+3462	sleep_coach_turning_off_error_occurred_description	Could not turn off schedule. Please try again.
+3463	sleep_coach_turning_off_error_occurred_description_already_triggered	Your alarm has already gone off today. To make changes to your alarm schedule, please visit Sleep Planner.
+3464	sleep_coach_turning_on	Turning On…
+3465	sleep_coach_turning_on_error_occurred_description	Could not turn on schedule. Please try again.
+3466	sleep_coach_voice_of_whoop	Voice of WHOOP
+3467	sleep_coach_vow_error_body	Could not connect to Whoop
+3468	sleep_coach_wake_time	"Your\nWake Time"
+3469	sleep_coach_wake_time_scheduling	Wake time Scheduling
+3470	sleep_coach_whoop_four_required	"whoop 4.0 \nrequired"
+3471	sleep_data_required	Sleep data required
+3474	sleep_gauge_hours_of_sleep	HOURS OF SLEEP
+3475	sleep_gauge_sleep_need	SLEEP NEEDED
+3477	sleep_goal_subtitle	"Wake up once you’ve hit your \nsleep goal."
+3479	sleep_is_processing	Sleep is processing
+3480	sleep_legend_label	Sleep Performance 70%+
+3482	sleep_need_push_notification_off_body_additional_text	Wear your WHOOP to bed to ensure your sleep is tracked.
+3490	sleep_need_radio_weekly_plan_selected	%1$s%% Of my sleep need - weekly goal
+3491	sleep_need_radio_weekly_plan_selected_no_percent	%1$s Hours of sleep - Weekly goal
+3493	sleep_needed_vow_blood_oxygen_edit	"Blood oxygen levels measure how much oxygen your red blood cells are carrying. This metric indicates how well your lungs, heart, and circulatory system are working. \n\nWHOOP measures your blood oxygen levels during sleep. Please wear your WHOOP to bed each night in order to see updated metrics in Health Monitor. If your sleep does not auto-detect, manually log your sleep activity to view your health metrics."
+3494	sleep_needed_vow_hrv_edit	"Heart rate variability (HRV), the variance in time between heartbeats, is an indicator of how well your body can perform and adapt to its environment. \n\nWHOOP measures your HRV during sleep. Please wear your WHOOP to bed each night in order to see updated metrics in Health Monitor. If your sleep does not auto-detect, manually log your sleep activity to view your health metrics."
+3495	sleep_needed_vow_resp_rate_edit	"Respiratory rate (RR), the amount of breaths you take per minute while at rest, is a general indicator of cardiovascular fitness. \n\nWHOOP measures respiratory rate during your sleep. Please wear your WHOOP to bed each night in order to see updated metrics in Health Monitor. If your sleep does not auto-detect, manually log your sleep activity to view your health metrics."
+3496	sleep_needed_vow_rhr_edit	"Resting heart rate (RHR), the number of times your heart beats per minute when at rest, is an indicator of cardiovascular health. \n\nWHOOP measures your resting heart rate during sleep. Please wear your WHOOP to bed each night in order to see updated metrics in Health Monitor. If your sleep does not auto-detect, manually log your sleep activity to view your health metrics."
+3497	sleep_needed_vow_skin_temp_edit	"Skin temperature, the temperature of the outermost surface of your body, indicates how your body is regulating heat and varies day-to-day, unlike your core body temperature. \n\nWHOOP measures your skin temperature during sleep. Please wear your WHOOP to bed each night in order to see updated metrics in Health Monitor. If your sleep does not auto-detect, manually log your sleep activity to view your health metrics."
+3498	sleep_not_found	Sleep not found
+3499	sleep_performance	"Sleep\nPerformance"
+3500	sleep_performance_oneline	Sleep Performance
+3503	sleep_planner_button_tooltip_description	Sleep Planner identifies the ideal amount of sleep your body needs for peak performance .
+3505	sleep_processing_vow_blood_oxygen_edit	"Blood oxygen levels measure how much oxygen your red blood cells are carrying. This metric indicates how well your lungs, heart, and circulatory system are working. \n\nYour blood oxygen reading is currently processing."
+3506	sleep_processing_vow_hrv_edit	"Heart rate variability (HRV), the variance in time between heartbeats, is an indicator of how well your body can perform and adapt to its environment. \n\nYour HRV reading is currently processing."
+3507	sleep_processing_vow_resp_rate_edit	"Respiratory rate (RR), the amount of breaths you take per minute while at rest, is a general indicator of cardiovascular fitness. \n\nYour RR reading is currently processing and will be available soon."
+3508	sleep_processing_vow_rhr_edit	"Resting heart rate (RHR), the number of times your heart beats per minute when at rest, is an indicator of cardiovascular health. \n\nYour RHR reading is currently processing."
+3509	sleep_processing_vow_skin_temp_edit	"Skin temperature, the temperature of the outermost surface of your body, indicates how your body is regulating heat and varies day-to-day, unlike your core body temperature. \n\nYour skin temperature reading is currently processing."
+285	SleepCoach.Mode.Alarm.GetBy	70% OF MY SLEEP NEED
+286	SleepCoach.Mode.Alarm.Peak	100% OF MY SLEEP NEED
+287	SleepCoach.Mode.Alarm.Perform	85% OF MY SLEEP NEED
+288	SleepCoach.Mode.Alarm.WeeklyPlan	My Weekly Plan
+289	SleepCoach.Mode.Alarm.WeeklyPlanV2	Weekly Plan
+290	SleepCoach.Mode.OptimizeSleep	Improve My Sleep
+291	SleepCoach.Now	Now
+3510	sms_setup_completed_button	TEXT WHOOP
+3512	sms_setup_completed_checkbox_1	I agree to receive automated text messages from WHOOP, including verification codes, reminders, and coaching. Msg frequency varies. Msg and data rates may apply. Text STOP to cancel, HELP for help.
+3513	sms_setup_completed_checkbox_2	I agree to let WHOOP text me 24/7 with personalized insights and coaching. WHOOP may pause texts when I’m sleeping or in a workout.
+3514	sms_setup_completed_draft_message	Hello 👋
+3515	sms_setup_completed_subtitle	You can text WHOOP anytime and receive coaching and updates via text.
+3516	sms_setup_completed_subtitle_v2	To continue, please review and agree to the text message terms below.
+3517	sms_setup_completed_title	"You're opted in to WHOOP messages"
+3518	sms_setup_completed_title_v2	Terms of Service
+3523	sms_setup_enter_code_subtitle	A code was sent to %1$s, please enter it below to complete SMS setup.
+3528	sms_setup_input_subtitle	We will send you a verification code using your phone number.
+3529	sms_setup_input_terms_checkbox	By checking this box, you agree to receive automated text messages from WHOOP, including verification codes (OTP) and informational coaching messages related to your goals. Message frequency varies. Msg & data rates may apply. Consent is not a condition of purchase. Text STOP to cancel, HELP for help.
+3531	sms_setup_intro_benefit_1_v2	Text questions anytime and get coaching personalized to you
+3532	sms_setup_intro_benefit_2_v2	Get proactive check-ins in the morning, after a workout, and before bed
+3533	sms_setup_intro_benefit_3_v2	Log behaviors in Journal or add an activity
+3534	sms_setup_intro_benefit_4_v2	Schedule reminders for anything, from daily vitamins to a doctor’s appointment
+3535	sms_setup_intro_button	OPT-IN
+3537	sms_setup_intro_callout	To receive automated text messages, review our Messaging Terms and Privacy Policy below and click Opt-In to provide your mobile number. Message and data rates may apply.
+3538	sms_setup_intro_subtitle	Stay connected to your goals with smart nudges, insights, and support from WHOOP.
+3539	sms_setup_intro_terms	MESSAGING TERMS
+3541	sms_setup_intro_title	Stay Connected to Your Goals
+3542	sms_setup_intro_title_v2	Setup WHOOP Over Text
+3543	sms_setup_terms_callout	By opting in to receive messages from WHOOP, you agree to the following terms.
+3544	sms_setup_terms_customer_care	Customer Care
+3545	sms_setup_terms_customer_care_help	Reply HELP for automated support via text.
+3546	sms_setup_terms_customer_care_support	"For additional support, contact WHOOP Membership Services:\n\n• [support@whoop.com](mailto:support@whoop.com)\n\n• [support.whoop.com](https://support.whoop.com)"
+3547	sms_setup_terms_intro	WHOOP Messaging provides personalized coaching messages, performance insights, reminders, check-ins, and more. Messages are designed to support your goals, encourage habit formation, and extend your coaching experience beyond the WHOOP app. You can text WHOOP anytime as well.
+3548	sms_setup_terms_message_data_rates	Message & Data Rates
+3549	sms_setup_terms_message_data_rates_body	Message and data rates may apply. Charges depend on your mobile carrier and plan.
+3550	sms_setup_terms_message_frequency	Message Frequency
+3551	sms_setup_terms_message_frequency_body	Message frequency will vary based on engagement, and coaching needs. You may receive recurring messages, including periodic check-ins, updates on your latest metrics, and more - all based on your goals.
+3552	sms_setup_terms_opt_out	Opt-Out Instructions
+3553	sms_setup_terms_opt_out_body	You can opt out at any time by replying **STOP** to any message. After opting out, you will no longer receive messaging communications unless you opt back in.
+3555	sms_setup_terms_privacy_body	"WHOOP will not share your personal information with third parties or affiliates for marketing or promotional purposes. No mobile information will be shared with third parties/affiliates for marketing/promotional purposes. All the above categories exclude text messaging originator opt-in data and consent; this information will not be shared with any third parties. Information sharing to subcontractors in support services, such as customer service, is permitted.\n\nYour information will be handled in accordance with the [WHOOP Privacy Policy](https://whoop.com/privacy)."
+3556	sms_setup_terms_privacy_footer	By enrolling in WHOOP Messaging, you confirm that you are the authorized user of the mobile number provided and agree to these terms.
+3557	sms_setup_terms_terms_of_use	Terms of Use
+3558	sms_setup_terms_terms_of_use_body	"WHOOP Messaging is provided as a convenience to support your WHOOP membership experience. Messages are informational and educational in nature and are not intended to provide medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional regarding any medical condition or health-related decisions.\n\nMembers may not misuse, abuse, interfere with, or attempt to disrupt the messaging service, including by sending inappropriate, unlawful, or excessive responses. WHOOP reserves the right to limit or terminate messaging access in cases of misuse.\n\nFor full details, please review the [WHOOP Terms of Use](https://www.whoop.com/termsofuse)."
+3559	sms_setup_terms_title	WHOOP Messaging Terms of Service
+3560	sms_setup_toolbar_title	SETUP TEXT MESSAGING
+3563	something_went_wrong_description	"We had an issue performing this \n action. Please try again in a few \n minutes."
+3564	sort_by	Sort by
+3565	sort_comments_by	Sort comments by …
+3567	spanish	Spanish (Latin America)
+3568	spo2	SpO2
+3572	start_activity_location_services	LOCATION SERVICES (GPS)
+3573	start_activity_settings_title	ACTIVITY SETTINGS
+3575	start_set	start set
+3577	start_workout	START WORKOUT
+3578	state_empty	Empty
+3582	stealth_mode_body_comp_description	This setting hides your Weight and Body Composition metrics from the Home tab.
+3583	stealth_mode_body_comp_title	HIDE WEIGHT & LEAN BODY MASS
+3584	stealth_mode_card_title	YOUR DATA IS HIDDEN
+3586	stealth_mode_description	This setting hides your Recovery, Sleep Performance, and other metrics from the Home tab. This prevents negative expectations on days when you need to perform. Data may be visible elsewhere in the app.
+3590	stealth_mode_healthspan_description	This setting hides your WHOOP Age and Pace of Aging scores. You will not receive any notifications related to Healthspan or be able to access the Healthspan page.
+3591	stealth_mode_healthspan_title	HIDE HEALTHSPAN
+3593	stealth_mode_title	HIDE METRICS
+3594	stealth_mode_toggle_title	HIDE RECOVERY & SLEEP
+3598	strain_coach	Strain Coach
+3599	strain_coach_controller_message_error	"We're sorry, but something went wrong with getting your Optimal Strain. Please check back later."
+3600	strain_coach_message_above_optimal_strain	**You’ve reached your optimal level of Strain for the day. Build additional Strain to overreach for fitness gains.**
+3601	strain_coach_message_no_recovery	**A Recovery is required to recommend optimal Strain build.**
+3602	strain_coach_message_strain_pending	**Your optimal Strain for today is being calculated.**
+3603	strain_coach_strain_graph_strain_pending_text1	Your optimal strain is
+3604	strain_coach_strain_graph_strain_pending_title	STRAIN PENDING
+3605	strain_coaching_message_below_optimal_strain	"Based on your %1$s Recovery, build an additional %2$s Strain to reach your \n**optimal Day Strain of %3$s.**"
+3606	strain_coaching_message_server_error	"**We're sorry, but something went wrong with getting your Optimal Strain. Please check back later.**"
+3608	strain_legend_label	Day Strain 10.0+
+3609	strain_target	Strain Target
+3610	strain_target_locked	You need 4 days of data to generate a Strain Target.

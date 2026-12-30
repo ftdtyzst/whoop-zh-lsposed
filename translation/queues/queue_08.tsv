@@ -1,0 +1,140 @@
+1455	firmware_update_success_notification_body	You’re all set. Your firmware is now updated to the latest version from WHOOP.
+1456	firmware_update_success_notification_title	Firmware Update Successful
+1457	firmware_update_to_unlock	FIRMWARE: UPDATE TO UNLOCK
+1458	firmware_update_unsuccess_notification_body	Troubleshoot by chatting with WHOOP to complete the update.
+1459	firmware_update_unsuccess_notification_title	Firmware: Update Unsuccessful
+1460	firmware_update_unsuccess_retry_notification_body	Make sure your app is open and device is close by while you try updating again.
+1447	firmwareUpdateService_updating	Updating
+1448	firmwareUpdateService_updating_your_whoop_firmware	Updating your Whoop firmware
+1461	founding_member_badge	Founding member badge
+1462	free_trial_cancellation_end_trial_button	END FREE TRIAL
+1463	free_trial_cancellation_end_trial_title	Free Trial
+1464	free_trial_cancellation_next_billing_date	Your trial ends on: %1$s.
+1465	french	French
+1467	fw_update_charge_strap	20% Battery required to update firmware
+1468	ga_trackingId	UA-64891632-11
+1473	german	German
+1474	get_by	Get By
+1475	get_ready_for_haptics_alarm_description	Set personalized alarms on your new WHOOP bbased on your daily performance goals and get gently woken up with vibration.
+1476	get_ready_for_haptics_alarm_title	"Get ready for \nhaptic alarms"
+1477	get_ready_for_haptics_okay_button	Okay
+1478	get_template_error_subtitle	Unable to load workout. Please try again later.
+1479	get_templates_error_subtitle	Unable to access your workouts. Please try again later.
+1480	getting_started	Getting started
+1482	gift_hub_icon_content_description	Gift Hub Icon
+1483	gift_hub_item_description	Gift a new member or buy a shop gift card
+1484	gift_hub_item_description_experiment	Gift health with memberships, labs, and gift cards
+1485	gift_hub_item_title	Gift a Membership
+1486	gift_hub_item_title_experiment	GIFT WHOOP
+1487	gift_whoop	Gift Whoop
+1488	gift_whoop_current_member	Gift a Current Member
+1489	gift_whoop_current_member_description	Gift a current member an extension
+1490	gift_whoop_description	Buy for a friend and get 1 month free
+1491	gift_whoop_free_band_description	For a limited time, get 1 month free plus an extra band when you gift a WHOOP membership.
+1492	gift_whoop_free_band_label	"Get 1 month &\nfree band"
+1493	gift_whoop_new_member	Gift a New Member
+1494	gift_whoop_new_member_description	Give a new member the gift of WHOOP
+1495	glance_error_layout_text	Check the exact error using adb logcat, searching for GlanceAppWidget
+1496	glance_error_layout_text_v2	"Can't show content"
+1497	glance_error_layout_title	Glance App Widget Error
+1498	go_back	Go back
+1499	go_back_one_day	Go back one day
+1500	go_forward	Go forward
+1501	go_forward_one_day	Go forward one day
+1502	google_api_key	AIzaSyBt_X3rch20NEx7BWtwO28A5eIt8S_-vok
+1503	google_app_id	1:951052378843:android:cfb555c304b4b1be
+1505	google_storage_bucket	whoop-android-ceca5.appspot.com
+1506	gpay_logo_description	Google Pay
+1507	green_recovery_streak	Green Recovery
+1508	harvard_bluetooth_img_descr	Bluetooth Strap Icon
+1509	harvard_required	WHOOP 4.0 required
+1510	harvard_strap_img_content_descr	WHOOP strap
+1511	health_connect_content	"Sync all of your activities, body measurements, sleep, nutrition, and more with Health Connect to personalize and enhance your experience.\n\nYou can choose which data WHOOP has access to in Health Connect at any time."
+1512	health_connect_content_info	Enabling Health Connect also lets you to sync with apps not directly integrated with WHOOP, such as Google Fit and Peloton.
+1513	health_connect_content_info_sub_title	SYNC WITH OTHER APPS
+1514	health_connect_sub_title	Health Connect
+1515	health_connect_sync	Set up
+1516	health_monitor	Health Monitor
+1517	health_monitor_caps	HEALTH MONITOR
+1518	health_monitor_title	"HEALTH\nMONITOR"
+1519	health_report_error_message	Your Health Report could not be loaded. Please try again later
+1520	health_report_title	Health Report
+1521	health_tab_background_screening	BACKGROUND SCREENING
+1522	health_tab_card_header_title	Heart Screener
+1523	health_tab_data_behind	Data behind
+1524	health_tab_entrypoint_background_screener	Background Screener
+1525	health_tab_entrypoint_title_not_detected	AFib not Detected
+1526	health_tab_entrypoint_title_possible_detected	Possible AFib Detected
+1529	health_tab_labrador_report	ECG REPORT
+1530	health_tab_last_labrador_report	LAST ECG REPORT
+1531	health_tab_loading_error	A NETWORK CONNECTION IS REQUIRED
+1534	health_tab_screen_title	HEALTH
+1535	health_tab_shepherd_detected_labrador_detected	Both your ECG and Background Screening have detected AFib in the last day. Share your report with your doctor and take another ECG if you feel symptoms like dizziness or shortness of breath.
+1536	health_tab_shepherd_detected_labrador_not_detected	Your Background Screening detected possible AFib in the last day, likely overnight. AFib is sporadic, which is likely why your new ECG did not detect AFib at the time of your reading. You’ll receive a notification in a few hours to take another ECG.
+1537	health_tab_shepherd_not_detected_labrador_detected	Your most recent ECG report shows signs of AFib, however Background Screening did not detect this. AFib can be intermittent since heart rhythm can change throughout the day, so it may be helpful to take another ECG later today. Share your report with your doctor and take another ECG if you feel symptoms like dizziness or shortness of breath.
+1538	health_tab_shepherd_onboarding_cta_title	Enable Irregular Heart Rhythm Notifications
+1539	health_tab_take_new_labrador_cta_title	TAKE AN ECG
+1541	healthconnect_landing_connect_button	Set Up
+1542	healthconnect_landing_connected_connect_button	Manage Access
+1543	healthconnect_landing_first_description	"WHOOP integrates with Health Connect to sync your Recovery, Strain, and Sleep metrics for a more personalized and enhanced experience.\n\nShare health and nutrition data from Health Connect to help WHOOP research and develop new features."
+1544	healthconnect_landing_learn_more	LEARN MORE
+1545	healthconnect_landing_second_description	Health Connect enables you to sync with apps that are not directly integrated with WHOOP. Set up Health Connect to sync with those apps.
+1546	healthconnect_landing_second_description_title	Sync with other apps
+1548	heart_health	HEART HEALTH
+1549	heart_notifications_data_behind	Heart notifications data behind
+1550	heart_notifications_screen_title	HEART NOTIFICATIONS
+1553	heart_rate_stat_label	HEART RATE
+1554	heart_rate_stat_label_disconnected	DISCONNECTED
+1555	heart_screener_screen_title	HEART SCREENER
+1560	help_button	Help button
+1563	help_center_learn_more	Learn more in our Help Center
+1564	help_center_unread_message	Unread message
+1565	hide_bottom_view_on_scroll_behavior	com.google.android.material.behavior.HideBottomViewOnScrollBehavior
+40	hide_reply_label[one]	-- Hide Reply
+41	hide_reply_label[other]	-- Hide Replies
+1566	high	high
+1567	high_heart_rate_detected	High Heart Rate detected
+1568	high_heart_rate_not_detected	High Heart Rate not detected
+1569	high_heart_rate_title	High Heart Rate
+1571	high_stress_legend_label	High Stress
+1573	home_app_crash_dialog_message	Looks like your app crash during your last session on %s, be sure to report it in internal-feedback in Slack
+1574	home_app_crash_dialog_title	App Crashed
+1577	home_cdm_dialog_title	PAIR TO APP
+1579	home_customization_customize_dashboard	CUSTOMIZE DASHBOARD
+1580	home_customization_customize_overview	CUSTOMIZE OVERVIEW
+1581	home_customization_dismiss	DISMISS
+1582	home_customization_edit_key_statistics	EDIT KEY STATISTICS
+1583	home_customization_edit_select	SELECT
+1584	home_customization_edit_title	ADD TO FOCUS METRICS
+1585	home_customization_error	You need to have at least two stats selected.
+1586	home_customization_error_state	UNABLE TO SAVE
+1587	home_customization_explainer	First two stats will also show up next to the Strain and Recovery Gauge at the top.
+1588	home_customization_not_on_overview	NOT ON OVERVIEW
+1589	home_customization_on_overview	ON OVERVIEW
+1590	home_customization_overview_edit_header	STATS
+1594	home_customization_saving	Saving…
+1597	home_customization_try_again_later	Please check your network connection and try again.
+1598	home_customization_updating_dashboard_state	UPDATING YOUR DASHBOARD.....
+1599	home_customization_wait_and_try_again	Wait a few moments and try again.
+1600	home_customization_your_preferences_have_been_saved	Your preferences have been saved.
+1607	home_firmware_update	FIRMWARE UPDATE
+1608	home_firmware_update_dev_standard_message	"Your current firmware: \n %s \n Do you want to update to the following firmware version? \n %s"
+1609	home_firmware_update_forced_message	To make sure you’re running the latest features and performance improvements, we’re going to update your firmware. Please keep your WHOOP and phone nearby during the update.
+1610	home_firmware_update_later	LATER
+1611	home_firmware_update_no	NO
+1612	home_firmware_update_now	UPDATE NOW
+1613	home_firmware_update_prod_standard_message	Update your firmware to enjoy the latest features and performance improvements. Please keep your WHOOP and phone nearby during the update.
+1614	home_firmware_update_required	UPDATE REQUIRED
+1616	home_firmware_update_yes	YES
+1619	home_gift_icon	Go to Gift Hub
+1620	home_italian	Italian
+1621	home_language_modal_body	"We detected that your preferred language is %1$s. From now on, WHOOP will coach you in %2$s.\n\nIf you'd like to change your language preference, visit your WHOOP app settings or ask Coach for instructions."
+1622	home_language_modal_cta	Sounds good
+1623	home_language_modal_title	WHOOP speaks %1$s!
+1624	home_latin_american_spanish	Latin American Spanish
+1625	home_portugal_portuguese	Portugal Portuguese
+1626	home_portuguese	Portuguese
+1627	home_process_now_activity_success_description	Your activity is pending - you’ll be notified when it’s done processing.
+1630	home_process_now_error_title	PROCESSING FAILED
+1632	home_process_now_sleep_success_description	Your sleep is pending - you’ll be notified when it’s done processing.
+1637	home_sleep_need_recent_naps	Recent Naps

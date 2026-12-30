@@ -1,0 +1,111 @@
+5325	whoopbot_feedback_inaccurate	Inaccurate
+5326	whoopbot_feedback_off_topic	Off-topic / Irrelevant
+5328	whoopbot_feedback_placeholder	Add some feedback…
+5329	whoopbot_feedback_response_question	How was this response?
+5330	whoopbot_feedback_share_title	Share feedback
+5331	whoopbot_feedback_sheet_title	PROVIDE FEEDBACK
+5332	whoopbot_feedback_submit	Submit Feedback
+5333	whoopbot_feedback_submitted	THANKS FOR THE FEEDBACK!
+5334	whoopbot_feedback_title	Do you like this?
+5335	whoopbot_feedback_unhelpful	Unhelpful
+5336	whoopbot_feedback_unsafe	Unsafe
+5337	whoopbot_form_next_question	Next question
+5338	whoopbot_form_skip_question	Skip question
+5340	whoopbot_history_sheet_close_content_description	Close conversation history
+5341	whoopbot_history_sheet_title	CONVERSATION HISTORY
+5342	whoopbot_loading_bucket_four_message_five	Integrating tone and style preferences…
+5343	whoopbot_loading_bucket_four_message_four	Checking available biomarker data…
+5344	whoopbot_loading_bucket_four_message_one	Reviewing your latest data insights…
+5345	whoopbot_loading_bucket_four_message_seven	Sorry for the delay - should be ready soon…
+5346	whoopbot_loading_bucket_four_message_six	Refining the response…
+5347	whoopbot_loading_bucket_four_message_three	Incorporating past feedback and context…
+5348	whoopbot_loading_bucket_four_message_two	Sifting for relevant signals…
+5349	whoopbot_loading_bucket_one_message_five	Incorporating preferences on tone and style…
+5351	whoopbot_loading_bucket_one_message_one	Fetching your data now…
+5352	whoopbot_loading_bucket_one_message_seven	Sorry, this is taking longer than expected…
+5353	whoopbot_loading_bucket_one_message_six	Summarizing your insights now…
+5354	whoopbot_loading_bucket_one_message_three	"Gathering what you've shared with Coach…"
+5355	whoopbot_loading_bucket_one_message_two	Scanning sleep, strain, recovery…
+5356	whoopbot_loading_bucket_three_message_five	Integrating preferences on tone and style…
+5357	whoopbot_loading_bucket_three_message_four	Reviewing available journal data…
+5358	whoopbot_loading_bucket_three_message_one	Aggregating your latest metrics…
+5360	whoopbot_loading_bucket_three_message_six	Preparing personalized insights…
+5361	whoopbot_loading_bucket_three_message_three	Incorporating past Coach feedback and context…
+5364	whoopbot_loading_bucket_two_message_four	Analyzing contributors to Whoop Age…
+5365	whoopbot_loading_bucket_two_message_one	Getting your latest data…
+5366	whoopbot_loading_bucket_two_message_seven	Just another moment - reviewing the insights…
+5368	whoopbot_loading_bucket_two_message_three	"Reviewing details you've shared with Coach…"
+5369	whoopbot_loading_bucket_two_message_two	Sifting through your trends…
+5370	whoopbot_message_flagged	WHOOP is unable to reply to the message you sent. Please try a different message.
+5371	whoopbot_moderation_error_fallback	"Your message couldn't be sent. Please revise and try again."
+5372	whoopbot_new_conversation	New Conversation
+5375	whoopbot_recommended_activity_title	RECOMMENDED ACTIVITIES
+5376	whoopbot_reload_suggestions	Reload Suggestions
+5379	whoopbot_scroll_to_bottom	Scroll to bottom
+5382	whoopbot_send_message_feedback	Send feedback on this message
+5383	whoopbot_send_message_feedback_negative	Send negative feedback on this message
+5384	whoopbot_send_message_feedback_positive	Send positive feedback on this message
+5385	whoopbot_settings_mode_customized_subtitle	Our most comprehensive, personalized coaching experience. WHOOP Coach will analyze your unique data to generate recommendations that are specific to you. If enabled, your WHOOP metrics may be shared with our third-party Large Language Learning Model partner.
+5386	whoopbot_settings_mode_customized_title	CUSTOMIZED WITH YOUR DATA (RECOMMENDED)
+5387	whoopbot_settings_mode_education_subtitle	WHOOP Coach will only provide generic coaching recommendations, support, and information on the science of human performance, never incorporating or analyzing your WHOOP data.
+5388	whoopbot_settings_mode_education_title	EDUCATION AND SUPPORT ONLY
+5389	whoopbot_settings_mode_header	WHOOP Coach offers two different modes of coaching. What you choose below will determine your coaching experience with WHOOP Coach.
+5390	whoopbot_settings_mode_title	COACHING MODE
+5391	whoopbot_start_listening_content_description	Start listening
+5392	whoopbot_stop_and_send_content_description	Stop listening and send
+5393	whoopbot_stop_generating_content_description	Stop generating
+5394	whoopbot_stop_listening_content_description	Stop listening
+5395	whoopbot_submit_error_message	Something went wrong. Check that your Internet connection is working properly and try again.
+5397	whoopbot_subtitle_12	BETA v1.2
+5398	whoopbot_subtitle_2	BETA v2.0
+5400	whoopbot_title	WHOOP COACH
+5402	whoopbot_upload_file	Upload File
+5403	whoopbot_upload_image	Upload Image
+5404	whoopbot_upload_image_content_description	Select image for upload
+5405	whoopbot_uploaded_image_content_description	Image to upload
+5407	whoopbot_voice_notification_end	End
+5410	whoopbot_voice_notification_listening	Listening
+5412	whoopbot_voice_notification_muted	Microphone muted
+5415	whoopbot_voice_notification_speaking	WHOOP is speaking
+5416	whoopbot_voice_notification_title	Audio chat with WHOOP Coach
+5163	whoopCoach_dailyReport_notification_content	Here is Your Game Plan to Crush Today!
+5438	whooplive_allow_access	Allow Access
+5441	whooplive_hr_graph	HR Graph
+5442	whooplive_live_hr	Live HR
+5418	whooplive_Selfie.Edit.Adjust	Adjust
+5419	whooplive_Selfie.Edit.Share	Send image to:
+5420	whooplive_Selfie.Error.Capture	Could not take picture.
+5421	whooplive_Selfie.Error.Open	Could not open picture.
+5422	whooplive_Selfie.Error.Share	Could not share picture.
+5423	whooplive_Selfie.MissingData.Overview	Strain, Recovery, and Sleep are required.
+5424	whooplive_Selfie.MissingData.Recovery	Recovery is required.
+5425	whooplive_Selfie.MissingData.Sleep	Sleep is required.
+5426	whooplive_Selfie.MissingData.Strain	Strain is required.
+5427	whooplive_Selfie.MissingData.Title	Missing Data
+17	whooplive_Selfie.Modes[0]	Live
+18	whooplive_Selfie.Modes[1]	Overview
+19	whooplive_Selfie.Modes[2]	Strain
+5428	whooplive_Selfie.Permissions.RequiredBody	"Please allow camera and microphone access in your phone's settings."
+5429	whooplive_Selfie.Permissions.RequiredTitle	Permission Required
+5430	whooplive_Selfie.Ratio.Condensed.ContentDescription	Condensed Aspect
+5431	whooplive_Selfie.Ratio.Full.ContentDescription	Full Aspect
+5432	whooplive_Selfie.Zoom.Instructions	Zoom and drag to adjust
+5445	whooplive_selfie_choose_picture	Choose Picture
+5446	whooplive_selfie_error_camera	Could not start camera.
+5437	whooplive_Strain.SnapPlus.DayStrain	"Day\nStrain"
+5452	widget_label_battery	Battery
+5453	widget_label_healthspan	Healthspan
+5460	widget_label_whoop_age	WHOOP AGE
+5461	widget_preview_age_subtitle	5.3 yrs younger
+5463	widget_programs_build_with_coach	Build a Program with Coach
+5464	widget_programs_default_title	Program
+5465	widget_programs_description	"Track today's Program tasks."
+5466	widget_programs_empty	"Today's plan is on its way"
+5467	widget_programs_open_app	OPEN APP
+5469	widget_programs_status_missed	Missed
+5472	widget_stress_level_med	MED
+5474	within	within
+5475	within_range	within range
+5476	women_health_banner_text	Help advance reproductive health research
+5478	workout_name_too_long_error_msg	Workout name cannot exceed 30 characters.
+5480	x	x

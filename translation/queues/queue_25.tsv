@@ -1,0 +1,140 @@
+4542	stripe_tap_to_add_developer_options_error_action	Turn developer options off and try again
+4543	stripe_tap_to_add_network_error_action	Try another network and tap again
+4544	stripe_tap_to_add_paid_label	Paid %s
+4545	stripe_tap_to_add_timed_out_error_action	Go back and tap your card again
+4546	stripe_tap_to_add_unsupported_device_error	Tap to add is not supported by your device
+4547	stripe_tap_to_add_unsupported_device_error_action	Try another device
+4548	stripe_tap_to_add_unsupported_device_error_title	Device not supported
+4549	stripe_tap_to_add_unusable_error_action	Try another card
+4550	stripe_timed_out	Timed out
+4551	stripe_title_add_a_card	Add a card
+4552	stripe_title_add_an_address	Set Address
+4553	stripe_title_bank_account	Bank Account
+4554	stripe_title_payment_method	Payment Method
+4555	stripe_title_select_shipping_method	Select Shipping Method
+4557	stripe_try_again_later	Try again later
+4558	stripe_twint_mandate	By continuing, you authorize %1$s to automatically debit your Twint Balance on a recurring basis in accordance with your purchase or subscription plan.
+4559	stripe_unexpected_error_try_again	There was an unexpected error -- try again in a few seconds
+4561	stripe_upi_id_label	UPI ID
+4562	stripe_upi_polling_cancel	Cancel and pay another way
+4563	stripe_upi_polling_header	Approve payment
+4564	stripe_upi_polling_payment_failed_message	Please go back and select another payment method
+4565	stripe_upi_polling_payment_failed_title	Payment failed
+4566	stripe_verification_change_email	Change email
+4567	stripe_verification_change_email_new	Not you?
+4568	stripe_verification_code_sent	Code sent
+4569	stripe_verification_dialog_header	"Confirm it's you"
+4570	stripe_verification_header	Enter your verification code
+4571	stripe_verification_header_inline	Sign in to your Link account
+4572	stripe_verification_header_prefilled	Use your saved info to check out faster
+4573	stripe_verification_message	Enter the code sent to %s to use Link to pay by default.
+4574	stripe_verification_not_email	Not %s?
+4575	stripe_verification_resend	Resend code
+4576	stripe_verify_your_payment	Verify your payment
+4577	stripe_view_more	View more
+4578	stripe_wallet_bank_account_terms	By continuing, you agree to authorize payments pursuant to these <terms>terms</terms>.
+4579	stripe_wallet_bank_account_terms_merchant_and_seller	By submitting your order to %1$s and %2$s, you agree to save your information with %3$s for future purchases, and agree to authorize payments pursuant to <terms>these terms</terms>.
+4580	stripe_wallet_bank_account_terms_seller	By submitting your order to %s you agree to authorize payments pursuant to <terms>these terms</terms>.
+4581	stripe_wallet_collapsed_payment	Payment
+4582	stripe_wallet_continue_another_way	Continue another way
+4584	stripe_wallet_expand_accessibility	Change selection
+4585	stripe_wallet_expanded_title	Payment methods
+4587	stripe_wallet_passthrough_description	Passthrough
+4588	stripe_wallet_pay_another_way	Pay another way
+4589	stripe_wallet_prefer_debit_card_hint	Debit cards are most likely to be accepted.
+4590	stripe_wallet_recollect_cvc_error	For security, please re-enter your card’s security code.
+4591	stripe_wallet_remove_account_confirmation	Are you sure you want to remove this linked account?
+4592	stripe_wallet_remove_card_confirmation	Are you sure you want to remove this card?
+4593	stripe_wallet_remove_linked_account	Remove linked account
+4594	stripe_wallet_set_as_default	Set as default
+4595	stripe_wallet_unavailable	Unavailable for this purchase
+4597	stripe_wallet_update_expired_card_error	This card has expired. Update your card info or choose a different payment method.
+4598	submission_pending_description	Your submission is still being processed
+4600	sunrise	sunrise
+4602	support_icon_content_description	Get help
+4606	switch_role	Switch
+356	SyncingService.SyncingNotification.Message	Your WHOOP data is syncing…
+357	SyncingService.SyncingNotification.Title	Syncing
+4608	take_labrador_reading	TAKE AN ECG READING
+4609	take_off_your_whoop_header	Take off WHOOP
+4610	take_off_your_whoop_message	Hold the device by its sides and wait until the green sensor LEDs turn off.
+4611	take_off_your_whoop_need_help_cta	NEED HELP?
+4612	take_picture	Take Picture
+4613	take_your_whoop_off_your_wrist	Take your WHOOP off wrist and wait for the green sensor LEDs to turn off to enable pairing.
+4614	tap_rapidly_cta	MY WHOOP IS BLUE
+4615	tap_rapidly_header	Tap rapidly
+4616	tap_rapidly_message	Rapidly tap the top until the side LED indicator pulses blue to indicate pairing mode.
+4617	team_addmembers_bottom_hint	"Try searching for names or usernames\nof existing WHOOP members."
+4618	team_addmembers_search_hint	Search by name or @username
+4619	team_average	%1$s avg
+4622	team_create_choose_leaderboards	choose leaderboards
+4623	team_create_choose_leaderboards_subtext	These settings cannot be changed later.
+4624	team_create_drag_banner	"drag and zoom to\nset your banner."
+4625	team_create_drag_logo	"drag and zoom to\nset your logo."
+4626	team_create_name_attract	Tap to add a name
+4627	team_create_pitch	Create a team and invite friends for daily Strain, Recovery, and Sleep leaderboards.
+4628	team_create_swipe_select_banner	swipe to select a banner
+4629	team_create_swipe_select_logo	swipe to select a logo
+4631	team_create_title_banner	Choose your banner
+4632	team_create_title_logo	Choose your logo
+4633	team_create_title_name	"What's your team name?"
+4634	team_create_title_sharing	Data sharing
+4635	team_create_title_splash	Create team
+4636	team_delete	Delete Team
+4637	team_description	team description
+4638	team_edit_banner	"edit your\nbanner"
+4639	team_explore	Explore
+4643	team_leaderboard_recovery	Recovery Leaderboard
+4644	team_leaderboard_sleep	Sleep Leaderboard
+4645	team_leaderboard_strain	Strain Leaderboard
+4648	team_manage_title	Manage Team
+4649	team_name	team name
+4650	team_recommended_teams	Recommended Teams
+4651	team_refer_friend	Refer a friend
+4652	team_remove	remove members
+4655	team_remove_members_title	Remove Members
+4656	team_search_members	search members
+4657	team_transfer	transfer ownership
+4660	team_transfer_title	Transfer Team Ownership
+4661	team_transfer_warning	"Team Admins cannot leave their team until\nthey transfer ownership."
+4	Teams.Segments[0]	Daily
+5	Teams.Segments[1]	Mon - Sun
+6	Teams.Segments[2]	Monthly
+4675	teams_noresults	"No leaderboard data is available\nfor the selected date."
+4690	temp	temp.
+4691	template_percent	%1$d percent.
+4692	ten_plus_streak_title	10+ Strain
+4694	test_input_time_picker_title	Select time of test
+4695	text_input_error_message_character_limit_exceeded	Character limit exceeded
+4696	thirty_days	last 30 days
+4697	this_may_take_a_moment	This may take a moment.
+4698	this_month	This Month (%1$s)
+4699	this_week	This Week %1$s to %2$s
+4701	tile_carousel_hide	HIDE
+4702	tile_carousel_more	MORE
+4703	tile_carousel_view_all	VIEW ALL
+4705	tiltgraph_error_subtitle	Even our WHOOP server needs a break sometimes.
+4706	tiltgraph_error_title	THE SERVER IS SLEEPING RIGHT NOW
+4712	time_picker_title	Set Time
+4715	time_short_hour	h
+4717	title_are_you_sure	Are you sure?
+4718	title_chat	Chat
+4720	title_info	Info
+358	Today	Today
+4726	tombstone_alert_dialog_action_button_text	Update App
+4727	tombstone_alert_dialog_hard_tombstone_body	The WHOOP app is out of date. An update is required to enjoy the latest features and performance improvements.
+4728	tombstone_alert_dialog_hard_tombstone_title	App Update Required
+4729	tombstone_alert_dialog_soft_tombstone_body	Your WHOOP app is out of date. Update your app now to enjoy the latest features, enhancements, and improvements.
+4730	tombstone_alert_dialog_soft_tombstone_title	App Update
+4731	tomorrow_i_want_to	tomorrow i want to
+4732	tooltip_description	tooltip
+4733	tooltip_label	show tooltip
+4736	track_activity_hr_zone	Zone %1$d
+4742	track_session_discard_dialog_description	"This activity won't be saved to your data."
+4743	track_session_discard_dialog_title	Discard Activity?
+4746	track_session_distance_unit_km	km
+4747	track_session_distance_unit_mi	mi
+4751	track_session_finish_dialog_description	End your workout and save your activity.
+4752	track_session_finish_dialog_title	Finish Activity
+4753	track_session_map_recenter	Recenter map
+4754	track_session_metric_avg_bpm	Avg. HR (bpm)

@@ -1,0 +1,140 @@
+938	community_hours_of_sleep	hours of sleep
+939	community_invite_message_placeholder	Brett Thomson invited you to join
+941	community_jump_back_to_today	Back to Today
+942	community_large_image_file	Image file is too large
+943	community_last_updated_date_time	Last updated: %1$s/%2$s %3$s
+944	community_last_updated_time	Last updated: %1$s
+945	community_leaderboard_settings	LEADERBOARD SETTINGS
+946	community_leaderboard_sort_by	SORT BY
+947	community_message_deleted	Message deleted
+948	community_network_connection_required	"a network connection \nis required"
+949	community_network_connection_required_subtitle	"Ensure your phone has network \nconnectivity to proceed."
+950	community_next_month	next month
+952	community_no_team_available	No team available
+953	community_no_team_available_description	"You aren’t on any teams that have \n chat enabled."
+954	community_non_compliance_percentage_description	with <50% data for the period
+955	community_none	None
+956	community_not_enough_data	Not enough data
+957	community_not_enough_data_description	You have not collected enough data to share with widgets.
+30	community_numberOfMembers[one]	%1$s Member
+31	community_numberOfMembers[other]	%1$s Members
+958	community_okay	OKAY
+959	community_open_with	Open With
+960	community_or	or
+961	community_ordinal_nd	nd
+962	community_ordinal_rd	rd
+963	community_ordinal_st	st
+964	community_ordinal_th	th
+965	community_over_course_label	Over the course of …
+966	community_peak_activity	%1$s %2$s on %3$s
+967	community_peak_string	Peak %1$s
+968	community_pending_invites_message	%1$s invited you to join
+970	community_previous_month	previous month
+971	community_qa_comment_reply	Reply
+972	community_rank_daily_recovery	DAILY RECOVERY RANK
+973	community_rank_daily_sleep	DAILY SLEEP RANK
+974	community_rank_daily_strain	DAILY STRAIN RANK
+975	community_rank_month_placeholder	This month (August)
+976	community_rank_monthly_recovery	MONTHLY RECOVERY RANK
+977	community_rank_monthly_sleep	MONTHLY SLEEP RANK
+978	community_rank_monthly_strain	MONTHLY STRAIN RANK
+979	community_rank_placeholder	Daily Strain Rank
+980	community_rank_week_placeholder	This week (8/10 to 8/17)
+981	community_rank_weekly_recovery	WEEKLY RECOVERY RANK
+982	community_rank_weekly_sleep	WEEKLY SLEEP RANK
+983	community_rank_weekly_strain	WEEKLY STRAIN RANK
+985	community_refer_a_friend_free_month	Refer friends to WHOOP and they get a free month to get started.
+986	community_referral_error_retrieving_link	"Couldn't load your referral link. Please try again."
+987	community_search_clear_icon	Search clear icon
+988	community_search_icon	Search icon
+989	community_select_team	Select Team
+990	community_sent_to_team	Send to team
+992	community_settings_join_team	Join Team
+993	community_share_data	Share Data
+994	community_share_help_icon	share help
+995	community_share_via	Share via ...
+996	community_share_widget	Share widget
+998	community_sleep_HoursOfSleep	Hours of Sleep
+999	community_something_went_wrong_description	"We had an issue performing this \n action. Please try again in a few \n minutes ."
+1000	community_start_of_thread	Start Of Thread
+32	community_stream_x_replies[one]	%1$s Reply
+33	community_stream_x_replies[other]	%1$s Replies
+1004	community_team_banner_image	team banner image
+1005	community_team_code	team code:
+1006	community_team_create_fail	Failed to create team. Please try again later.
+1007	community_team_create_success	"Team '%1$s' created!"
+1008	community_team_delete_confirmation	"Are you sure you want to delete this team?\nThis can't be undone."
+1009	community_team_delete_fail	Failed to delete team. Please try again later.
+1010	community_team_delete_success	"Team '%1$s' deleted."
+1011	community_team_filter	team filter
+1012	community_team_invite_friend_body	"Hey, join my team %1$s on WHOOP! Open the app and use the code below to join:\n\n%2$s"
+1013	community_team_invite_friend_header	Send invite by email…
+1014	community_team_invite_friend_subject	Join my team on WHOOP!
+1015	community_team_leave_dialog_text	Your data will be removed from the team unless you rejoin.
+1016	community_team_leave_dialog_title	Leave team?
+1017	community_team_name_placeholder	Brief Hedgehogs
+1018	community_team_rank_placeholder	8th
+1019	community_team_remove_dialog_text	Removing member %1$s cannot be undone. However, members can be re-invited to the same team.
+1020	community_team_remove_dialog_title	Remove Member?
+1021	community_team_total_count_placeholder	of 49
+1022	community_team_transfer_dialog_text	"Transferring ownership to %1$s will transfer control of the team's name, banner, badge, memberships, etc."
+1023	community_team_transfer_dialog_title	Transfer Ownership?
+1024	community_teams_already_invited	has a pending invitation
+1025	community_teams_already_on_team	is already on the team
+1026	community_teams_hub_title	Teams
+1027	community_teams_invite_menu_declineall	Decline All
+1028	community_teams_invite_menu_joinall	Join All
+1029	community_teams_invite_menu_settings	Privacy Settings
+1031	community_teams_join_team_huh	Join Team?
+1032	community_teams_listing_hrv_format	HRV: %1$d
+1034	community_teams_listing_rhr_format	RHR: %1$d
+1035	community_teams_menu_add_members	Add members
+1036	community_teams_menu_leave_team	Leave team
+1037	community_teams_nonetwork	"No Internet Connection.\nPlease re-connect your device to view teams."
+1039	community_teams_sharecode_help	This code allows another WHOOP member to join this team. Share it with anyone who wants to join.
+1040	community_teams_sharing_help	Control which leaderboards are visible to all members. These settings cannot be changed once your team is created.
+1041	community_teams_show_invite_title	Accept invite?
+1042	community_teams_toast_invite_accept	Invite to %1$s accepted!
+1043	community_teams_toast_invite_accept_fail	Failed to accept invite; please try again later.
+1044	community_teams_toast_invite_decline	Invite from %1$s declined.
+1045	community_teams_toast_invite_decline_fail	Failed to decline invite; please try again later.
+1046	community_teams_toast_invite_failed	Failed to send invite. Please try again later.
+1047	community_teams_toast_invite_pending	Invite will be sent in 5 sec — tap again to cancel.
+1048	community_teams_toast_invite_sent	%1$s has been invited to join %2$s.
+1049	community_teams_toast_invite_withdrawn	The invite to %1$s has been withdrawn.
+1050	community_teams_toast_leave	"You left team '%1$s'."
+1051	community_teams_toast_leave_fail	Failed to leave team. Please try again later.
+1052	community_teams_toast_remove	Removed member %1$s.
+1053	community_teams_toast_remove_fail	Failed to remove member. Please try again later.
+1054	community_teams_toast_transfer	Transferred team ownership to %1$s.
+1055	community_teams_toast_transfer_fail	Failed to transfer team ownership. Please try again later.
+1056	community_teams_toast_withdraw_failed	Failed to withdraw invite. Please try again later.
+1058	community_total_count_label	of %1$s
+1059	community_try_again	Try again
+1060	community_widget_share_via	Share Via
+1061	community_x_and_y	%1$s and %2$s
+1062	community_x_members	%1$s members
+1063	community_x_y_and_z	%1$s, %2$s, and %3$s
+1064	community_your_teams	Your teams
+1065	companion_device_explanation_body	Link your WHOOP sensor to the WHOOP app to ensure your data is kept up to date.
+1066	companion_device_explanation_header	Pair To App
+1067	completed_exercise_cd	completed exercise
+1068	completed_set_cd	completed set
+1069	compose_add	Add
+1070	compose_data	Data
+1071	compose_send	Send
+1072	confirm_the_strap_serial_number_on_top_of_the_sensor	Confirm the serial number on the side or top of the device.
+1073	conn_battery_pack	BATTERY PACK
+1074	conn_low_battery_body	Charge your WHOOP to ensure uninterrupted data collection
+1075	conn_low_battery_title	%s CHARGE REMAINING
+1076	conn_offbody_body	Wear your WHOOP 24/7 to unlock insights.
+1077	conn_offbody_title	Your WHOOP is off-body
+1078	conn_powerback	POWERPACK
+1079	conn_tile_ble_off_cta	CONNECT
+1080	conn_tile_ble_off_message	Turn on bluetooth to reconnect
+1081	conn_tile_ble_off_title	BLUETOOTH IS OFF
+1082	conn_tile_connected_title	%s CONNECTED
+1083	conn_tile_connecting_title	CONNECTING…
+1084	conn_tile_connection_failed_title	CONNECTION FAILED
+1085	conn_tile_data_catching_up_message	SYNCED TO
+1086	conn_tile_data_catching_up_title	DATA CATCHING UP

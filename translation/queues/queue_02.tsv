@@ -1,0 +1,140 @@
+526	activity	Activity
+138	Activity.Add.Error.ApiTooLong.Message	This activity is too long.
+139	Activity.AutoDetection.ProcessNow	Process Now
+140	Activity.AutoDetection.Settings.Description	Identify and analyze parts of your day when your cardiovascular system is under increased Strain.
+141	Activity.AutoDetection.Settings.Description.On	An ‘Activity’ will automatically generate when you exhibit sustained, significant cardiovascular exertion for at least 15 minutes.
+142	Activity.Calories	Calories
+143	Activity.Error.Conflict	You cannot add a %1$s over an already existing activity.
+144	Activity.Error.General.Delete	Error deleting %1$s.
+145	Activity.Error.General.Save	Unable to save your activity. Please contact support if this issue persists.
+146	Activity.Optimal.Strain.Notification.Content	"You've hit your target Strain of %1$s for this activity!"
+147	Activity.Optimal.Strain.Notification.Title	Target Strain Reached
+148	Activity.ProcessedNotification.Content.Format	%1$s: Your performance is calculated and ready for review.
+149	Activity.ProcessedNotification.Title.Format	%1$s Processed
+151	Activity.RealTime.Cell.AvgHr	Avg Hr
+152	Activity.RealTime.Cell.MaxHr	Max Hr
+153	Activity.RealTime.DiscardPrompt.Discard	Discard
+154	Activity.RealTime.Error.ActionRevise	Revise
+155	Activity.RealTime.Error.Conflict.Message.Format	Your %1$s from %2$s to %3$s conflicts with an existing activity can not be saved.
+156	Activity.RealTime.Error.Conflict.Title	Recorded Activity Conflict
+157	Activity.RealTime.Error.NoService.Message	Your activity will be saved and processed when you reconnect.
+158	Activity.RealTime.Error.NoService.Title	No Service
+159	Activity.RealTime.Error.TooLong.Message.Format	Your %1$s from %2$s to %3$s exceeds the duration limit and can not be saved.
+160	Activity.RealTime.Error.TooLong.Title	Recorded Activity Too Long
+161	Activity.RealTime.Error.Unknown.Message.Format	Your %1$s from %2$s to %3$s can not be saved.
+162	Activity.RealTime.Error.Unknown.Title	Recorded Activity Error
+163	Activity.RealTime.Finish	Finish
+164	Activity.RealTime.Live	Snap+
+165	Activity.RealTime.Message.Disconnected	Real time monitoring interrupted. Your workout data is still being collected on the Strap.
+166	Activity.RealTime.Message.Nap	Enjoy your nap!
+167	Activity.RealTime.Message.NapBattery	Real time heart rate display disabled during Naps to conserve battery life.
+168	Activity.RealTime.Message.Restorative	Begin your %1$s.
+169	Activity.RealTime.Message.Sleep	Sleep well!
+170	Activity.RealTime.Message.SleepBattery	Real time heart rate display disabled during Sleeps to conserve battery life.
+171	Activity.RealTime.NotificationContent.Format	Your %1$s is currently recording.
+172	Activity.RealTime.NotificationTitle.Format	%1$s Recording
+173	Activity.RealTime.Resume	Resume
+174	Activity.RealTime.SavePrompt.Message.Format	Do you want to save or discard this workout?
+175	Activity.RealTime.SavePrompt.Message.Format.Sleep	Do you want to end sleep recording?
+176	Activity.RealTime.SavePrompt.Save.Sleep	Wake Up
+177	Activity.RealTime.SavePrompt.Save.Workout	Save
+178	Activity.RealTime.Strain.AllOut	All Out
+179	Activity.RealTime.Strain.Impossible	Impossible?
+180	Activity.RealTime.Strain.Light	Light
+181	Activity.RealTime.Strain.Moderate	Moderate
+182	Activity.RealTime.Strain.Overreaching	Overreaching
+185	Activity.RealTime.Strain.Range.Label	Optimal
+189	Activity.RealTime.Strain.Resting	Resting
+190	Activity.RealTime.Strain.Restorative	Restorative
+191	Activity.RealTime.Strain.SetGoal	Set Goal
+192	Activity.RealTime.Strain.Strenuous	Strenuous
+193	Activity.RealTime.Strain.Title.HeartRate	Heart Rate
+194	Activity.RealTime.Strain.Title.Map	Map
+195	Activity.RealTime.Strain.Title.Strain	Activity Strain
+197	Activity.Saving.Title	Saving
+198	Activity.Sleep.AutoDetection.ProcessedNotification.Content	"Last night's Sleep has been auto-detected and is ready for review."
+199	Activity.Sleep.AutoDetection.ProcessedNotification.Title	Sleep Auto-detected
+200	Activity.Start.StartNap	Start Nap
+201	Activity.Start.StartSleep	Start Sleep
+202	Activity.Start.StartWorkout	Start Activity
+203	Activity.Workout	Workout
+204	Activity_Add_All_A_Z	All A - Z
+205	Activity_Add_Guided_Breathing	Whoop Guided Breathing
+206	Activity_Add_Other_Activities	Other Activities
+207	Activity_Add_Recent_Label_Breakless	Most Recent
+210	Activity_add_recovery_footer	More Activities Coming Soon
+211	Activity_add_recovery_header	Activities that will help balance out your strain today and accelerate your recovery tomorrow
+212	Activity_categories_all	All
+527	activity_detection_fragment_content_description	Graph of elevated heart rate depicting how activity detection works
+216	Activity_my_workouts_header	Test our new beta feature to measure the impact of strength training on your body.
+208	Activity_Nap	Nap
+529	activity_tile_add_sleep	ADD SLEEP
+530	activity_tile_pending	Pending
+531	activity_tile_process	PROCESS
+532	add_a_note	add a note
+533	add_activity_action_close	CLOSE
+536	add_activity_add_activity	ADD ACTIVITY
+537	add_activity_an_error_occurred	An Error Occurred
+538	add_activity_bed_time	Bed Time
+539	add_activity_cannot_create_activities_future_date_or_time	You cannot create activities for a future date or time.
+541	add_activity_delete_sleep	DELETE SLEEP
+542	add_activity_edit_activities_confirm_delete_description	Selected activities will be deleted. Your heart rate data will remain available.
+543	add_activity_edit_activities_confirm_delete_primary	DELETE
+544	add_activity_edit_activities_confirm_delete_secondary	CANCEL
+545	add_activity_edit_activities_confirm_delete_title	Confirm Delete
+546	add_activity_edit_activities_drawer_title	EDIT ACTIVITIES
+547	add_activity_edit_activities_load_error_subtitle	Could not load activities. Please try again.
+548	add_activity_edit_activities_load_error_title	Server Error
+550	add_activity_edit_activity	EDIT ACTIVITY
+551	add_activity_edit_sleep	EDIT TIME IN BED
+552	add_activity_edit_sleep_label	Your last sleep activity has been updated below to include the nap detected. Confirm the bed and wake times below are accurate to merge your nap and sleep.
+553	add_activity_end_time	End Time
+554	add_activity_general_error	"Something went wrong.\nPlease try again in a few minutes."
+555	add_activity_generic_activity_detected	An unknown activity was auto-detected. To improve future detection, please identify which activity you completed.
+556	add_activity_invalid_duration_start_time	Invalid Duration. Start time must be before end time.
+557	add_activity_max_duration_time	Invalid duration. Activities cannot exceed %d hours.
+558	add_activity_network_error	NO INTERNET CONNECTION
+559	add_activity_overlapping_activities_generic_description	Please go back and edit your activity or delete the overlapping activities to continue.
+560	add_activity_overlapping_activities_generic_title	OVERLAPPING ACTIVITIES
+562	add_activity_saved_overlap_activities	Your nap and sleep have been merged into one activity.
+563	add_activity_select_activity	SELECT YOUR ACTIVITY
+564	add_activity_select_activity_all_title	ALL A-Z
+565	add_activity_select_activity_default_label	SELECT ACTIVITY
+566	add_activity_select_activity_loading	Loading…
+567	add_activity_select_activity_most_recent_title	MOST RECENT
+568	add_activity_select_activity_search_hint	Search for Activities
+570	add_activity_sleep_delete_activity	Delete Activity
+571	add_activity_sleep_delete_description	The scores will be deleted but your heart rate data will remain.
+572	add_activity_start_time	Start Time
+574	add_activity_strap_location_picker_default	SET BODY LOCATION
+575	add_activity_strap_location_picker_title_hint	WHERE DID YOU WEAR YOUR WHOOP?
+576	add_activity_strap_location_section	LOCATION
+577	add_activity_strap_location_section_title	Where did you wear your WHOOP?
+578	add_activity_tab_all	ALL
+579	add_activity_tab_recovery	RECOVERY
+580	add_activity_tab_sleep	SLEEP
+581	add_activity_tab_strain	STRAIN
+582	add_activity_time_divider_title	TIME
+584	add_activity_wake_time	Wake Time
+585	add_description	Add Description
+586	add_exercise	ADD EXERCISE
+587	add_exercises	Add Exercises
+588	add_members	Add Members
+589	add_multiple_exercises	ADD (%d)
+590	add_payment_method_text	Add a new payment method
+591	add_singular_exercise	ADD
+592	admin	admin
+593	advanced_settings_device_id_title	Device ID
+594	advanced_settings_disable_r20_21_raw_data_description	Disable R20/21 raw data collection on your WHOOP device. The strap will reboot after clicking the button.
+595	advanced_settings_disable_r20_21_raw_data_title	Disable R20/21 Raw Data
+596	advanced_settings_email_diagnostic_data_description	Email diagnostic data to WHOOP while working with WHOOP Membership Services.
+597	advanced_settings_email_diagnostic_data_title	Email diagnostic data
+598	advanced_settings_enable_r20_21_raw_data_description	Enable R20/21 raw data collection on your WHOOP device. The strap will reboot after clicking the button.
+599	advanced_settings_enable_r20_21_raw_data_title	Enable R20/21 Raw Data
+600	advanced_settings_erase_strap_description	Erase all heart rate data currently stored on your WHOOP. This data will not be recoverable.
+601	advanced_settings_erase_strap_title	Erase device data
+602	advanced_settings_firmware_check	Firmware Check
+603	advanced_settings_firmware_check_description	Check and install the latest WHOOP firmware.
+606	advanced_settings_firmware_version_title	Firmware
+607	advanced_settings_pair_strap_description	Pair another WHOOP to the WHOOP app. This will replace any existing WHOOP pairings.
+608	advanced_settings_pair_strap_title	Pair a device

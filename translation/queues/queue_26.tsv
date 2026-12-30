@@ -1,0 +1,140 @@
+4755	track_session_metric_avg_hr	Avg. HR
+4756	track_session_metric_avg_pace	Avg. Pace (/%1$s)
+4757	track_session_metric_avg_speed	Avg. Speed (%1$s)
+4759	track_session_metric_current_pace	Pace (/%1$s)
+4760	track_session_metric_current_speed	Current Speed (%1$s)
+4761	track_session_metric_distance	Distance (%1$s)
+4763	track_session_metric_max_hr	Max. HR
+4764	track_session_metric_min_hr	Min. HR
+4765	track_session_metric_prev_split	Prev. Split (/%1$s)
+4766	track_session_metric_steps	Steps
+4768	track_session_nap_subtitle	A short reset for body and mind.
+4769	track_session_nap_title	Time to Recharge
+4770	track_session_notification_bpm	%1$s bpm
+4771	track_session_notification_content	Tap to return to your activity.
+4772	track_session_notification_distance	Distance: %1$s %2$s
+4775	track_session_notification_heart_rate	Heart Rate: %1$s bpm
+4776	track_session_notification_in_progress_suffix	" - in progress"
+4778	track_session_notification_time_format	Time: %s
+4779	track_session_notification_title	Tracking Activity
+4780	track_session_notification_zone_short	Z%1$d
+4781	track_session_notification_zone_upper	ZONE %1$d
+4782	track_session_pause_overlay_subtitle	Moving time is paused. Elapsed time and heart rate zone time will continue to accumulate.
+4783	track_session_pause_overlay_subtitle_steps	Moving time is paused. Elapsed time and steps will continue to accumulate.
+4784	track_session_pause_overlay_title	Activity Paused
+4788	track_session_save_conflict_description	This activity conflicts with an existing activity and can not be saved.
+4791	track_session_save_conflict_primary_button	Fix in Add Activity
+4793	track_session_sleep_hr_disabled	Real-time heart rate display is disabled during sleep to conserve battery life.
+4794	track_session_sleep_subtitle	Let your body adapt and rebuild overnight.
+4795	track_session_sleep_title	Your Recovery Starts Now
+4796	track_session_speed_unit_kph	kph
+4797	track_session_speed_unit_mph	mph
+4798	track_session_start_time_align_failed_description	"We couldn't save when your workout started. Try again or discard this activity."
+4799	track_session_steps_hero_activity_label	Activity Steps
+4801	track_session_steps_hero_todays_label	"Today's Steps"
+4803	track_session_strain_target_reached	TARGET REACHED
+4817	training_activity_detection	ACTIVITY DETECTION
+4819	training_activity_detection_description_on	"An 'Activity' will automatically generate when you exhibit sustained, significant cardiovascular exertion for at least 15 minutes."
+4820	training_activity_detection_description_on_10	"An 'Activity' will automatically generate when you exhibit sustained, significant cardiovascular exertion for at least 10 minutes."
+4824	training_change_hr_zones_dialog_description	"You’re about to change your HR zones. Changing HR zones will only affect time in zones going forward for all logged activities.\n\nYou can reset your HR Zones to defaults at any time."
+4825	training_change_hr_zones_dialog_title	CHANGE HR ZONES?
+4827	training_heart_rate_settings	Heart Rate Settings
+4828	training_hr_max_hr_recommended_info_alert	WHOOP determines your default max HR based on your age. Change it if you know it to be a different value.
+4829	training_hr_settings_screen_discard_changes_dialog_description	"Before editing your Max HR, you need to finalize edits to your HR zones. \n\nWould you like to discard your changes or go back?"
+4830	training_hr_settings_screen_leave_dialog_description	"If you discard changes, edits to your HR zones will be lost and this cannot be undone. \n\nWould you like to discard your changes or go back?"
+4832	training_hr_settings_screen_leave_dialog_positive_action	yes, discard changes
+4833	training_hr_settings_screen_leave_dialog_title	DISCARD CHANGES?
+4834	training_hr_zone_1_hr_info_call_out_max	%1$d bpm is your recommended Zone 1 max based on your max and resting HR.
+4835	training_hr_zone_1_hr_info_call_out_min	%1$d bpm is your recommended Zone 1 min based on your max and resting HR.
+4836	training_hr_zone_1_range_info_warning_call_out	Your recommended Zone 1 range is between %1$d-%2$d bpm.
+4837	training_hr_zone_2_hr_info_call_out_max	%1$d bpm is your recommended Zone 2 max based on your max and resting HR.
+4838	training_hr_zone_2_hr_info_call_out_min	%1$d bpm is your recommended Zone 2 min based on your max and resting HR.
+4839	training_hr_zone_2_range_info_warning_call_out	Your recommended Zone 2 range is between %1$d-%2$d bpm.
+4840	training_hr_zone_3_hr_info_call_out_max	%1$d bpm is your recommended Zone 3 max based on your max and resting HR.
+4841	training_hr_zone_3_hr_info_call_out_min	%1$d bpm is your recommended Zone 3 min based on your max and resting HR.
+4842	training_hr_zone_3_range_info_warning_call_out	Your recommended Zone 3 range is between %1$d-%2$d bpm.
+4843	training_hr_zone_4_hr_info_call_out_max	%1$d bpm is your recommended Zone 4 max based on your max and resting HR.
+4844	training_hr_zone_4_hr_info_call_out_min	%1$d bpm is your recommended Zone 4 min based on your max and resting HR.
+4845	training_hr_zone_4_range_info_warning_call_out	Your recommended Zone 4 range is between %1$d-%2$d bpm.
+4846	training_hr_zone_5_hr_info_call_out_max	%1$d bpm is your recommended Zone 5 max based on your max and resting HR.
+4847	training_hr_zone_5_hr_info_call_out_min	%1$d bpm is your recommended Zone 5 min based on your max and resting HR.
+4848	training_hr_zone_5_range_info_warning_call_out	Your recommended Zone 5 range is between %1$d-%2$d bpm.
+4849	training_hr_zone_row_1_max_title	Zone 1 MAX
+4850	training_hr_zone_row_1_min_title	Zone 1 MIN
+4851	training_hr_zone_row_2_max_title	Zone 2 MAX
+4852	training_hr_zone_row_2_min_title	Zone 2 MIN
+4853	training_hr_zone_row_3_max_title	Zone 3 MAX
+4854	training_hr_zone_row_3_min_title	Zone 3 MIN
+4855	training_hr_zone_row_4_max_title	Zone 4 MAX
+4856	training_hr_zone_row_4_min_title	Zone 4 MIN
+4857	training_hr_zone_row_5_max_title	Zone 5 MAX
+4858	training_hr_zone_row_5_min_title	Zone 5 MIN
+4861	training_hr_zones_settings_fullscreen_modal_error_network_support_text	Check your internet connection, wait a few moments, and try again.
+4862	training_hr_zones_settings_fullscreen_modal_error_save_manual_hr_zones	UNABLE TO save MANUAL HR ZONE CHANGES
+4863	training_hr_zones_settings_fullscreen_modal_error_saving_manual_hr_zones	unable to save MANUAL HR ZONE CHANGES
+4864	training_hr_zones_settings_fullscreen_modal_error_saving_maxhr	unable to save MAX HR ZONE CHANGE
+4865	training_hr_zones_settings_fullscreen_modal_error_server_support_text	Server connection failed. Wait a few moments, then try reloading.
+4866	training_hr_zones_settings_fullscreen_modal_error_turn_off_manual_hr_zones	UNABLE TO turn off MANUAL hR ZONES
+4867	training_hr_zones_settings_fullscreen_modal_saving	Saving changes...
+4869	training_hr_zones_settings_fullscreen_modal_success_support_text	Your changes were saved.
+4871	training_hr_zones_settings_primary_button_save	Save HR Zones
+4872	training_max_hr	MAX HR
+4873	training_max_hr_info_dialog_description	"Your maximum heart rate (Max HR) is the highest beats per minute (BPM) your heart can reach during intense exercise.\n\nWHOOP initially sets your Max HR based on your age and updates it automatically over time. You can adjust it if needed."
+4875	training_min_hr_info_dialog_description	"WHOOP updates your HR Zones every 14 days using your 14-day median resting HR, keeping your training data consistent and aligned with your current fitness level. \n\nManual edits are not allowed to maintain this level of precision for training results and insights."
+4876	training_min_hr_info_dialog_title	RHR SET FOR ACCURACY
+4880	training_reset_hr_zones_dialog_description	"Resetting manual HR Zones will permanently erase all manual changes. This can’t be undone.\n\nReset HR Zones or Cancel to keep your current settings."
+4881	training_reset_hr_zones_dialog_positive_action	Yes, reset HR Zones
+4882	training_reset_hr_zones_dialog_title	RESET HR ZONES?
+4883	trend_icon_ellipse_content_description	TinyEllipse
+4884	trend_icon_triangle_down_content_description	Triangle-Down
+4885	trend_icon_triangle_up_content_description	Triangle-Up
+4886	trends_deep_sleep	DEEP SLEEP
+4888	trends_deleting	DELETING
+4893	trends_header_title	TREND VIEW
+4894	trends_hours_vs_sleep	hours vs. needed
+4895	trends_manual_measurements_source	SOURCE
+4896	trends_manual_measurements_value	VALUE
+4897	trends_manual_measurements_vo2_max_recommendation	WHOOP recommends only entering values from a lab that performs standard VO₂ Max assessments.
+4899	trends_measurment_dialog_confirm_description	"You entered **%1$d %2$s**. Is that correct?\n\n%3$s"
+4903	trends_measurment_dialog_delete_description	This cannot be undone and future VO₂ Max estimates will be updated to reflect the change .
+4904	trends_measurment_dialog_delete_title	Delete VO₂ Max?
+4905	trends_no_data_body	"You don't have data to display for the selected date range"
+4907	trends_rem_sleep	REM SLEEP
+4908	trends_vo2_max_manual_measurements_day	When was your VO₂ Max assessment?
+4910	try_again_message	Please try again in a few minutes.
+4912	turn_off_all_modal_body	All alarms, including recurring ones from your schedule, will be turned off. You can resume them anytime on the Schedule page.
+4913	turn_off_all_modal_positive_button	turn off
+4914	turn_off_all_modal_title	turn off alarm & Schedule
+4915	turn_off_schedule_modal_body	Your schedule is currently on. Turn off your schedule to set a new alarm for tomorrow.
+4916	turn_off_schedule_modal_positive_button	turn off & set new alarm
+4917	turn_off_schedule_modal_title	turn off schedule
+4918	turn_on_pairing_mode	Turn on pairing mode by continuously tapping the top until the side LED pulses blue.
+4919	typical	Typical
+4920	unable_to_check_for_shepherd_too_high	Unable to check for AFib - Heart Rate too high
+4921	unable_to_check_for_shepherd_too_low	Unable to check for AFib - Heart Rate too low
+4922	undo_set_cd	undo set
+4925	unlock_your_stats	Unlock Your Stats
+4926	unpair_strap_confirmation_message	Are you sure you want to unpair your WHOOP device?
+4927	unreadable_determination	ECG Reading Unreadable - Take a new one
+4928	unreadable_title	Unreadable
+4929	unsaved_changes_dialog_description	Are you sure you want to leave this page? Your changes will not be saved.
+4930	unsaved_changes_dialog_title	UNSAVED CHANGES
+4932	update_next_set_cd	update next set
+4934	updating_email	UPDATING EMAIL…
+4935	upload_a_photo	upload a photo
+4937	url_invite_path	/mobile-redir
+4941	user_avatar_description	User avatar
+4944	user_journey_all_done_btn	All done
+4951	user_journey_footer_image	Footer image
+4952	user_journey_founding	Founding
+4953	user_journey_image_step	Background image
+4954	user_journey_lets_go_btn	"Let's go"
+4955	user_journey_level	Level
+4956	user_journey_member	Member
+4957	user_journey_member_image	Member Image
+4958	user_journey_number_with_image	Image with number
+4959	user_journey_pro	Pro
+4961	user_journey_recovery_badge	Member Level badge
+4962	user_journey_recovery_scores	RECOVERY SCORES
+4963	user_journey_refresh	Refresh
+4964	user_journey_share_image_file_name	user_journey_share_image.png

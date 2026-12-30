@@ -1,0 +1,140 @@
+3715	stream_ui_channel_info_group_title	Group Info
+3716	stream_ui_channel_info_leave_conversation_error	Failed to leave conversation
+3717	stream_ui_channel_info_leave_conversation_modal_message	Are you sure you want to leave this conversation?
+3718	stream_ui_channel_info_leave_group_error	Failed to leave group
+3719	stream_ui_channel_info_leave_group_modal_message	Are you sure you want to leave this group?
+108	stream_ui_channel_info_member_count[one]	%d member
+109	stream_ui_channel_info_member_count[other]	%d members
+3721	stream_ui_channel_info_member_count_online	%1$d members · %2$d online
+3722	stream_ui_channel_info_member_modal_ban_expired	Ban has already expired
+3723	stream_ui_channel_info_member_modal_ban_expires_at	Ban expires %s
+3724	stream_ui_channel_info_member_modal_ban_no_expiration	Ban has no expiration
+3725	stream_ui_channel_info_member_modal_option_ban_member	Ban User
+3726	stream_ui_channel_info_member_modal_option_block_user	Block User
+3727	stream_ui_channel_info_member_modal_option_message_member	Send Direct Message
+3728	stream_ui_channel_info_member_modal_option_mute_user	Mute User
+3729	stream_ui_channel_info_member_modal_option_remove_member	Remove from group
+3730	stream_ui_channel_info_member_modal_option_unban_member	Unban User
+3731	stream_ui_channel_info_member_modal_option_unblock_user	Unblock User
+3732	stream_ui_channel_info_member_modal_option_unmute_user	Unmute User
+3733	stream_ui_channel_info_member_moderator	Moderator
+3734	stream_ui_channel_info_member_owner	Owner
+3735	stream_ui_channel_info_mute_conversation_error	Failed to switch the conversation mute state
+3736	stream_ui_channel_info_mute_group_error	Failed to switch the group mute state
+3737	stream_ui_channel_info_mute_user_error	Failed to switch the user mute state
+3738	stream_ui_channel_info_name_field_label	NAME
+3741	stream_ui_channel_info_option_delete_conversation	Delete Conversation
+3742	stream_ui_channel_info_option_delete_group	Delete Group
+3744	stream_ui_channel_info_option_leave_conversation	Leave Conversation
+3745	stream_ui_channel_info_option_leave_group	Leave Group
+3747	stream_ui_channel_info_option_mute_conversation	Mute Chat
+3748	stream_ui_channel_info_option_mute_group	Mute Group
+3750	stream_ui_channel_info_option_pinned_messages	Pinned Messages
+3752	stream_ui_channel_info_remove_member_error	Failed to remove member
+3753	stream_ui_channel_info_remove_member_modal_message	"Are you sure you want to remove\n%s?"
+3754	stream_ui_channel_info_rename_group_error	Failed to rename group
+3755	stream_ui_channel_info_unban_member_error	Failed to unban member
+3756	stream_ui_channel_info_view_all	View all
+3757	stream_ui_channel_list_delete_channel	Delete conversation
+3758	stream_ui_channel_list_delete_confirmation_message	Are you sure you want to permanently delete this conversation?
+3761	stream_ui_channel_list_delete_confirmation_title	Delete Channel
+3763	stream_ui_channel_list_draft_message_label	Draft:
+3764	stream_ui_channel_list_empty	No channels available
+3765	stream_ui_channel_list_error_delete_channel	Failed to delete channel
+3766	stream_ui_channel_list_error_leave_channel	Failed to leave channel
+3767	stream_ui_channel_list_header_connected	Stream Chat
+110	stream_ui_channel_list_member_info[one]	%1$d Member, %2$d Online
+111	stream_ui_channel_list_member_info[other]	%1$d Members, %2$d Online
+3772	stream_ui_channel_list_untitled_channel_plus_more	%1$s +%2$d more
+3773	stream_ui_channel_list_view_info	View info
+3774	stream_ui_channel_list_you	You
+3775	stream_ui_location_live_message_text	Live location
+3777	stream_ui_mention_list_empty	No mentions exist yet…
+3778	stream_ui_mention_list_error	An error occurred
+3779	stream_ui_message_audio_reply_info	Voice Message
+3780	stream_ui_message_composer_attachment_picker_capture	Capture
+3782	stream_ui_message_composer_attachment_picker_media	Media
+3783	stream_ui_message_composer_attachment_picker_poll	Poll
+3784	stream_ui_message_composer_camera_access	Allow access to your Camera
+3785	stream_ui_message_composer_capture_media	Capture Image or Video
+3786	stream_ui_message_composer_capture_media_take_photo	Capture Image
+3787	stream_ui_message_composer_capture_media_video	Capture Video
+3789	stream_ui_message_composer_error_attachment_count	Attachments count (%d) exceeded.
+3790	stream_ui_message_composer_error_file_size	File is too large - max %s.
+3791	stream_ui_message_composer_error_message_length	Max message length (%d) exceeded.
+3792	stream_ui_message_composer_file_not_supported	File type is not supported
+3793	stream_ui_message_composer_files_access	Allow access to your Files
+3794	stream_ui_message_composer_files_allow_audio_access	Allow access to audio files
+3795	stream_ui_message_composer_files_allow_more_visual_media	Allow access to more visual media
+3796	stream_ui_message_composer_files_allow_visual_media_access	Allow access to visual media
+3797	stream_ui_message_composer_gallery_access	Allow access to your Gallery
+3798	stream_ui_message_composer_grant_permission_button	Give Permission
+3799	stream_ui_message_composer_hint_cannot_send_message	"You can't send messages in this channel"
+3800	stream_ui_message_composer_hint_normal	Write something here
+3801	stream_ui_message_composer_hold_to_record_save	Hold to record. Release to save.
+3802	stream_ui_message_composer_hold_to_record_send	Hold to record. Release to send.
+3803	stream_ui_message_composer_instant_commands	Instant Commands
+3804	stream_ui_message_composer_mode_edit	Edit Message
+3805	stream_ui_message_composer_mode_reply	Reply to message
+3806	stream_ui_message_composer_no_files	There is no photo or video.
+3807	stream_ui_message_composer_permission_audio_record_message	Record Audio permission is needed in order to be able to record and send audio files
+3808	stream_ui_message_composer_permission_audio_record_title	Record Audio Permissions
+3809	stream_ui_message_composer_permission_camera_message	Camera access permission is needed in order to be able to take photos and videos
+3810	stream_ui_message_composer_permission_camera_title	Camera Access Permission
+3811	stream_ui_message_composer_permission_setting_message	Enable permissions on App Settings
+3812	stream_ui_message_composer_permission_storage_message	Storage access permission is needed in order to be able to send and save files
+3813	stream_ui_message_composer_permission_storage_title	Storage Access Permission
+3818	stream_ui_message_composer_permissions_visual_media_add_more	Add more
+3820	stream_ui_message_composer_placeholder_command_giphy	Search GIFs
+3821	stream_ui_message_composer_placeholder_default	Send a message
+3822	stream_ui_message_composer_recent_files	Recent Files
+3823	stream_ui_message_composer_send_to_channel	Also send to channel
+3824	stream_ui_message_composer_sending_links_not_allowed	Sending links is not allowed in this conversation.
+3825	stream_ui_message_composer_slide_to_cancel	Slide to cancel
+3828	stream_ui_message_list_attachment_display_error	"Error. File can't be displayed"
+3829	stream_ui_message_list_attachment_download_failed	Failed to download file: %s
+3830	stream_ui_message_list_attachment_downloading	Downloading… %1$s / %2$s
+3831	stream_ui_message_list_attachment_invalid_mime_type	Something went wrong. Unable to open attachment: %1$s
+3832	stream_ui_message_list_attachment_invalid_url	The load failed due to the invalid url.
+3833	stream_ui_message_list_attachment_load_failed	The load failed due to an unknown error.
+3835	stream_ui_message_list_attachment_no_app	No app available to open this file
+3836	stream_ui_message_list_attachment_opening	Opening…
+3837	stream_ui_message_list_attachment_upload_complete	Upload complete, processing…
+3839	stream_ui_message_list_attachment_uploading	Uploading %1$d / %2$d …
+3840	stream_ui_message_list_block_user	Block user
+3841	stream_ui_message_list_copy_message	Copy Message
+3842	stream_ui_message_list_delete_confirmation_message	Are you sure you want to permanently delete this message?
+3845	stream_ui_message_list_delete_confirmation_title	Delete Message
+3848	stream_ui_message_list_download_started	Download started
+3850	stream_ui_message_list_empty	No messages
+3851	stream_ui_message_list_ephemeral_message	Only visible to you
+3852	stream_ui_message_list_error_block_user	Failed to block user
+3853	stream_ui_message_list_error_blocked_by_moderation	Message was blocked by moderation policies
+3854	stream_ui_message_list_error_cannot_open_link	"There is no app to view this url:\n%s"
+3855	stream_ui_message_list_error_cast_vote	Failed to cast a vote
+3856	stream_ui_message_list_error_close_poll	Failed to close a poll
+3857	stream_ui_message_list_error_create_poll	Failed to create a poll
+3858	stream_ui_message_list_error_delete_message	Failed to delete message
+3859	stream_ui_message_list_error_flag_message	Failed to flag message
+3860	stream_ui_message_list_error_flag_user	Failed to flag user
+3861	stream_ui_message_list_error_mark_as_unread_message	Failed to mark as unread message
+3862	stream_ui_message_list_error_mute_user	Failed to mute user
+3863	stream_ui_message_list_error_pin_message	Failed to pin message
+3864	stream_ui_message_list_error_remove_vote	Failed to remove a vote
+3865	stream_ui_message_list_error_unblock_user	Failed to unblock user
+3866	stream_ui_message_list_error_unflag_user	Failed to un-flag user
+3867	stream_ui_message_list_error_unmute_user	Failed to unmute user
+3868	stream_ui_message_list_error_unpin_message	Failed to unpin message
+3869	stream_ui_message_list_flag_confirmation_message	Do you want to send a copy of this message to a moderator for further investigation?
+3871	stream_ui_message_list_flag_confirmation_positive_button	Flag
+3872	stream_ui_message_list_flag_confirmation_title	Flag Message
+3874	stream_ui_message_list_footnote_edited_at	Edited %s
+3875	stream_ui_message_list_footnote_edited_label	· Edited
+3876	stream_ui_message_list_footnote_edited_now	just now
+3879	stream_ui_message_list_giphy_shuffle	Shuffle
+3880	stream_ui_message_list_giphy_title	Giphy
+3881	stream_ui_message_list_mark_as_unread	Mark as Unread
+3882	stream_ui_message_list_message_deleted	This message was deleted.
+112	stream_ui_message_list_message_reactions[one]	%d Message Reaction
+113	stream_ui_message_list_message_reactions[other]	%d Message Reactions
+3884	stream_ui_message_list_pin_message	Pin to Conversation

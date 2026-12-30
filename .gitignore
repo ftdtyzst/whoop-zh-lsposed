@@ -1,0 +1,47 @@
+# Build output
+/out/
+/module/build/
+/module/gen/
+/module/testclasses/
+/module/testclasses-trend/
+*.apk
+*.idsig
+
+# Signing material — never commit
+*.jks
+*.keystore
+*.pem
+*.p12
+module/keystore.jks
+*.pass
+.env
+*.local
+
+# Local SDK / device / analysis artifacts (not part of this repository)
+/tools/
+/apk/
+/device/
+/tmp/
+/reference/
+/download/
+/analysis/decoded/
+/analysis/apktool-framework/
+/analysis/dex_strings.json
+/analysis/dex_ui_buckets.json
+/analysis/extra_selected*.json
+/analysis/*.txt
+/analysis/bucket_*.txt
+# Keep the two small data files required to validate resource translations.
+!/analysis/inventory.json
+!/analysis/candidates.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,140 @@
+1087	conn_tile_data_caught_up_title	DATA CAUGHT UP
+1088	conn_tile_no_service_message	Data will upload once connection is reestablished
+1089	conn_tile_no_service_title	NO SERVICE
+1090	conn_tile_pair_device_message	Enter pairing mode to connect
+1091	conn_tile_pair_device_title	PAIR A WHOOP DEVICE
+1092	conn_tile_whoop_servers_maintenance_cta	STATUS
+1093	conn_tile_whoop_servers_maintenance_title	WHOOP IS RUNNING BEHIND
+1094	connection_failed_title	Connection failed
+1095	connection_failure_screen_message	"To continue, select 'Retry' or follow our 'Need More Help' article for advanced steps."
+1099	connection_icon	connection icon
+1103	connectivity_looking_for_whoop_device	Looking for Whoop Device
+1104	connectivity_ota_firmware_update_feature_block_dialog_body	Your firmware is currently still updating. This feature will be available very soon once the update is complete.
+1106	connectivity_ota_firmware_update_feature_block_dialog_title	HANG TIGHT
+1107	connectivity_scanning_for_dfu_device	Scanning for DFU Device
+1108	contact_support_email_export_error	Failed to export diagnostic data to file
+219	Contacts.Support.Email.ErrorPrompt	"Couldn't find an app to email support. Please install one and try again."
+220	ContentDescription.Background	Background
+221	ContentDescription.WhoopLogo	Whoop Logo
+1112	contributor_tile_metric_calibration_text	Calibrating
+1114	copied_to_clipboard	Copied to clipboard!
+1115	copy_toast_msg	Link copied to clipboard
+1119	core_details_activity_target_met	Target met
+1120	core_details_activity_target_not_met	Target not met
+1130	core_details_delete_activity_description	The scores will be deleted but your heart rate data will remain
+1133	core_details_delete_title	DELETE WORKOUT
+1134	core_details_deleted	Deleted
+1136	core_details_header_dropdown_edit_label	Edit
+1137	core_details_header_dropdown_link_workout_label	Link Workout
+1139	core_details_invalid_duration_title	Invalid duration
+1142	core_details_please_try_again_later	Please try again later.
+1143	core_details_request_failed	REQUEST FAILED
+1145	core_details_secondary_action	Quick action
+1146	core_details_select_activity_default_label	ACTIVITY
+1151	core_details_sleep_close_edit	close edit sheet
+1152	core_details_sleep_convert	CONVERT
+1153	core_details_sleep_delete	Delete Sleep
+1156	core_details_sleep_delete_error_default_title	FAILED TO DELETE SLEEP
+1157	core_details_sleep_delete_nap	Delete Nap
+1158	core_details_sleep_edit	Edit Sleep
+1159	core_details_sleep_edit_error_default_title	FAILED TO EDIT SLEEP
+1160	core_details_sleep_edit_nap	Edit Nap
+1162	core_details_sleep_error_body	Please try again.
+1163	core_details_sleep_fail_fetch_body	Check your network connection and try again..
+1164	core_details_sleep_fail_fetch_title	DETAILS COULD NOT LOAD
+1165	core_details_sleep_nap_to_sleep	Convert to Sleep
+1166	core_details_sleep_nap_to_sleep_dialog_description	Each daily cycle uses one main sleep period to calculate your Recovery. Converting this nap to your main sleep will recalculate your score.
+1167	core_details_sleep_nap_to_sleep_error_default_title	FAILED TO CONVERT SLEEP
+1168	core_details_sleep_network_connection_required	A Network Connection is Required
+1169	core_details_sleep_network_connection_subtitle	Ensure your phone has network connectivity to proceed.
+1171	core_details_sleep_settings	sleep options
+1172	core_details_sleep_wake_up_time	Wake up Time
+1177	core_details_superset	SUPERSET
+1180	core_details_total	TOTAL
+1181	core_details_upload_to_strava_confirm_description	This activity will be uploaded to your connected Strava account.
+1182	core_details_upload_to_strava_confirm_primary_button	UPLOAD TO STRAVA
+1183	core_details_upload_to_strava_confirm_title	Upload to Strava?
+1184	core_details_upload_to_strava_success_title	SUCCESS
+1185	core_details_uploading_to_strava	UPLOADING...
+1186	core_earliest_time	Earliest time %s
+1187	core_latest_time	Latest time %s
+222	Country	Country
+223	Country.State	State
+1188	create_a_team	Create a team
+1189	create_own_team_empty	Create your own WHOOP team, or join an existing one with an invite code.
+1190	credit_card_form_currency_aed	AED
+224	CronetProviderClassName	com.google.android.gms.net.PlayServicesCronetProvider
+1194	current_set_cd	current set
+1195	custombottomsheet_currently_selected	CURRENTLY SELECTED
+1196	custombottomsheet_custom_behavior_badge	Custom
+1199	custombottomsheet_not_selected	NOT SELECTED
+1200	custombottomsheet_weekly_plan_badge	Plan
+1201	customize_journal	Customize Journal
+1202	customize_your_journal_body	"Choose from a variety of behaviors to track each day.\n\nEach month WHOOP will assess their physiological impact."
+1203	customize_your_journal_title	"Customize your\nJournal"
+1205	cyber_splash_cta	Shop Cyber
+1206	cyber_splash_cyber_badge	Limited Time
+1207	cyber_splash_cyber_subtitle	November 19 – December 1
+1208	cyber_splash_cyber_title	Our best offers of the year are here
+1209	cyber_splash_pre_cyber_badge	Coming Soon
+1210	cyber_splash_pre_cyber_subtitle	Accessories, extensions, gifts and more
+1211	cyber_splash_pre_cyber_title	Cyber offers begin November 19
+1214	daily_journal_widget_collapsed_state	Collapsed
+1215	daily_journal_widget_expanded_state	Expanded
+1219	data_not_found	Data not found
+1221	data_streak	Data Streak
+1218	dataSyncService_your_whoop_data_is_syncing	Your Whoop data is syncing...
+34	day_plural[one]	%d day
+35	day_plural[other]	%d days
+1224	day_strain_average_thirty_info	Trend arrows compare your 30-day average with your 90-day average. For example, if your 30-day average is higher than your 90-day average, the trend arrow will point up.
+1225	dead_battery	Dead battery
+1226	debug	Debug
+1227	deeplink_scheme	whoop
+1228	default_error_message	Invalid input
+1229	default_popup_window_title	Pop-Up Window
+1230	default_subtitle	Default
+1232	delete_exercise_dialog_description	Are you sure you want to delete this exercise from your workout?
+1233	delete_exercise_dialog_title	DELETE EXERCISE
+1234	delete_set_cd	delete set
+1235	delete_template_error_subtitle	Unable to delete workout. Please try again later.
+1238	dest_title	destination title
+1239	details_options	Options
+1240	device_settings	Device Settings
+1241	dfu_action_abort	Abort
+1242	dfu_channel_description	Shows DFU progress.
+1243	dfu_channel_name	DFU
+1244	dfu_status_aborted	Aborted
+1245	dfu_status_aborted_msg	Application upload has been canceled.
+1246	dfu_status_aborting	Aborting…
+1248	dfu_status_completed_msg	Application has been sent successfully.
+1250	dfu_status_connecting_msg	Connecting to %s…
+1251	dfu_status_disconnecting	Disconnecting…
+1252	dfu_status_disconnecting_msg	Disconnecting from %s…
+1253	dfu_status_error	Upload failed
+1254	dfu_status_error_msg	DFU process failed.
+1255	dfu_status_foreground_content	Update in progress…
+1256	dfu_status_foreground_title	Device Firmware Update
+1257	dfu_status_initializing	Initializing…
+1258	dfu_status_starting	Starting DFU…
+1259	dfu_status_starting_msg	Initializing DFU process…
+1260	dfu_status_switching_to_dfu	Starting bootloader…
+1261	dfu_status_switching_to_dfu_msg	Waiting for bootloader…
+1262	dfu_status_uploading	Uploading…
+1263	dfu_status_uploading_msg	Transmitting firmware to %s…
+1264	dfu_status_uploading_part	Uploading part %1$d/%2$d…
+1265	dfu_status_validating	Validating…
+1267	dfu_unknown_name	unnamed device
+1269	direct_pix_payment	Direct Pix payment
+1270	disabled	Disabled
+1271	disabled_fetching_ff	Disabled Fetching Feature Flags Until Reset To Defaults
+1272	discard_subtitle	Are you sure you want to exit and discard your %1$s?
+1273	discard_title	Discard %1$s?
+1274	dismiss	Dismiss
+1276	distance	distance
+1277	do_not_show_dismiss_dialog	"DON'T SHOW THE DISMISS JOURNAL MESSAGE"
+1279	dont_see_community_empty	Don’t see a team you like?
+1280	dorset_detection_body	"Check that your charger is attached properly and you're using a compatible band. Learn more here!"
+1281	dorset_detection_channel_name	Charge Protect
+1282	dorset_detection_title	Charging needs attention
+1284	double_tap_your_whoop	Check if your WHOOP is charged by double tapping the top. An LED will appear on the side if it’s charged.
+1285	drag_to_reorder_cd	drag to reorder

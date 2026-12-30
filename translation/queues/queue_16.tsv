@@ -1,0 +1,140 @@
+3046	save_workout	SAVE WORKOUT
+3048	search_exercises	Search Exercises
+3049	search_exercises_placeholder	Search for an exercise…
+3050	search_feature_flags	Search feature flags
+3052	searchbar_scrolling_view_behavior	com.google.android.material.search.SearchBar$ScrollingViewBehavior
+3053	searching_for_device	SEARCHING FOR DEVICE…
+3056	security_mfa	"MFA is required for your account and can't be disabled. When you turn on MFA, you consent to using it as another means to authenticate your account. This is crucial for us to keep your personal health data safe"
+3057	security_mfa_disclaimer	When you turn on MFA, you consent to using it as another means to authenticate your account. This is crucial for us to keep your personal health data safe.
+3058	see_all	see all
+3059	see_more	See More
+3065	select_activity_recent_title	RECENT
+3066	select_activity_revamp	Select Activity
+3072	select_data_error	Select a valid data range
+3073	select_exercise	Select Exercise
+3074	select_exercises	Select Exercises
+3075	select_exercises_header	SELECT EXERCISES
+3076	select_from_gallery	Select From Gallery
+3077	select_pair_a_device	"Select 'Pair a device' below to begin."
+3078	selected	Selected
+3079	selected_exercises_header	SELECTED EXERCISES
+3080	send_message_error_message	Sending message failed. Try again!
+3081	sensor_placement_label	Sensor placement
+3083	set_toolbar_title	Toolbar Title
+3084	set_your_latest_wake_time	Set your latest wake time.
+3085	set_your_wake_time	Set your wake time.
+3086	sets	Sets
+3087	settings_account_and_settings_header	Account & Settings
+3088	settings_activity_detection	Activity Detection
+3089	settings_activity_settings	Activity Settings
+3090	settings_advanced_labs_management_description	Manage your subscription
+3091	settings_advanced_labs_management_label	ADVANCED LABS SUBSCRIPTION
+3092	settings_advanced_security_divider	ADVANCED SECURITY
+3093	settings_affiliate_management	Affiliate Management
+3094	settings_app_id_format	App Id: %1$s
+3095	settings_app_version_format	App version: %1$s (Build %2$d)
+3096	settings_arabic_beta_feedback	Arabic Beta Feedback
+3097	settings_arabic_beta_opt_out	Opt Out of Arabic Beta
+3098	settings_banner_content_description	Settings banner
+3100	settings_begin_your_whoop_journey	Begin your WHOOP journey
+3101	settings_beta_feedback_label	Beta Feedback
+3102	settings_billing	Membership Plan
+3103	settings_cancel	Cancel Membership
+3104	settings_change_email_invalid_email_error	Invalid Email
+3105	settings_change_password	Change Password
+3106	settings_charge_your_strap	Please charge your strap before updating
+3107	settings_community_management	Community Management
+3108	settings_cyber_sale_badge	SALE
+3110	settings_export_whoop_data	Export Whoop Data
+3111	settings_extend_membership	Membership extensions
+3112	settings_extend_membership_subtext	Add months to your membership and save
+3113	settings_firmware_update_updated	Firmware is already up to date
+3114	settings_getting_started	Getting Started
+3115	settings_gift_header	Gift
+3116	settings_hormonal	Hormonal Insights
+3117	settings_integrations	Integrations
+3119	settings_language_preferences	Language Preferences
+3120	settings_membership_and_billing	Membership & Billing
+3121	settings_membership_and_billing_cyber_subtext	Unlock big savings with a Family Plan
+3122	settings_membership_and_billing_family_subtext	Manage your membership
+3123	settings_membership_section	Membership
+3124	settings_menu	settings menu
+3125	settings_my_account	My Account
+3126	settings_my_whoop_pro	My Whoop Pro
+3127	settings_my_whoop_pro_next_reward	Your next free item: %1$s
+3129	settings_pause	Pause Membership
+3130	settings_pga_affiliate_management	PGA Affiliate Management
+3131	settings_pregnancy	Pregnancy Insights
+3133	settings_profile_information_section	Personal Information
+3134	settings_redeem_gift_extension	Redeem Gift Extension
+3135	settings_redeem_gift_extension_subtext	Apply your gift to your membership
+3136	settings_refer_a_friend	Refer a Friend
+3137	settings_refer_a_friend_subtext	Get 1 month credit for each friend referred
+3138	settings_refer_a_friend_title	REFER A FRIEND
+3139	settings_regulatory_labels_australia_label	Australia
+3140	settings_regulatory_labels_canada_label	Canada
+3141	settings_regulatory_labels_canada_wb50_label	WB50 IC: 22056-WB50
+3142	settings_regulatory_labels_canada_wd50_label	WD50 IC: 22056-WD50
+3143	settings_regulatory_labels_canada_wg50_label	WG50 IC: 22056-WG50
+3144	settings_regulatory_labels_canada_wm50_label	WM50 IC: 22056-WM50
+3145	settings_regulatory_labels_canada_wp40_label	WP40 IC: 22056-WP40
+3146	settings_regulatory_labels_canada_ws40_label	WS40 IC: 22056-WS40
+3147	settings_regulatory_labels_canada_ws50_label	WS50 IC: 22056-WS50
+3148	settings_regulatory_labels_europe_label	Europe
+3149	settings_regulatory_labels_model_id	Model ID
+3150	settings_regulatory_labels_model_id_charger	WP40 (CHARGER)
+3151	settings_regulatory_labels_model_id_penguin_maverick	WD50 (BASIC CHARGER)
+3152	settings_regulatory_labels_model_id_puffin_maverick	WB50 (WIRELESS CHARGER)
+3153	settings_regulatory_labels_model_id_strap	WS40 (STRAP)
+3154	settings_regulatory_labels_model_id_strap_goose	WG50 (5.0 Device)
+3155	settings_regulatory_labels_model_id_strap_maverick	WS50 (MG Device)
+3156	settings_regulatory_labels_model_id_wm50_maverick	WM50 (MG Device)
+3157	settings_regulatory_labels_new_zealand_label	New Zealand
+3158	settings_regulatory_labels_singapore_label	Singapore
+3159	settings_regulatory_labels_south_africa_approved_label	APPROVED
+3160	settings_regulatory_labels_south_africa_label	South Africa
+3161	settings_regulatory_labels_south_africa_ta_2021_label	TA-2021 / 2643
+3162	settings_regulatory_labels_south_africa_ta_2024_label	TA-2024 / 0465
+3164	settings_regulatory_labels_title_4	4.0 Regulatory Labels
+3165	settings_regulatory_labels_title_5	5.0 Regulatory Labels
+3166	settings_regulatory_labels_title_mg	MG Regulatory Labels
+3167	settings_regulatory_labels_usa_label	United States
+3168	settings_regulatory_labels_usa_wb50_label	WB50 FCC ID: 2AJ2X-WB50
+3169	settings_regulatory_labels_usa_wd50_label	WD50 FCC ID: 2AJ2X-WD50
+3170	settings_regulatory_labels_usa_wg50_label	WG50 FCC ID: 2AJ2X-WG50
+3171	settings_regulatory_labels_usa_wm50_label	WM50 FCC ID: 2AJ2X-WM50
+3172	settings_regulatory_labels_usa_wp40_label	WP40 FCC ID: 2AJ2X-WP40
+3173	settings_regulatory_labels_usa_ws40_label	WS40 FCC ID: 2AJ2X-WS40
+3174	settings_regulatory_labels_usa_ws50_label	WS50 FCC ID: 2AJ2X-WS50
+3175	settings_regulatory_labels_whoop_address	ONE KENMORE SQ, BOSTON, MA 02215, USA
+3176	settings_resume	Resume Membership
+3178	settings_shop_header	Shop & Gift
+3179	settings_stealth_mode	Hide Metrics
+3180	settings_steps_complete	%1$s/%2$s Complete
+3181	settings_strap_unread_notification_cd	Strap settings unread notification
+3182	settings_support_header	Support
+3183	settings_terms_of_services	Terms of use
+3185	settings_tutorials	Tutorials
+3186	settings_user_id_format	User Id: %1$s
+3187	settings_whoop_accessories	WHOOP ACCESSORIES
+3188	settings_whoop_coach_title	AI SETTINGS
+3189	settings_whoop_pro	Whoop Pro
+3190	settings_whoop_pro_account_subtext	Free items + %1$d%% off with free shipping
+3191	seventy_plus_sleep_performance_score	70%+ Sleep
+3193	share_action_copy_link	Copy Link
+3195	share_action_message	Message
+3196	share_action_more	More
+3197	share_button	SHARE
+3198	share_chooser_send_via	Send via
+3200	share_error_message	Unable to load share card
+3202	share_health_report_cell_title	"Share your\nhealth report"
+3203	share_health_report_description	"Printable report for \nsharing with your doctor, \nphysician, trainer, or \nanyone of your choosing."
+3204	share_image_toggle	Share image
+3205	share_remove_background_from_image	Remove background from image
+3207	share_toast_copy_failed	Failed to copy image
+3208	share_toast_copy_link_failed	Failed to copy link
+3210	share_toast_preparing	Preparing image…
+3211	share_toast_save_failed	Failed to save image
+3212	share_toast_saved	Saved to Photos
+3213	share_toast_share_failed	Failed to share image
+3214	share_toast_share_text_failed	Failed to share message

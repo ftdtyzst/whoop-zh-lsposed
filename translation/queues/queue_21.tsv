@@ -1,0 +1,140 @@
+3885	stream_ui_message_list_pinned_message	Pinned by %s
+3888	stream_ui_message_list_resend_message	Resend
+3889	stream_ui_message_list_semantics_message_attachment_image	Image attachment
+3890	stream_ui_message_list_semantics_message_attachment_video	Video attachment
+3891	stream_ui_message_list_semantics_message_attachments	%d attachments
+114	stream_ui_message_list_semantics_message_reactions[one]	%d message reaction
+115	stream_ui_message_list_semantics_message_reactions[other]	%d message reactions
+3892	stream_ui_message_list_semantics_message_status_delivered	Message is delivered
+3893	stream_ui_message_list_semantics_message_status_failed	Message failed to send
+3894	stream_ui_message_list_semantics_message_status_pending	Message is pending
+3895	stream_ui_message_list_semantics_message_status_read	Message read
+3896	stream_ui_message_list_semantics_message_status_read_by	Message read by %d members
+3897	stream_ui_message_list_semantics_message_status_sent	Message is sent
+3898	stream_ui_message_list_show_original	 · Show original
+3899	stream_ui_message_list_show_translation	Show translation
+3900	stream_ui_message_list_thread_footnote_thread_replies	%d Thread Replies
+3901	stream_ui_message_list_thread_footnote_thread_reply	Thread reply
+116	stream_ui_message_list_thread_separator[one]	%d Reply
+117	stream_ui_message_list_thread_separator[other]	%d Replies
+3903	stream_ui_message_list_translated	Translated to %s
+3904	stream_ui_message_list_unblock_user	Unblock user
+3906	stream_ui_message_list_unpin_message	Unpin from Conversation
+3907	stream_ui_message_list_unread_separator	Unread Messages
+3909	stream_ui_message_preview_sender	<b>%1$s</b> in <b>%2$s</b>
+3910	stream_ui_moderation_dialog_delete	Delete message
+3911	stream_ui_moderation_dialog_description	This message might violate our moderation policy. Are you sure you want to send it? Please take a look at our Community Guidelines.
+3912	stream_ui_moderation_dialog_edit	Edit message
+3913	stream_ui_moderation_dialog_send	Send anyway
+3914	stream_ui_moderation_dialog_title	Failed to send message
+3916	stream_ui_pinned_message_list_empty_description	Long-press an important message and choose <b>Pin to conversation</b>
+3917	stream_ui_pinned_message_list_empty_title	No pinned messages
+3919	stream_ui_poll_action_see_all	See All %d Options
+118	stream_ui_poll_action_view_comments[one]	View %d Comment
+119	stream_ui_poll_action_view_comments[other]	View %d Comments
+3920	stream_ui_poll_add_a_comment_label	Add a comment
+3921	stream_ui_poll_add_an_option_hint	Add an option
+3925	stream_ui_poll_anonymous_poll_label	Anonymous poll
+3926	stream_ui_poll_ask_a_question_hint	Ask a question
+3927	stream_ui_poll_comments_title	Poll Comments
+3928	stream_ui_poll_create_a_poll_title	Create a poll
+3929	stream_ui_poll_description_closed	Vote ended
+3930	stream_ui_poll_description_multiple_answers	Select up to %d
+3931	stream_ui_poll_description_single_answer	Select one
+3932	stream_ui_poll_description_unlimited_answers	Select one or more
+3933	stream_ui_poll_end_vote	End Vote
+3934	stream_ui_poll_max_number_of_answers_hint	Max number of answers
+3935	stream_ui_poll_multiple_answers_error	Type a number from %1$s to %2$s
+3936	stream_ui_poll_multiple_answers_label	Multiple answers
+3937	stream_ui_poll_option_results_error	An error occurred while loading the poll option results. Please try again later.
+3939	stream_ui_poll_options_title	Poll Options
+3940	stream_ui_poll_question_label	Question
+3941	stream_ui_poll_results_title	Poll Results
+3942	stream_ui_poll_show_all_votes	Show All
+3943	stream_ui_poll_suggest_an_option_label	Suggest an option
+3947	stream_ui_poll_this_is_already_an_option	This is already an option
+3948	stream_ui_poll_update_comment_label	Update comment
+3949	stream_ui_poll_view_results	View Results
+3950	stream_ui_poll_view_results_error	An error occurred while loading the poll results. Please try again later.
+3951	stream_ui_poll_vote_counts	%d votes
+3953	stream_ui_search_input_clear_icon_content_description	Clear
+120	stream_ui_search_results_count[one]	1 result
+121	stream_ui_search_results_count[other]	%d results
+3956	stream_ui_search_results_empty	No results for %1$s
+3958	stream_ui_thread_list_empty_title	No threads here yet…
+122	stream_ui_thread_list_new_threads[one]	%d new thread
+123	stream_ui_thread_list_new_threads[other]	%d new threads
+3959	stream_ui_thread_list_replied_to	replied to: 
+3960	stream_ui_user_status_last_seen	Last seen %1$s
+3961	stream_ui_user_status_last_seen_just_now	Last seen just now
+3962	stream_ui_user_status_online	Online
+3963	stream_ui_yesterday	Yesterday
+3964	strength_builder_cta_tile_body	Create a weightlifting routine to measure how hard your muscles work while training.
+3965	strength_builder_cta_tile_title	Strength Trainer
+3967	strength_workout_close_confirmation_description	Finish to save your activity, or discard without saving.
+3968	strength_workout_close_confirmation_discard	DISCARD ACTIVITY
+3969	strength_workout_close_confirmation_nothing_to_save_description	Nothing is logged yet, so there is nothing to save.
+124	strength_workout_exercise_picker_add_exercises_count[one]	Add Exercise (%d)
+125	strength_workout_exercise_picker_add_exercises_count[other]	Add Exercises (%d)
+126	strength_workout_exercise_picker_apply_count[one]	Apply (%d)
+3973	strength_workout_exercise_picker_create_custom_exercise	Create Custom Exercise
+3976	strength_workout_exercise_picker_filter	Filter
+3977	strength_workout_exercise_picker_filters	Filters
+3979	strength_workout_exercise_picker_filters_subtitle	Choose one or more filters to narrow down your exercise list.
+3980	strength_workout_exercise_picker_movement	Movement
+3981	strength_workout_exercise_picker_muscle_groups	Muscle Groups
+3982	strength_workout_exercise_picker_no_results	NO RESULTS
+3983	strength_workout_exercise_picker_no_results_description	There are no exercises that match your search.
+3984	strength_workout_exercise_picker_remove_filter	Remove filter
+3986	strength_workout_exercise_picker_suggested	SUGGESTED
+3987	strength_workout_exercise_picker_swap_title	Swap Exercise
+3989	strength_workout_finish_confirmation_description	End and save your activity.
+3990	strength_workout_finish_confirmation_finish_and_save	FINISH & SAVE
+3991	strength_workout_finish_confirmation_title	Finished Activity?
+3992	strength_workout_finish_workout	FINISH WORKOUT
+3994	strength_workout_log_circuit	CIRCUIT
+3995	strength_workout_log_empty_title	Workout log is empty.
+3996	strength_workout_log_exercise_complete_cd	complete
+3998	strength_workout_log_set_column	Set
+4000	strength_workout_log_set_cool_down_cd	Cooldown set
+4001	strength_workout_log_set_drop_set	D
+4002	strength_workout_log_set_drop_set_cd	Drop set
+4004	strength_workout_log_set_main_cd	Set %1$d
+4005	strength_workout_log_set_warm_up	W
+4006	strength_workout_log_set_warm_up_cd	Warmup set
+128	strength_workout_log_sets_logged_cd[one]	%1$d of %2$d set logged
+129	strength_workout_log_sets_logged_cd[other]	%1$d of %2$d sets logged
+130	strength_workout_rep_count[one]	%d rep
+131	strength_workout_rep_count[other]	%d reps
+4007	strength_workout_reps_label	Reps
+4008	strength_workout_rest_get_ready_label	Get Ready
+4009	strength_workout_rest_label	Rest
+132	strength_workout_rest_spoken_minutes_cd[one]	%1$d minute
+133	strength_workout_rest_spoken_minutes_cd[other]	%1$d minutes
+134	strength_workout_rest_spoken_seconds_cd[one]	%1$d second
+135	strength_workout_rest_spoken_seconds_cd[other]	%1$d seconds
+4012	strength_workout_rest_start_label	Start
+4013	strength_workout_rest_time_apply	APPLY
+4014	strength_workout_rest_time_minutes_unit	Min
+4015	strength_workout_rest_time_seconds_unit	Sec
+4017	strength_workout_set_drawer_collapse_cd	Collapse set details
+4019	strength_workout_set_drawer_decrease_cd	Decrease %1$s
+4022	strength_workout_set_drawer_discard_set_description	This set will not be saved.
+4023	strength_workout_set_drawer_discard_set_title	Discard Set?
+4024	strength_workout_set_drawer_edit_cd	Edit set
+4025	strength_workout_set_drawer_expand_cd	Expand set details
+4026	strength_workout_set_drawer_finish_set	Finish Set
+4027	strength_workout_set_drawer_increase_cd	Increase %1$s
+4028	strength_workout_set_drawer_last_logged	Last logged
+4029	strength_workout_set_drawer_load_label	Weight (%1$s)
+4030	strength_workout_set_drawer_log_set	Log Set
+4031	strength_workout_set_drawer_maybe	Maybe
+4032	strength_workout_set_drawer_play_video_cd	Play video
+4034	strength_workout_set_drawer_set_logged	Set Logged
+4035	strength_workout_set_drawer_skip_rest	Skip Rest
+4036	strength_workout_set_drawer_swap	Swap
+4039	strength_workout_settings_clasp_description	%1$s clasp
+4040	strength_workout_settings_hide_locations	Hide locations
+4041	strength_workout_settings_location_wrist	Wrist
+4042	strength_workout_settings_show_locations	Show locations
+4043	strength_workout_start_moving_body	Let WHOOP auto-detect your exercises or try adding them manually.

@@ -1,0 +1,8150 @@
+[
+  [
+    "Home",
+    "首页"
+  ],
+  [
+    "Health",
+    "健康"
+  ],
+  [
+    "Humans",
+    "社区"
+  ],
+  [
+    "HIGH",
+    "高"
+  ],
+  [
+    "My Day",
+    "今日"
+  ],
+  [
+    "TODAY'S ACTIVITIES",
+    "今日活动"
+  ],
+  [
+    "ACTIVITY DETECTED",
+    "已检测到活动"
+  ],
+  [
+    "TONIGHT'S SLEEP",
+    "今晚睡眠"
+  ],
+  [
+    "RECOMMENDED BEDTIME",
+    "建议就寝时间"
+  ],
+  [
+    "ALARM OFF",
+    "闹钟已关闭"
+  ],
+  [
+    "SET ALARM",
+    "设置闹钟"
+  ],
+  [
+    "Customize Your Journal",
+    "自定义你的日志"
+  ],
+  [
+    "Track and see behavioral insights over time.",
+    "长期追踪并查看行为洞察。"
+  ],
+  [
+    "SET UP JOURNAL",
+    "设置日志"
+  ],
+  [
+    "WHOOP in 2026",
+    "2026 年 WHOOP 回顾"
+  ],
+  [
+    "EXPLORE 2026",
+    "探索 2026"
+  ],
+  [
+    "See what a year of sleep, movement, and recovery added up to across WHOOP.",
+    "看看这一年的睡眠、运动和恢复在 WHOOP 上累计出了怎样的成果。"
+  ],
+  [
+    "CUSTOMIZE",
+    "自定义"
+  ],
+  [
+    "My Dashboard",
+    "我的仪表盘"
+  ],
+  [
+    "HEART RATE VARIABILITY",
+    "心率变异性"
+  ],
+  [
+    "RESTING HEART RATE",
+    "静息心率"
+  ],
+  [
+    "STEPS",
+    "步数"
+  ],
+  [
+    "HR ZONES 1-3 (WEEKLY)",
+    "心率区间 1-3（每周）"
+  ],
+  [
+    "HR ZONES 4-5 (WEEKLY)",
+    "心率区间 4-5（每周）"
+  ],
+  [
+    "STRENGTH ACTIVITY TIME",
+    "力量训练时间"
+  ],
+  [
+    "VO₂ MAX",
+    "最大摄氧量"
+  ],
+  [
+    "CALORIES",
+    "卡路里"
+  ],
+  [
+    "Wed",
+    "三"
+  ],
+  [
+    "Thu",
+    "四"
+  ],
+  [
+    "Fri",
+    "五"
+  ],
+  [
+    "Sat",
+    "六"
+  ],
+  [
+    "Sun",
+    "日"
+  ],
+  [
+    "Mon",
+    "一"
+  ],
+  [
+    "Tue",
+    "二"
+  ],
+  [
+    "Test with Advanced Labs",
+    "通过 Advanced Labs 检测"
+  ],
+  [
+    "Clinician-reviewed lab results of up to 122+ biomarkers. HSA/FSA eligible.",
+    "由临床医生审核的化验结果，涵盖多达 122+ 项生物标志物。符合 HSA/FSA 资格。"
+  ],
+  [
+    "GO TO ADVANCED LABS",
+    "前往 Advanced Labs"
+  ],
+  [
+    "Explore the WHOOP shop",
+    "逛逛 WHOOP 商店"
+  ],
+  [
+    "New bands, smart apparel, batteries and accessories",
+    "新款表带、智能服饰、电池和配件"
+  ],
+  [
+    "GO TO SHOP",
+    "前往商店"
+  ],
+  [
+    "Get your friend on WHOOP",
+    "邀请好友加入 WHOOP"
+  ],
+  [
+    "Get a 1 month credit for each friend you refer",
+    "每推荐一位好友，即可获得 1 个月抵扣"
+  ],
+  [
+    "Upgrade to a WHOOP MG",
+    "升级到 WHOOP MG"
+  ],
+  [
+    "Unlock our most powerful WHOOP ever, delivering medical-grade Heart Screener technology and more.",
+    "解锁我们有史以来最强大的 WHOOP，带来医疗级心脏筛查技术及更多功能。"
+  ],
+  [
+    "GO TO UPGRADES",
+    "前往升级"
+  ],
+  [
+    "The Notification Center",
+    "通知中心"
+  ],
+  [
+    "Explore your personalized messages each day. View the next card by swiping or tapping the checkmark.",
+    "每天查看你的个性化消息。滑动或点击对勾即可查看下一张卡片。"
+  ],
+  [
+    "One Rep Max is now available in Strength Trainer",
+    "力量训练现已支持单次最大重量（1RM）"
+  ],
+  [
+    "VIEW EXERCISE DETAILS",
+    "查看动作详情"
+  ],
+  [
+    "Find 1RM in the exercise details for eligible weighted exercises.",
+    "在符合条件的负重动作详情中查看 1RM。"
+  ],
+  [
+    "Get ready for January Jumpstart",
+    "为“一月启程”挑战做好准备"
+  ],
+  [
+    "Earn your January Jumpstart achievement by doing a Strain activity on 10 or more days between January 1–31.",
+    "在 1 月 1 日至 31 日期间，至少 10 天完成负荷活动，即可获得“一月启程”成就。"
+  ],
+  [
+    "VIEW CHALLENGE",
+    "查看挑战"
+  ],
+  [
+    "TODAY",
+    "今天"
+  ],
+  [
+    "MEDIUM",
+    "中"
+  ],
+  [
+    "Get deeper health insights, adding your lab results from doctor visits with your 24/7 WHOOP data.",
+    "结合就医化验结果与 24/7 的 WHOOP 数据，获取更深入的健康洞察。"
+  ],
+  [
+    "RESP",
+    "呼吸"
+  ],
+  [
+    "SPO₂",
+    "血氧"
+  ],
+  [
+    "TEMP",
+    "体温"
+  ],
+  [
+    "TODAY'S HIGH STRESS",
+    "今日高压力"
+  ],
+  [
+    "UNLOCK HEALTHSPAN",
+    "解锁健康寿命"
+  ],
+  [
+    "20 more days to unlock your personal Healthspan.",
+    "再坚持 20 天即可解锁你的个人健康寿命。"
+  ],
+  [
+    "Find your humans",
+    "找到你的伙伴"
+  ],
+  [
+    "See the daily metrics of the people you care about and support healthier habits together. ",
+    "查看你关心之人的每日指标，一起养成更健康的习惯。"
+  ],
+  [
+    "See the daily metrics of the people you care about and support healthier habits together.",
+    "查看你关心之人的每日指标，一起养成更健康的习惯。"
+  ],
+  [
+    "SEARCH MEMBERS",
+    "搜索成员"
+  ],
+  [
+    "SEARCH FOR TEAMS",
+    "搜索团队"
+  ],
+  [
+    "My Teams",
+    "我的团队"
+  ],
+  [
+    "Looking for teams?",
+    "在找团队？"
+  ],
+  [
+    "Your teams experience is still accessible. You can create your own or join teams on WHOOP.",
+    "你的团队功能仍可正常使用。你可以在 WHOOP 上创建自己的团队或加入现有团队。"
+  ],
+  [
+    "VIEW ALL TEAMS",
+    "查看全部团队"
+  ],
+  [
+    "WHOOP HUMANS",
+    "WHOOP 社区"
+  ],
+  [
+    "Manage your followers and who you are following",
+    "管理你的粉丝和关注对象"
+  ],
+  [
+    "Referrals & Family",
+    "推荐与家庭"
+  ],
+  [
+    "Refer your friend and get 1 month free when they become a member. They get 1 month free too. It's a win-win.",
+    "推荐好友成为会员，你可免费获得 1 个月，好友也能免费获得 1 个月，双赢！"
+  ],
+  [
+    "REFER YOUR FRIEND",
+    "推荐好友"
+  ],
+  [
+    "Save more with a Family Plan",
+    "家庭计划，省得更多"
+  ],
+  [
+    "Unlock big savings with 2-6 members on one bill.",
+    "2-6 名成员共用一张账单，享受大幅优惠。"
+  ],
+  [
+    "CREATE A FAMILY PLAN",
+    "创建家庭计划"
+  ],
+  [
+    "A WIN FOR YOUR WISHLIST",
+    "心愿单大丰收"
+  ],
+  [
+    "Give them exactly what they’ve been wishing for, and more.",
+    "送出他们梦寐以求的礼物，还有更多惊喜。"
+  ],
+  [
+    "SHOP GIFTS",
+    "选购礼物"
+  ],
+  [
+    "Billing and More",
+    "账单与更多"
+  ],
+  [
+    "Get a free month",
+    "免费获得一个月"
+  ],
+  [
+    "Invite a friend, earn rewards",
+    "邀请好友，赢取奖励"
+  ],
+  [
+    "Shop Accessories",
+    "选购配件"
+  ],
+  [
+    "Gifting",
+    "送礼"
+  ],
+  [
+    "Gift Cards",
+    "礼品卡"
+  ],
+  [
+    "Give something special",
+    "送一份特别的礼物"
+  ],
+  [
+    "For every style, every moment, and every occasion. Discover gifts designed to make an impression",
+    "适合每种风格、每个时刻和每个场合。探索令人印象深刻的精选礼物"
+  ],
+  [
+    "SHOP NOW",
+    "立即选购"
+  ],
+  [
+    "Wear your WHOOP to bed nightly and check back in here to track your sleeps and discover new insights.",
+    "每晚佩戴 WHOOP 入睡，并回到这里查看睡眠记录、发现新的洞察。"
+  ],
+  [
+    "REFER & EARN",
+    "推荐有礼"
+  ],
+  [
+    "GET ONE MONTH FREE",
+    "免费获得一个月"
+  ],
+  [
+    "When you refer, you and a friend will get one month free",
+    "推荐好友后，你和好友都将免费获得一个月"
+  ],
+  [
+    "EXTEND MEMBERSHIP",
+    "延长会员"
+  ],
+  [
+    "Save up to 16% per month by purchasing an extended pre-paid period.",
+    "购买延长的预付周期，每月最高可省 16%。"
+  ],
+  [
+    "GIVE THE GIFT OF WHOOP",
+    "送上 WHOOP 好礼"
+  ],
+  [
+    "Get 1 month free when you give the gift of a WHOOP membership.",
+    "赠送 WHOOP 会员，即可免费获得 1 个月。"
+  ],
+  [
+    "MY WORKOUTS",
+    "我的锻炼"
+  ],
+  [
+    "WHOOP WORKOUTS",
+    "WHOOP 锻炼"
+  ],
+  [
+    "ADVANCED",
+    "高级"
+  ],
+  [
+    "INTERMEDIATE",
+    "中级"
+  ],
+  [
+    "Wear WHOOP to sleep for 3 nights to calibrate",
+    "连续佩戴 WHOOP 睡 3 晚以完成校准"
+  ],
+  [
+    "Wear WHOOP to sleep for 3 nights to unlock",
+    "连续佩戴 WHOOP 睡 3 晚以解锁"
+  ],
+  [
+    "Wear WHOOP to sleep for 6 nights to unlock.",
+    "连续佩戴 WHOOP 睡 6 晚以解锁。"
+  ],
+  [
+    "STRAIN & RECOVERY",
+    "负荷与恢复"
+  ],
+  [
+    "FIRST WEEK WITH WHOOP",
+    "与 WHOOP 的第一周"
+  ],
+  [
+    "Recommended for You",
+    "为你推荐"
+  ],
+  [
+    "Special Occasions",
+    "特别场合"
+  ],
+  [
+    "SuperKnit Bands",
+    "SuperKnit 表带"
+  ],
+  [
+    "SportFlex Bands",
+    "SportFlex 表带"
+  ],
+  [
+    "Gift More Healthy Years",
+    "送出更多健康岁月"
+  ],
+  [
+    "WHOOP Life 12 Month Membership",
+    "WHOOP Life 12 个月会员"
+  ],
+  [
+    "WHOOP Peak 12 Month Membership",
+    "WHOOP Peak 12 个月会员"
+  ],
+  [
+    "5.0 Workweek Essentials Pack",
+    "5.0 工作日必备套装"
+  ],
+  [
+    "5.0 SportFlex Band Pack",
+    "5.0 SportFlex 表带套装"
+  ],
+  [
+    "5.0 Basics Set",
+    "5.0 基础套装"
+  ],
+  [
+    "Lose the band, keep the data.",
+    "摘下手环，数据照常。"
+  ],
+  [
+    "Move freely with apparel designed to hold your WHOOP – for off wrist wearability that suits every lifestyle.",
+    "穿上专为放置 WHOOP 设计的服饰，自由活动——离腕佩戴，适配各种生活方式。"
+  ],
+  [
+    "SHOP WHOOP BODY",
+    "选购 WHOOP Body"
+  ],
+  [
+    "Gifts for Everyone",
+    "送给每个人的礼物"
+  ],
+  [
+    "Digital Gift Card",
+    "电子礼品卡"
+  ],
+  [
+    "CloudKnit Bands",
+    "CloudKnit 表带"
+  ],
+  [
+    "Bicep Bands",
+    "臂带"
+  ],
+  [
+    "Bicep Band Collectors Pack",
+    "臂带收藏套装"
+  ],
+  [
+    "Batteries",
+    "电池"
+  ],
+  [
+    "Lifestyle Apparel ",
+    "生活方式服饰"
+  ],
+  [
+    "Lifestyle Apparel",
+    "生活方式服饰"
+  ],
+  [
+    "Categories",
+    "分类"
+  ],
+  [
+    "Bands",
+    "表带"
+  ],
+  [
+    "Men's Apparel",
+    "男装"
+  ],
+  [
+    "Women's Apparel",
+    "女装"
+  ],
+  [
+    "Shop All",
+    "查看全部"
+  ],
+  [
+    "LOGOUT",
+    "退出登录"
+  ],
+  [
+    "Shopping in United States",
+    "购物地区：美国"
+  ],
+  [
+    "Upgrade to Access",
+    "升级以解锁"
+  ],
+  [
+    "The most powerful WHOOP ever, medical-grade health and performance insights.",
+    "有史以来最强大的 WHOOP，带来医疗级健康与表现洞察。"
+  ],
+  [
+    "EXPLORE UPGRADE OPTIONS",
+    "探索升级选项"
+  ],
+  [
+    "BLOOD PRESSURE INSIGHTS",
+    "血压洞察"
+  ],
+  [
+    "Get blood pressure insights each morning and understand how blood pressure trends affect your performance & wellbeing.",
+    "每天早晨获取血压洞察，了解血压趋势如何影响你的表现与健康。"
+  ],
+  [
+    "Heart Screener detects potential signs of AFib and provides heart health insights.",
+    "心脏筛查可检测潜在的房颤迹象，并提供心脏健康洞察。"
+  ],
+  [
+    "STRAIN VS. RECOVERY",
+    "负荷 vs. 恢复"
+  ],
+  [
+    "What is Recovery?",
+    "什么是恢复？"
+  ],
+  [
+    "What is Strain?",
+    "什么是负荷？"
+  ],
+  [
+    "Light (0-9)",
+    "轻度（0-9）"
+  ],
+  [
+    "Moderate (10-13)",
+    "中等（10-13）"
+  ],
+  [
+    "High (14-17)",
+    "较高（14-17）"
+  ],
+  [
+    "All Out (18-21)",
+    "全力以赴（18-21）"
+  ],
+  [
+    "Balancing Strain and Recovery",
+    "平衡负荷与恢复"
+  ],
+  [
+    "Your Daily Strain Recommendation",
+    "你的每日负荷建议"
+  ],
+  [
+    "Your Training, Decoded",
+    "解读你的训练"
+  ],
+  [
+    "Choose Your Strain Depending on Your Training Goal",
+    "根据训练目标选择你的负荷"
+  ],
+  [
+    "In summary, no training zone is inherently “good” or “bad.” The suitability of each zone depends on your specific goals.",
+    "总之，没有哪个训练区间天生是“好”或“坏”的。每个区间是否适合，取决于你的具体目标。"
+  ],
+  [
+    "BIOMARKERS",
+    "生物标志物"
+  ],
+  [
+    "Add Lab Results",
+    "添加化验结果"
+  ],
+  [
+    "Upload lab test results from doctor visits to track slow, meaningful change in your biomarkers change over time.",
+    "上传就医化验结果，长期追踪生物标志物的缓慢而有意义的变化。"
+  ],
+  [
+    "UPLOAD RESULTS",
+    "上传结果"
+  ],
+  [
+    "Your Privacy Is Our Priority",
+    "你的隐私是我们的首要任务"
+  ],
+  [
+    "Healthspan, Health Monitor, and Stress Monitor are not medical devices and cannot diagnose or manage medical conditions. These features do not provide medical advice. Always consult your doctor for health concerns and never delay or modify medical care based on these features.",
+    "Healthspan、Health Monitor 和 Stress Monitor 不是医疗器械，无法诊断或管理疾病。这些功能不提供医疗建议。如有健康问题，请务必咨询医生，切勿因这些功能而延迟或改变医疗护理。"
+  ],
+  [
+    "Member since ",
+    "会员自 "
+  ],
+  [
+    "LEVEL 1",
+    "等级 1"
+  ],
+  [
+    "1 Recoveries",
+    "1 次恢复"
+  ],
+  [
+    "DAY STREAK",
+    "连续天数"
+  ],
+  [
+    "1 Days",
+    "1 天"
+  ],
+  [
+    "0 Days",
+    "0 天"
+  ],
+  [
+    "MY MEMORY",
+    "我的记忆"
+  ],
+  [
+    "Data Highlights",
+    "数据亮点"
+  ],
+  [
+    "1M",
+    "1 个月"
+  ],
+  [
+    "3M",
+    "3 个月"
+  ],
+  [
+    "ALL TIME",
+    "全部时间"
+  ],
+  [
+    "Best Sleep",
+    "最佳睡眠"
+  ],
+  [
+    "Peak Recovery",
+    "最佳恢复"
+  ],
+  [
+    "Max Strain",
+    "最大负荷"
+  ],
+  [
+    "STREAKS",
+    "连续记录"
+  ],
+  [
+    "NOTABLE STATS",
+    "重要统计"
+  ],
+  [
+    "Lowest RHR",
+    "最低静息心率"
+  ],
+  [
+    "Highest RHR",
+    "最高静息心率"
+  ],
+  [
+    "Lowest HRV",
+    "最低 HRV"
+  ],
+  [
+    "Highest HRV",
+    "最高 HRV"
+  ],
+  [
+    "Max Heart Rate",
+    "最大心率"
+  ],
+  [
+    "Longest Sleep",
+    "最长睡眠"
+  ],
+  [
+    "Lowest Recovery",
+    "最低恢复"
+  ],
+  [
+    "Activity Summary",
+    "活动总结"
+  ],
+  [
+    "Start Logging Activities",
+    "开始记录活动"
+  ],
+  [
+    "WHOOP autodetects activities like runs and walks. Add others like cleaning and stretching to help WHOOP autodetect more of what you do and view them all here.",
+    "WHOOP 会自动检测跑步和步行等活动。添加打扫、拉伸等其他活动，帮助 WHOOP 自动识别你更多的日常活动，并在这里集中查看。"
+  ],
+  [
+    "Referrals",
+    "推荐"
+  ],
+  [
+    "Start Referring Friends",
+    "开始推荐好友"
+  ],
+  [
+    "Refer your first friend and get 1 month free when they become a member.",
+    "推荐第一位好友成为会员，即可免费获得 1 个月。"
+  ],
+  [
+    "Grow your community. Your referrals get 1 month free, WHOOP device included.",
+    "壮大你的社区。你推荐的好友可免费获得 1 个月，含 WHOOP 设备。"
+  ],
+  [
+    "+1 month free per referral",
+    "每成功推荐 1 位，免费获得 1 个月"
+  ],
+  [
+    "REFER NOW",
+    "立即推荐"
+  ],
+  [
+    "Strain Seeker",
+    "负荷探索者"
+  ],
+  [
+    "Sleep Specialist",
+    "睡眠专家"
+  ],
+  [
+    "Green Monster",
+    "绿色怪兽"
+  ],
+  [
+    "Your personal health information is encrypted and protected by rigorous security practices so your information is stored securely for your privacy. By using Advanced Labs, you acknowledge and agree to the WHOOP Privacy Policy and Terms of Use.\n\nImportant Note\n\nWHOOP is not a laboratory or a healthcare provider. Any Clinical Report and Insights that you receive through Advanced Labs are developed by independent, third-party laboratories and healthcare providers. WHOOP cannot verify the accuracy of third-party content and is not liable for any errors, omissions, or delays by any third-party laboratory or healthcare provider.\n\nBloodwork testing offered through Advanced Labs is not comprehensive and may omit tests that are relevant to you. Advanced Labs uses artificial intelligence (AI) to generate some of the information. AI can make errors. You are responsible for confirming the information provided by Advanced Labs.\n\nMedical Disclaimer\n\nAny Action Plan and other WHOOP information that you receive is not medical advice and is not intended to diagnose, prevent, monitor, or treat any medical condition, to ascertain the state of your health, or to substitute for professional medical care. The information in your Action Plan and other WHOOP information are provided for the purposes of personalized performance coaching and improving wellness through education. You should consult with your doctor if you have questions about information or results in Advanced Labs.  WHOOP does not have all information relevant to you, so you are responsible for evaluating whether changes to your lifestyle such as diet or exercise routines are appropriate for you.",
+    "你的个人健康信息经过加密，并受严格的安全措施保护，因此你的信息会被安全存储以保障隐私。使用 Advanced Labs 即表示你知悉并同意 WHOOP 隐私政策和使用条款。\n\n重要提示\n\nWHOOP 不是实验室或医疗服务提供方。你通过 Advanced Labs 获得的任何临床报告和洞察均由独立的第三方实验室和医疗服务提供方出具。WHOOP 无法核实第三方内容的准确性，也不对任何第三方实验室或医疗服务提供方的错误、遗漏或延迟承担责任。\n\nAdvanced Labs 提供的血液检测并不全面，可能遗漏与你相关的检测项目。Advanced Labs 使用人工智能（AI）生成部分信息。AI 可能会出错，你有责任核实 Advanced Labs 提供的信息。\n\n医疗免责声明\n\n你收到的任何行动计划及其他 WHOOP 信息均不构成医疗建议，也无意用于诊断、预防、监测或治疗任何疾病、判断你的健康状况或替代专业医疗服务。你的行动计划及其他 WHOOP 信息旨在用于个性化运动表现指导和通过教育改善健康。如对 Advanced Labs 的信息或结果有疑问，请咨询医生。WHOOP 并不掌握与你相关的全部信息，因此你有责任评估饮食或运动习惯等生活方式改变是否适合你。"
+  ],
+  [
+    "HORMONAL INSIGHTS",
+    "激素洞察"
+  ],
+  [
+    "You may have data in Health Connect that can be imported into the journal.",
+    "Health Connect 中可能有可以导入日志的数据。"
+  ],
+  [
+    "Learn how your body is impacted by your hormonal cycles with Hormonal Insights. Enable to receive tailored coaching based on your current life stage.",
+    "通过激素洞察了解激素周期如何影响你的身体。启用后即可根据你当前的生命阶段获得个性化指导。"
+  ],
+  [
+    "We deeply care about your health—and that includes your privacy. You can access or erase your data anytime, ensuring you have control over your information.",
+    "我们非常关心你的健康——隐私同样重要。你可以随时访问或删除自己的数据，确保对个人信息拥有控制权。"
+  ],
+  [
+    "DAILY STRESS SUMMARY",
+    "每日压力摘要"
+  ],
+  [
+    "WHOOP provides a daily summary of your cumulative stress.",
+    "WHOOP 每天提供你的累计压力摘要。"
+  ],
+  [
+    "TRAVEL INSIGHTS",
+    "旅行洞察"
+  ],
+  [
+    "Get insights from WHOOP when you travel.",
+    "旅行时从 WHOOP 获取洞察。"
+  ],
+  [
+    "CONVERSATIONAL CHECK INS",
+    "对话式关怀"
+  ],
+  [
+    "Receive notifications based on conversations you've had with WHOOP.",
+    "根据你与 WHOOP 的对话接收通知。"
+  ],
+  [
+    "DATA DRIVEN CHECK INS",
+    "数据驱动的关怀"
+  ],
+  [
+    "Receive notifications based on patterns WHOOP notices in your data.",
+    "根据 WHOOP 在你数据中发现的规律接收通知。"
+  ],
+  [
+    "1 NIGHT TO NEXT UNLOCK",
+    "距下次解锁还有 1 晚"
+  ],
+  [
+    "2 NEW INSIGHTS UNLOCKED",
+    "已解锁 2 项新洞察"
+  ],
+  [
+    "2 NIGHTS TO NEXT UNLOCK",
+    "距下次解锁还有 2 晚"
+  ],
+  [
+    "3 NEW INSIGHTS UNLOCKED",
+    "已解锁 3 项新洞察"
+  ],
+  [
+    "30 DAY AVERAGE",
+    "30 天平均值"
+  ],
+  [
+    "3RD TRIMESTER",
+    "孕晚期"
+  ],
+  [
+    "4 NIGHTS TO NEXT UNLOCK",
+    "距下次解锁还有 4 晚"
+  ],
+  [
+    "ACTIVITY GOAL",
+    "活动目标"
+  ],
+  [
+    "ADD A NEW SHIPPING ADDRESS",
+    "添加新收货地址"
+  ],
+  [
+    "ADD BEHAVIORS",
+    "添加行为"
+  ],
+  [
+    "ADD EXERCISES",
+    "添加动作"
+  ],
+  [
+    "ADD TO JOURNAL",
+    "添加到日志"
+  ],
+  [
+    "ADD TO MEMBERSHIP",
+    "添加到会员"
+  ],
+  [
+    "ADVANCED LABS",
+    "Advanced Labs"
+  ],
+  [
+    "ALARM ON",
+    "闹钟已开启"
+  ],
+  [
+    "ALL INSIGHTS UNLOCKED",
+    "全部洞察已解锁"
+  ],
+  [
+    "AVG HR",
+    "平均心率"
+  ],
+  [
+    "AVOID 1 DAY",
+    "避免 1 天"
+  ],
+  [
+    "AVOID 2 DAYS",
+    "避免 2 天"
+  ],
+  [
+    "AVOID 3 DAYS",
+    "避免 3 天"
+  ],
+  [
+    "AVOID 4 DAYS",
+    "避免 4 天"
+  ],
+  [
+    "AVOID 5 DAYS",
+    "避免 5 天"
+  ],
+  [
+    "AVOID 6 DAYS",
+    "避免 6 天"
+  ],
+  [
+    "AVOID 7 DAYS",
+    "避免 7 天"
+  ],
+  [
+    "AVOID ALCOHOL",
+    "避免饮酒"
+  ],
+  [
+    "AVOID MORNING SUNLIGHT",
+    "避免晨光"
+  ],
+  [
+    "AVOID PROTEIN",
+    "避免摄入蛋白质"
+  ],
+  [
+    "BEHAVIOR GOAL",
+    "行为目标"
+  ],
+  [
+    "BEHAVIOR IMPACT",
+    "行为影响"
+  ],
+  [
+    "BLOOD PRESSURE MONITOR",
+    "血压监测"
+  ],
+  [
+    "BLUETOOTH ADAPTER DISABLED",
+    "蓝牙适配器已停用"
+  ],
+  [
+    "BODY FAT",
+    "体脂"
+  ],
+  [
+    "BOOK A CONSULTATION",
+    "预约咨询"
+  ],
+  [
+    "CALIBRATION TIMELINE",
+    "校准时间线"
+  ],
+  [
+    "COACH MOMENT",
+    "教练时刻"
+  ],
+  [
+    "COMMERCIAL INVOICE",
+    "商业发票"
+  ],
+  [
+    "COMPLETE CLICK",
+    "COMPLETE CLICK"
+  ],
+  [
+    "CONNECT HEALTH RECORDS",
+    "连接健康记录"
+  ],
+  [
+    "CURRENT PLAN",
+    "当前计划"
+  ],
+  [
+    "DAILY STEPS",
+    "每日步数"
+  ],
+  [
+    "DANGEROUS GOODS",
+    "危险品"
+  ],
+  [
+    "DATA AT",
+    "数据时间"
+  ],
+  [
+    "DATA STREAK",
+    "数据连续天数"
+  ],
+  [
+    "DATA UNAVAILABLE",
+    "数据不可用"
+  ],
+  [
+    "DISABLE LIVE STEPS",
+    "关闭实时步数"
+  ],
+  [
+    "ECG SINUS RHYTHM",
+    "ECG 窦性心律"
+  ],
+  [
+    "EDIT PROFILE",
+    "编辑个人资料"
+  ],
+  [
+    "ENABLE ECG",
+    "启用 ECG"
+  ],
+  [
+    "ENABLE LIVE STEPS",
+    "开启实时步数"
+  ],
+  [
+    "END PLAN",
+    "结束计划"
+  ],
+  [
+    "EVEN HIGHER",
+    "极高"
+  ],
+  [
+    "EXIT PLAN DETAILS",
+    "退出计划详情"
+  ],
+  [
+    "EXPECTED TREND",
+    "预期趋势"
+  ],
+  [
+    "EXPLORE WHOOP",
+    "探索 WHOOP"
+  ],
+  [
+    "EXTENDED ERROR",
+    "扩展错误"
+  ],
+  [
+    "FILL OUT",
+    "填写"
+  ],
+  [
+    "FIRST NAME",
+    "名"
+  ],
+  [
+    "FREQUENTLY RECORDED",
+    "经常记录"
+  ],
+  [
+    "FULL BIOMARKER DATA",
+    "完整生物标志物数据"
+  ],
+  [
+    "FULL BODY",
+    "全身"
+  ],
+  [
+    "FULL DATA",
+    "完整数据"
+  ],
+  [
+    "GENERIC ACTIVITY",
+    "通用活动"
+  ],
+  [
+    "GENERIC BEHAVIOR",
+    "通用行为"
+  ],
+  [
+    "GET READY",
+    "准备"
+  ],
+  [
+    "GETTING STARTED",
+    "入门指南"
+  ],
+  [
+    "GIFT A PANEL",
+    "赠送检测套餐"
+  ],
+  [
+    "GIFT MEMBERSHIP",
+    "赠送会员"
+  ],
+  [
+    "GOOD MORNING, WHOOP",
+    "早上好，WHOOP"
+  ],
+  [
+    "GOOGLE PODCASTS",
+    "Google Podcasts"
+  ],
+  [
+    "HEALTH RECORDS",
+    "健康记录"
+  ],
+  [
+    "HEART RATE ZONE 1-3",
+    "心率区间 1-3"
+  ],
+  [
+    "HELPS WITH",
+    "有助于"
+  ],
+  [
+    "HIGH RECOVERY",
+    "高恢复"
+  ],
+  [
+    "HR ZONES 1-3 TIME",
+    "心率区间 1-3 时间"
+  ],
+  [
+    "HR ZONES 1-5",
+    "心率区间 1-5"
+  ],
+  [
+    "HR ZONES 4-5 TIME",
+    "心率区间 4-5 时间"
+  ],
+  [
+    "IMPACT ON RECOVERY",
+    "对恢复的影响"
+  ],
+  [
+    "IN RANGE",
+    "范围内"
+  ],
+  [
+    "INCORPORATE WHOOP METRICS",
+    "纳入 WHOOP 指标"
+  ],
+  [
+    "KEEP SHOPPING",
+    "继续购物"
+  ],
+  [
+    "LAST NAME",
+    "姓"
+  ],
+  [
+    "LATE LUTEAL",
+    "黄体晚期"
+  ],
+  [
+    "LEAN BODY MASS",
+    "瘦体重"
+  ],
+  [
+    "LEG DAY",
+    "腿日"
+  ],
+  [
+    "LET'S GO",
+    "开始吧"
+  ],
+  [
+    "LINK WORKOUT",
+    "关联锻炼"
+  ],
+  [
+    "LOG MANUALLY",
+    "手动记录"
+  ],
+  [
+    "LOG PERIOD",
+    "记录经期"
+  ],
+  [
+    "LOW RECOVERY",
+    "低恢复"
+  ],
+  [
+    "LOW RECOVERY WITH GOOD SLEEP?",
+    "睡眠不错，恢复却偏低？"
+  ],
+  [
+    "MAXIMUM STREAK",
+    "最长连续天数"
+  ],
+  [
+    "MENSTRUAL CYCLE INSIGHTS",
+    "月经周期洞察"
+  ],
+  [
+    "MONTHS EARNED",
+    "已获得月数"
+  ],
+  [
+    "MORE SAVINGS, MORE BENEFITS",
+    "更多优惠，更多权益"
+  ],
+  [
+    "MORNING ROUTINE",
+    "晨间训练"
+  ],
+  [
+    "MORNING SUNLIGHT",
+    "晨光"
+  ],
+  [
+    "MOST RECENT ACTIVITIES",
+    "最近的活动"
+  ],
+  [
+    "MOST RECENT BEHAVIORS",
+    "最近的行为"
+  ],
+  [
+    "NATIVE FAMILY PLAN",
+    "应用内家庭计划"
+  ],
+  [
+    "NETWORK ERROR",
+    "网络错误"
+  ],
+  [
+    "NEW WORKOUT",
+    "新建锻炼"
+  ],
+  [
+    "NEW YORK",
+    "纽约"
+  ],
+  [
+    "NEXT PREDICTED PERIOD IN",
+    "距下次预计经期还有"
+  ],
+  [
+    "NO ACCESS",
+    "无法访问"
+  ],
+  [
+    "NO ACTION",
+    "NO ACTION"
+  ],
+  [
+    "NOT CHARGED TODAY",
+    "今日不扣款"
+  ],
+  [
+    "NOT CONNECTED",
+    "未连接"
+  ],
+  [
+    "NOT ENOUGH ANSWERS",
+    "回答不足"
+  ],
+  [
+    "NOT SUPPORTED",
+    "不支持"
+  ],
+  [
+    "OUT OF RANGE",
+    "超出范围"
+  ],
+  [
+    "OVER HEAT",
+    "过热"
+  ],
+  [
+    "OVER VOLTAGE",
+    "电压过高"
+  ],
+  [
+    "PACE OF AGING",
+    "衰老速度"
+  ],
+  [
+    "PLACE ORDER",
+    "提交订单"
+  ],
+  [
+    "PREGNANCY - WEEK 32",
+    "孕期 - 第 32 周"
+  ],
+  [
+    "PROMO CODE",
+    "优惠码"
+  ],
+  [
+    "PROMO CODE?",
+    "有优惠码？"
+  ],
+  [
+    "PULL DAY",
+    "拉日"
+  ],
+  [
+    "PUSH DAY",
+    "推日"
+  ],
+  [
+    "REACTIVATION UPSELL",
+    "重新激活优惠"
+  ],
+  [
+    "RECOMMENDED FOR YOU",
+    "为你推荐"
+  ],
+  [
+    "RENEW NOW",
+    "立即续订"
+  ],
+  [
+    "RESPIRATORY RATE",
+    "呼吸频率"
+  ],
+  [
+    "RESTART SUBSCRIPTION",
+    "重新订阅"
+  ],
+  [
+    "RESTORATIVE SLEEP",
+    "恢复性睡眠"
+  ],
+  [
+    "RETURN AND REFUND POLICY",
+    "退货与退款政策"
+  ],
+  [
+    "SAVE ACTIVITIES",
+    "保存活动"
+  ],
+  [
+    "SAVE BEHAVIORS",
+    "保存行为"
+  ],
+  [
+    "SAVE METRIC",
+    "保存指标"
+  ],
+  [
+    "SAVE TARGET",
+    "保存目标"
+  ],
+  [
+    "SEE ALL BIOMARKERS",
+    "查看所有生物标志物"
+  ],
+  [
+    "SEE LESS",
+    "收起"
+  ],
+  [
+    "SEE MORE",
+    "查看更多"
+  ],
+  [
+    "SEGMENTAL BODY COMPOSITION",
+    "节段性身体成分"
+  ],
+  [
+    "SEND INVITES",
+    "发送邀请"
+  ],
+  [
+    "SET YOUR TARGET",
+    "设置你的目标"
+  ],
+  [
+    "SHARE STREAK",
+    "分享连续记录"
+  ],
+  [
+    "SHIPPING LABEL",
+    "运输标签"
+  ],
+  [
+    "SHOP DEVICE",
+    "选购设备"
+  ],
+  [
+    "SLEEP A TON?",
+    "睡得很足？"
+  ],
+  [
+    "SLEEP ARCHITECTURE",
+    "睡眠结构"
+  ],
+  [
+    "SLEEP BREAKDOWN",
+    "睡眠明细"
+  ],
+  [
+    "SLEEP CONSISTENCY",
+    "睡眠一致性"
+  ],
+  [
+    "SLEEP FRAGMENTATION",
+    "睡眠碎片化"
+  ],
+  [
+    "SLEEP IS THE FOUNDATION OF PERFORMANCE",
+    "睡眠是表现的基础"
+  ],
+  [
+    "SLEEP PLANNER",
+    "睡眠规划器"
+  ],
+  [
+    "SLEEP QUALITY",
+    "睡眠质量"
+  ],
+  [
+    "START AN ACTIVITY",
+    "开始活动"
+  ],
+  [
+    "STATISTICS VS. LAST 30 DAYS",
+    "与过去 30 天对比的统计"
+  ],
+  [
+    "STRAIN COACH",
+    "负荷教练"
+  ],
+  [
+    "STRAIN STATISTICS",
+    "负荷统计"
+  ],
+  [
+    "STRENGTH ACTIVITY BREAKDOWN",
+    "力量活动明细"
+  ],
+  [
+    "STRENGTH TRAINING",
+    "力量训练"
+  ],
+  [
+    "TAKE ACTION",
+    "采取行动"
+  ],
+  [
+    "TAKE ECG",
+    "做心电图"
+  ],
+  [
+    "TIME IN BED",
+    "卧床时间"
+  ],
+  [
+    "TIME IN HR ZONE 1-3",
+    "心率 1-3 区时间"
+  ],
+  [
+    "TOO MANY OPEN CONNECTIONS",
+    "打开的连接过多"
+  ],
+  [
+    "TOO MUCH VARIANCE",
+    "波动过大"
+  ],
+  [
+    "TRY IT OUT",
+    "试试看"
+  ],
+  [
+    "TURNING OFF",
+    "正在关闭"
+  ],
+  [
+    "TURNING ON",
+    "正在开启"
+  ],
+  [
+    "UNDEFINED ERROR",
+    "未定义错误"
+  ],
+  [
+    "UNLOCK THE PERFECT NIGHT’S SLEEP",
+    "解锁完美夜间睡眠"
+  ],
+  [
+    "UNSPECIFIED FAILURE",
+    "未指明错误"
+  ],
+  [
+    "UNSUPPORTED TYPE",
+    "不支持的类型"
+  ],
+  [
+    "UPCOMING CLINICIAN VIDEO CALL",
+    "即将进行的临床医生视频通话"
+  ],
+  [
+    "UPGRADE TO WHOOP",
+    "升级到 WHOOP"
+  ],
+  [
+    "UPPER BODY",
+    "上半身"
+  ],
+  [
+    "VERY ELEVATED",
+    "显著升高"
+  ],
+  [
+    "VERY HIGH",
+    "非常高"
+  ],
+  [
+    "VIEW BIOMARKERS",
+    "查看生物标志物"
+  ],
+  [
+    "VIEW DETAILS",
+    "查看详情"
+  ],
+  [
+    "VIEW INSTRUCTIONS",
+    "查看说明"
+  ],
+  [
+    "VIEW MORE IMPACTS",
+    "查看更多影响"
+  ],
+  [
+    "VIEW SOURCES",
+    "查看来源"
+  ],
+  [
+    "VIEW TREND",
+    "查看趋势"
+  ],
+  [
+    "VO2 MAX",
+    "最大摄氧量"
+  ],
+  [
+    "VS. LAST WEEK",
+    "与上周相比"
+  ],
+  [
+    "VS. PREVIOUS 30 DAYS",
+    "与此前 30 天相比"
+  ],
+  [
+    "WEEKLY INCREASE",
+    "每周增长"
+  ],
+  [
+    "WHAT'S INCLUDED",
+    "包含内容"
+  ],
+  [
+    "WITHIN RANGE",
+    "范围内"
+  ],
+  [
+    "YEARS YOUNGER",
+    "年轻年数"
+  ],
+  [
+    "YOGA FLOW",
+    "瑜伽流"
+  ],
+  [
+    "YOUR GOAL",
+    "你的目标"
+  ],
+  [
+    "YOUR PLAN",
+    "你的计划"
+  ],
+  [
+    "ZONE 2 RUN",
+    "2 区跑步"
+  ],
+  [
+    "Learn which behaviors unlock your best self.",
+    "了解哪些行为能让你展现最佳状态。"
+  ],
+  [
+    "days since we've shown the prompt.",
+    "距离上次显示此提示的天数。"
+  ],
+  [
+    "A quick check-in with WHOOP Coach can help you learn how to meet or outperform recommendations.",
+    "与 WHOOP 教练快速沟通，可以帮助你了解如何达到或超越建议。"
+  ],
+  [
+    "A steady **Zone 2** effort to build your aerobic base without adding recovery debt.",
+    "稳定进行**2 区**训练，在不增加恢复负担的情况下打好有氧基础。"
+  ],
+  [
+    "Add activities to your Plan that will help support your set Metric goals.",
+    "在计划中添加活动，以帮助支持你设定的指标目标。"
+  ],
+  [
+    "Add more tests to track your biomarker progress over time.",
+    "添加更多检测，长期追踪你的生物标志物进展。"
+  ],
+  [
+    "Advanced Labs offer 60+ biomarkers to help you understand what's happening inside your body and optimize your health.",
+    "Advanced Labs 提供 60 多种生物标志物，帮助你了解体内状况并优化健康。"
+  ],
+  [
+    "Aim for 7-9 hours of sleep to maximize your Recovery score.",
+    "目标睡眠 7-9 小时，以最大化你的恢复分数。"
+  ],
+  [
+    "Anything else you'd like to share?",
+    "还有什么想分享的吗？"
+  ],
+  [
+    "Are you sure you want to disconnect?",
+    "你确定要断开连接吗？"
+  ],
+  [
+    "Build a streak of consecutive days to stoke the fire. Wear your WHOOP each day to maintain your streak. Miss a day, it resets.",
+    "连续记录天数以点燃火焰。每天佩戴 WHOOP 以保持你的连续记录。中断一天，记录就会重置。"
+  ],
+  [
+    "Clinical care that's one step ahead. Connecting your trends to your labs, like never before.",
+    "领先一步的临床护理。将你的趋势与化验结果联系起来，前所未有。"
+  ],
+  [
+    "Complete your journal entry from September 21.",
+    "补全你 9 月 21 日的日志记录。"
+  ],
+  [
+    "Complete your test to get access to clinician reviewed insights.",
+    "完成检测，获取经临床医生审核的洞察。"
+  ],
+  [
+    "Confirm your cycle phase to unlock personalized hormone insights.",
+    "确认你的周期阶段，解锁个性化激素洞察。"
+  ],
+  [
+    "Congrats on reaching your Sleep Score milestone! See what’s next up on your week one journey.",
+    "恭喜达成睡眠分数里程碑！看看你第一周旅程的下一步是什么。"
+  ],
+  [
+    "Congrats, Nina!\nLet’s review your first week on WHOOP.",
+    "恭喜你，Nina！\n来回顾一下你在 WHOOP 的第一周吧。"
+  ],
+  [
+    "Connect to share your strength work with Peloton.",
+    "连接以将你的力量训练分享到 Peloton。"
+  ],
+  [
+    "Convert your Illustrator layers to shape layers.",
+    "Convert your Illustrator layers to shape layers."
+  ],
+  [
+    "Create your own personal plan by adding activities an behaviors to focus on.",
+    "通过添加要关注的活动和行为，创建你的专属计划。"
+  ],
+  [
+    "Credits are yours to use any time even if you cancel or change your membership.",
+    "积分归你所有，即使你取消或更改会员资格，也可随时使用。"
+  ],
+  [
+    "Discover what's happening inside your body with comprehensive biomarker testing.",
+    "通过全面的生物标志物检测，了解你体内的状况。"
+  ],
+  [
+    "Ending your current plan will hide weekly goal tracking. You can join another plan at anytime.",
+    "结束当前计划将隐藏每周目标追踪。你可以随时加入其他计划。"
+  ],
+  [
+    "Estimated Time in Bed to hit your Sleep Performance goal.",
+    "达到你的睡眠表现目标所需的预计卧床时间。"
+  ],
+  [
+    "Exiting now will undo your changes and remove any new selections. Would you like to continue?",
+    "现在退出将撤销你的更改并移除所有新的选择。是否继续？"
+  ],
+  [
+    "Explore your heart rate zones and more after.",
+    "随后探索你的心率区间及更多内容。"
+  ],
+  [
+    "Founding members joined WHOOP when we first launched. A big thank you to them for their early support!",
+    "创始会员在 WHOOP 首次推出时加入。非常感谢他们一路以来的早期支持！"
+  ],
+  [
+    "Get 1:20 more hours of Zone 1-3 training during activities this week to hit your goal.",
+    "本周在活动中再完成 1:20 的 1-3 区训练，以达成你的目标。"
+  ],
+  [
+    "Get 39 more minutes of Zone 4-5 training during activities this week to hit your goal.",
+    "本周在活动中再完成 39 分钟的 4-5 区训练，以达成你的目标。"
+  ],
+  [
+    "Get alerts when your metrics are out of range.",
+    "当指标超出范围时获取提醒。"
+  ],
+  [
+    "Get clinical lab results and personalized insights to optimize your health.",
+    "获取临床化验结果和个性化洞察，优化你的健康。"
+  ],
+  [
+    "Get muscular load credit for your workout and create a history of all your sets & reps.",
+    "为你的锻炼获得肌肉负荷积分，并建立所有组次和重复次数的记录。"
+  ],
+  [
+    "Get started with Advanced Labs by scheduling your first test.",
+    "预约首次检测，开始使用 Advanced Labs。"
+  ],
+  [
+    "Get started with an annual blood test integrated with your WHOOP data.",
+    "从与你的 WHOOP 数据整合的年度血液检测开始。"
+  ],
+  [
+    "HRV is one of the primary inputs for your WHOOP Recovery score.",
+    "HRV 是你的 WHOOP 恢复分数的主要输入之一。"
+  ],
+  [
+    "Health is where you will see your Advanced Labs results, your WHOOP Age, and much more.",
+    "在“健康”中，你将看到你的 Advanced Labs 结果、WHOOP 年龄以及更多内容。"
+  ],
+  [
+    "Help us improve WHOOP Advanced Labs for you and the entire WHOOP community.",
+    "帮助我们为你和整个 WHOOP 社区改进 WHOOP Advanced Labs。"
+  ],
+  [
+    "How hydrated do you feel?",
+    "你觉得自己补水充足吗？"
+  ],
+  [
+    "How is your mood?",
+    "你的心情如何？"
+  ],
+  [
+    "How is your stress today?",
+    "你今天压力如何？"
+  ],
+  [
+    "How sore are you?",
+    "你的酸痛程度如何？"
+  ],
+  [
+    "How would you rate your energy today?",
+    "你如何评价自己今天的精力？"
+  ],
+  [
+    "If you are reading on a screened device, dim the brightness, use night mode, or wear blue-light blocking glasses to minimize its negative impact.",
+    "如果你在带屏幕的设备上阅读，请调低亮度、使用夜间模式或佩戴防蓝光眼镜，以尽量减少其负面影响。"
+  ],
+  [
+    "If you lose a streak of 30 days or more, you can restore it by wearing your WHOOP for 7 consecutive days. You can only restore a streak within 3 days of losing it.",
+    "如果你失去了 30 天或更长的连续记录，可以通过连续佩戴 WHOOP 7 天来恢复。你只能在失去连续记录后的 3 天内恢复。"
+  ],
+  [
+    "Improve your health and fitness by selecting 1-2 metric goals for the week.",
+    "选择本周的 1-2 个指标目标，改善你的健康和体能。"
+  ],
+  [
+    "In the last hour, you were mostly in the high stress zone. Consider taking a reduce stress session.",
+    "在过去的 1 小时里，你大部分时间处于高压力区。不妨进行一次减压练习。"
+  ],
+  [
+    "Just list your exercises with sets and reps in the order performed and AI does the rest.",
+    "只需按完成顺序列出你的动作、组数和次数，其余交给 AI。"
+  ],
+  [
+    "Keep growing the WHOOP community. For each successful referral, you earn a reward.",
+    "继续壮大 WHOOP 社区。每次成功推荐，你都会获得奖励。"
+  ],
+  [
+    "Learn why your Recovery is in the RED, although your Sleep Performance is above 85%.",
+    "了解你的恢复为何处于红色，尽管你的睡眠表现高于 85%。"
+  ],
+  [
+    "Let Whoop automatically recommend daily activities on your home page.",
+    "让 WHOOP 在你的主页自动推荐每日活动。"
+  ],
+  [
+    "Limited-time cyber deal on your Life upgrade.",
+    "限时网络优惠，升级你的 Life 会员。"
+  ],
+  [
+    "Loading your profile...",
+    "正在加载你的个人资料..."
+  ],
+  [
+    "Make changes that have the biggest impact based on your results, and start to build a better routine.",
+    "根据你的结果做出影响最大的改变，开始建立更好的日常习惯。"
+  ],
+  [
+    "Make your first referral official. They get 1 month free, WHOOP device included.",
+    "正式完成你的首次推荐。他们可免费获得 1 个月会员，并包含 WHOOP 设备。"
+  ],
+  [
+    "Measure and track your stress and get guided breathwork exercises.",
+    "测量并追踪你的压力，获取引导式呼吸练习。"
+  ],
+  [
+    "Monitor the data that is most important to you. You can change your Dashboard at any time.",
+    "监测对你最重要的数据。你可以随时更改你的仪表板。"
+  ],
+  [
+    "Monitor your blood pressure regularly to see how your behaviors impact your cardiovascular health over time.",
+    "定期监测你的血压，了解你的行为如何长期影响心血管健康。"
+  ],
+  [
+    "New behaviors will also be added to your Journal for daily tracking.",
+    "新行为也会添加到你的日志中，用于每日追踪。"
+  ],
+  [
+    "Place your items in their original shipping box along with the commercial invoice.",
+    "将物品连同商业发票放入原包装运输箱中。"
+  ],
+  [
+    "Please check your internet connection and try again.",
+    "请检查你的网络连接并重试。"
+  ],
+  [
+    "Plus, you get rewarded when they become a member.",
+    "此外，当他们成为会员时，你也会获得奖励。"
+  ],
+  [
+    "Reach and maintain a systolic blood pressure below 130 mmHg or reduce by at least 15 mmHg from where you started.",
+    "达到并维持收缩压低于 130 mmHg，或从初始值降低至少 15 mmHg。"
+  ],
+  [
+    "Receive a new set of test every year when your subscription renews.",
+    "每年订阅续期时，你将获得一套新的检测。"
+  ],
+  [
+    "Recommended behaviors are based on your chosen Metrics and support hitting your weekly goal.",
+    "推荐行为基于你选择的指标，有助于达成每周目标。"
+  ],
+  [
+    "Recommended for a complete understanding of your health.",
+    "推荐用于全面了解你的健康。"
+  ],
+  [
+    "Restore your 60 day streak!",
+    "恢复你的 60 天连续记录！"
+  ],
+  [
+    "Saving your profile...",
+    "正在保存你的个人资料..."
+  ],
+  [
+    "Schedule at a location near you or choose a mobile draw from the comfort of your home.",
+    "预约附近的地点，或在家舒适地选择移动采血。"
+  ],
+  [
+    "Securely connect your health records, including conditions, medications, and labs, to add deeper context to your insights.",
+    "安全连接你的健康记录（包括病症、药物和化验结果），为你的洞察增添更深入的背景信息。"
+  ],
+  [
+    "Spending 23 minutes in your highest heart rate zones made this sparring session too strenuous to help your body recover.",
+    "你在最高心率区间停留了 23 分钟，使这次对练过于剧烈，无助于身体恢复。"
+  ],
+  [
+    "Take advantage of your green Recovery by meeting your Strain target of 15.5. Your body is signaling it can take on significant exertion today.",
+    "充分利用你的绿色恢复状态，达到 15.5 的负荷目标。你的身体正发出信号，表明今天可以承受较大的运动量。"
+  ],
+  [
+    "Tap Save to advance through both questions. Progress bar at top fills as you answer. Back is hidden — this variant has back-nav disabled.",
+    "点击“保存”即可依次完成两个问题。顶部进度条会随着你的回答逐步填满。“返回”已隐藏——此变体已禁用返回导航。"
+  ],
+  [
+    "Testing quarterly can help you see the impact of steady habit changes.",
+    "每季度检测一次，有助于你了解持续改变习惯所带来的影响。"
+  ],
+  [
+    "Thank you for your report!",
+    "感谢你的报告！"
+  ],
+  [
+    "The Google Play services resources were not found. Check your project configuration to ensure that the resources are included.",
+    "未找到 Google Play 服务资源。请检查你的项目配置，确保已包含这些资源。"
+  ],
+  [
+    "The more you share, the smarter your insights, coaching, and recommendations become.",
+    "你分享得越多，你的洞察、教练指导和推荐就会越智能。"
+  ],
+  [
+    "There was an issue processing your test. Please try uploading again.",
+    "处理你的检测时出现问题。请尝试重新上传。"
+  ],
+  [
+    "There was too much variance detected between your readings. For the most accurate baseline, please retake your readings.\n\nEnsure you’re in a quiet environment, minimize movement, and keep your arm at heart-level.",
+    "你的读数之间检测到过多差异。为获得最准确的基线，请重新进行读数。\n\n请确保处于安静的环境，尽量减少活动，并让手臂保持与心脏同高。"
+  ],
+  [
+    "This impact is significantly different than the WHOOP Average. Note that impacts can sometimes be affected by other correlated factors that you don’t track.",
+    "这一影响与 WHOOP 平均值有显著差异。请注意，影响有时可能受到其他你未追踪的相关因素影响。"
+  ],
+  [
+    "This was a tough one, glad we made it!",
+    "这次很艰难，很高兴我们做到了！"
+  ],
+  [
+    "Track your blood pressure trends over time and get coaching to improve.",
+    "追踪你随时间的血压趋势，并获得改善指导。"
+  ],
+  [
+    "Unlock the best personalized insights by regularly wearing your WHOOP! Some members create regular routines to remember to charge their WHOOP.",
+    "经常佩戴 WHOOP，解锁最佳的个性化洞察！一些会员会建立固定的日常习惯，提醒自己为 WHOOP 充电。"
+  ],
+  [
+    "Upgrade your WHOOP experience with the latest device.",
+    "用最新设备升级你的 WHOOP 体验。"
+  ],
+  [
+    "Want more tests? Your membership gives you access to purchase additional tests any time.",
+    "想要更多检测？你的会员资格让你随时可以购买额外检测。"
+  ],
+  [
+    "Watch your improvements unfold in your WHOOP data as you make changes to your behaviors that are linked to key biomarkers.",
+    "当你改变与关键生物标志物相关的行为时，在你的 WHOOP 数据中见证改善。"
+  ],
+  [
+    "We couldn't load your QR code.",
+    "我们无法加载你的二维码。"
+  ],
+  [
+    "We exist to improve your life, not invade it. You control your personal data. Read more about our commitment to Data Privacy.",
+    "我们的存在是为了改善你的生活，而非侵扰你的生活。你的个人数据由你掌控。进一步了解我们对数据隐私的承诺。"
+  ],
+  [
+    "We need more data than usual to calculate an impact. Please continue logging responses.",
+    "我们需要比平常更多的数据来计算影响。请继续记录你的回答。"
+  ],
+  [
+    "Wear WHOOP for 3 days straight to reclaim your impressive day streak.",
+    "连续佩戴 WHOOP 3 天，重新夺回你出色的连续纪录。"
+  ],
+  [
+    "Wear WHOOP to sleep for 4 nights to fully calibrate your Recovery Score.",
+    "连续 4 晚佩戴 WHOOP 睡觉，以完全校准你的恢复分数。"
+  ],
+  [
+    "Wear for 4 more days to restore your streak.",
+    "再佩戴 4 天即可恢复你的连续纪录。"
+  ],
+  [
+    "Wear your WHOOP Strap for 7 days straight, keep your streak going. You can do this!",
+    "连续 7 天佩戴 WHOOP 手环，保持你的连续纪录。你可以做到的！"
+  ],
+  [
+    "Wear your WHOOP for 3 days straight to restore your streak.",
+    "连续佩戴 WHOOP 3 天，恢复你的连续纪录。"
+  ],
+  [
+    "What time was your last drink?",
+    "你最后一次喝酒是什么时候？"
+  ],
+  [
+    "What would you like to share?",
+    "你想分享什么？"
+  ],
+  [
+    "When was your last serving?",
+    "你最后一次摄入是什么时候？"
+  ],
+  [
+    "Why do you want to end your subscription?",
+    "你想结束订阅的原因是什么？"
+  ],
+  [
+    "You Got a Push - Aren't you cool?",
+    "你收到了一个推送——你不是很酷吗？"
+  ],
+  [
+    "You can only select up to 30 days.",
+    "你最多只能选择 30 天。"
+  ],
+  [
+    "You didn't log any behaviors for September 21.",
+    "你在 9 月 21 日没有记录任何行为。"
+  ],
+  [
+    "You have one successful referral.",
+    "你有 1 个成功的推荐。"
+  ],
+  [
+    "You have to start monitoring before collecting the results!",
+    "你必须先开始监测，才能收集结果！"
+  ],
+  [
+    "You wore your WHOOP for the last 5 out of 7 nights.",
+    "过去 7 晚中，你有 5 晚佩戴了 WHOOP。"
+  ],
+  [
+    "You're on the waitlist.",
+    "你已在候补名单上。"
+  ],
+  [
+    "Your 1RM is the most weight you can lift for a single rep. WHOOP estimates it from your logged sets so you can track strength gains over time.",
+    "你的 1RM 是你单次重复能举起的最大重量。WHOOP 会根据你记录的训练组进行估算，让你可以随时间追踪力量增长。"
+  ],
+  [
+    "Your Body is currently highly stressed, you’re ready to perform. Try one of these sessions to lower your stress in a few minutes.",
+    "你的身体目前处于高压力状态，你已准备好发挥。试试以下任一训练，几分钟内即可降低压力。"
+  ],
+  [
+    "Your HRV is elevated while your RHR, Respiratory Rate, and Sleep Performance are all typical, resulting in a higher Recovery today.",
+    "你的 HRV 升高，而静息心率、呼吸频率和睡眠表现均正常，因此今天的恢复更高。"
+  ],
+  [
+    "Your Sleep Need is 8:26 hours of sleep. Spend time in bed from 10:55PM to 7:55PM.",
+    "你的睡眠需求是 8:26 小时的睡眠。请在晚上 10:55 至晚上 7:55 期间卧床休息。"
+  ],
+  [
+    "Your clinical report and action plan are outdated based on newer tests you have uploaded.",
+    "根据你上传的较新检测，你的临床报告和行动计划已过时。"
+  ],
+  [
+    "Your clinician will be joining shortly.",
+    "你的临床医生稍后就会加入。"
+  ],
+  [
+    "Your journal isn’t filled out yet. Track daily behaviors to understand their impact and improve your routine.",
+    "你的日志尚未填写。记录每日行为，以了解它们的影响并改善你的日常习惯。"
+  ],
+  [
+    "Your longest streak started on Jun 12, 2023 and ended on Dec 24, 2023.",
+    "你最长的连续纪录从 2023 年 6 月 12 日开始，到 2023 年 12 月 24 日结束。"
+  ],
+  [
+    "Your personalized analysis helps you understand what your results mean for your health and performance—plus what to do next.",
+    "你的个性化分析帮助你了解检测结果对你的健康和表现意味着什么——以及接下来该怎么做。"
+  ],
+  [
+    "Your profile has been successfully updated.",
+    "你的个人资料已成功更新。"
+  ],
+  [
+    "Your respiratory rate, or breathing rate, is the number of breaths you take per minute. It is a general indicator or cardiovascular fitness and is typically very consistent over time.",
+    "你的呼吸频率，也就是你每分钟呼吸的次数。它是一般心血管健康的一项指标，并且通常随时间保持非常稳定。"
+  ],
+  [
+    "Your session has expired. Please reauthenticate.",
+    "你的会话已过期。请重新验证身份。"
+  ],
+  [
+    "You’re right on track with your HR Zone 4-5 Time. Your average is falling slightly, but is still within a healthy range.",
+    "你的心率 4-5 区时间正好处于正轨。你的平均值略有下降，但仍在健康范围内。"
+  ],
+  [
+    "the alarm is disabled, so we don't need to reset anything. Alarm should already be disabled on strap.",
+    "闹钟已禁用，因此我们无需重置任何内容。手环上的闹钟应该已经禁用。"
+  ],
+  [
+    "to unlock your next milestone.",
+    "以解锁下一个里程碑。"
+  ],
+  [
+    "to unlock your whatcha gonna do.",
+    "以解锁你的“接下来要做什么”。"
+  ],
+  [
+    "upgraded your whoop?",
+    "升级了你的 WHOOP？"
+  ],
+  [
+    "AI Chat Journal-Entry Widget",
+    "AI 聊天日志条目小组件"
+  ],
+  [
+    "AI Coach",
+    "AI 教练"
+  ],
+  [
+    "AI Coach Settings",
+    "AI 教练设置"
+  ],
+  [
+    "Account Type",
+    "账户类型"
+  ],
+  [
+    "Active Recovery",
+    "主动恢复"
+  ],
+  [
+    "Add Exercise To Workout",
+    "为锻炼添加运动项目"
+  ],
+  [
+    "Add activity",
+    "添加活动"
+  ],
+  [
+    "Add to your journal",
+    "添加到你的日志"
+  ],
+  [
+    "Alarm Mode",
+    "闹钟模式"
+  ],
+  [
+    "Alarm Saved",
+    "闹钟已保存"
+  ],
+  [
+    "Alarm Set",
+    "闹钟已设置"
+  ],
+  [
+    "Alarm Settings Saving",
+    "正在保存闹钟设置"
+  ],
+  [
+    "Arrhythmia Notification",
+    "心律失常通知"
+  ],
+  [
+    "Avoid caffeine 8 hours before bedtime",
+    "睡前 8 小时避免摄入咖啡因"
+  ],
+  [
+    "Behaviors Calendar",
+    "行为日历"
+  ],
+  [
+    "Blood Oxygen SPO2",
+    "血氧 SPO2"
+  ],
+  [
+    "Blood Pressure",
+    "血压"
+  ],
+  [
+    "Blood Pressure Impacts",
+    "血压影响"
+  ],
+  [
+    "Blood pressure monitor",
+    "血压监测"
+  ],
+  [
+    "Breathwork Recovery",
+    "呼吸训练恢复"
+  ],
+  [
+    "Build New Workout",
+    "创建新锻炼"
+  ],
+  [
+    "Buy membership",
+    "购买会员"
+  ],
+  [
+    "Challenge Closed",
+    "挑战已结束"
+  ],
+  [
+    "Challenge Details",
+    "挑战详情"
+  ],
+  [
+    "Chat with coach",
+    "与教练聊天"
+  ],
+  [
+    "Coach History",
+    "教练历史记录"
+  ],
+  [
+    "Coach Settings",
+    "教练设置"
+  ],
+  [
+    "Comprehensive Health Panel",
+    "综合健康检测套餐"
+  ],
+  [
+    "Confirm Team Name",
+    "确认团队名称"
+  ],
+  [
+    "Connect a Strap",
+    "连接手环"
+  ],
+  [
+    "Copy Workout",
+    "复制锻炼"
+  ],
+  [
+    "Current device ",
+    "当前设备"
+  ],
+  [
+    "Customize Journal Behaviors",
+    "自定义日志行为"
+  ],
+  [
+    "Data Privacy",
+    "数据隐私"
+  ],
+  [
+    "Data Sync",
+    "数据同步"
+  ],
+  [
+    "Day Stress",
+    "当日压力"
+  ],
+  [
+    "Device Settings - Edit Name",
+    "设备设置——编辑名称"
+  ],
+  [
+    "Device Settings - Email Diagnostics",
+    "设备设置——通过电子邮件发送诊断信息"
+  ],
+  [
+    "Device Settings - Erase Strap Data",
+    "设备设置——擦除手环数据"
+  ],
+  [
+    "Device Settings - Firmware Check",
+    "设备设置——固件检查"
+  ],
+  [
+    "Device Settings - Reboot",
+    "设备设置——重启"
+  ],
+  [
+    "Device Settings - Unpair",
+    "设备设置——取消配对"
+  ],
+  [
+    "Disable Alarm",
+    "禁用闹钟"
+  ],
+  [
+    "Discard Workout",
+    "放弃锻炼"
+  ],
+  [
+    "Edit Alarm Type",
+    "编辑闹钟类型"
+  ],
+  [
+    "Edit Workout",
+    "编辑锻炼"
+  ],
+  [
+    "Enable Your Journal",
+    "启用你的日志"
+  ],
+  [
+    "Extend Membership",
+    "延长会员资格"
+  ],
+  [
+    "Female Health Panel",
+    "女性健康检测套餐"
+  ],
+  [
+    "Full Body Strength Training",
+    "全身力量训练"
+  ],
+  [
+    "HR Zones Training",
+    "心率区间训练"
+  ],
+  [
+    "HRV Max",
+    "HRV 最高值"
+  ],
+  [
+    "HRV Min",
+    "HRV 最低值"
+  ],
+  [
+    "Health Connect Primer",
+    "Health Connect 入门指南"
+  ],
+  [
+    "Health Intake",
+    "健康信息登记"
+  ],
+  [
+    "Heart Health",
+    "心脏健康"
+  ],
+  [
+    "Heart Rate Variability (HRV)",
+    "心率变异性（HRV）"
+  ],
+  [
+    "Hide Recovery and Sleep",
+    "隐藏恢复和睡眠"
+  ],
+  [
+    "High Stress Duration",
+    "高压力持续时间"
+  ],
+  [
+    "Holiday Gift: Upgrade to WHOOP Life",
+    "节日礼物：升级到 WHOOP Life"
+  ],
+  [
+    "Hormonal Context",
+    "激素背景"
+  ],
+  [
+    "Hormonal Settings",
+    "激素设置"
+  ],
+  [
+    "In App Upgrade",
+    "应用内升级"
+  ],
+  [
+    "Intrauterine Device (IUD)",
+    "宫内节育器（IUD）"
+  ],
+  [
+    "Journal Notes",
+    "日志备注"
+  ],
+  [
+    "Journal Question",
+    "日志问题"
+  ],
+  [
+    "Journal Questions",
+    "日志问题"
+  ],
+  [
+    "Keep Alarm Mode",
+    "保留闹钟模式"
+  ],
+  [
+    "Keep wearing WHOOP to sleep",
+    "继续佩戴 WHOOP 睡觉"
+  ],
+  [
+    "Labs is Now Health",
+    "Labs 现已更名为 Health"
+  ],
+  [
+    "Learn More with Coach",
+    "通过教练了解更多"
+  ],
+  [
+    "Learn more in WHOOP Coach",
+    "在 WHOOP 教练中了解更多"
+  ],
+  [
+    "Leave Team",
+    "退出团队"
+  ],
+  [
+    "Low Stress Duration",
+    "低压力持续时间"
+  ],
+  [
+    "Lower Blood Pressure",
+    "降低血压"
+  ],
+  [
+    "Manage Membership",
+    "管理会员资格"
+  ],
+  [
+    "Meal Prep Strain",
+    "备餐负荷"
+  ],
+  [
+    "Medium Stress Duration",
+    "中等压力时长"
+  ],
+  [
+    "Membership & Billing Settings",
+    "会员与账单设置"
+  ],
+  [
+    "Membership Comparison Table",
+    "会员对比表"
+  ],
+  [
+    "Membership Extensions",
+    "会员延期"
+  ],
+  [
+    "Membership Management",
+    "会员管理"
+  ],
+  [
+    "Membership and Billing",
+    "会员与账单"
+  ],
+  [
+    "Menstrual Cycle",
+    "月经周期"
+  ],
+  [
+    "Menstrual Cycle Insights",
+    "月经周期洞察"
+  ],
+  [
+    "Mini Health Monitor",
+    "迷你健康监测"
+  ],
+  [
+    "Mini Stress Monitor",
+    "迷你压力监测"
+  ],
+  [
+    "My account",
+    "我的账户"
+  ],
+  [
+    "Nap To Sleep Conversion",
+    "小睡转睡眠换算"
+  ],
+  [
+    "Nap to Sleep",
+    "小睡转睡眠"
+  ],
+  [
+    "No Alarm",
+    "无闹钟"
+  ],
+  [
+    "No activity",
+    "无活动"
+  ],
+  [
+    "No health report is available",
+    "暂无健康报告"
+  ],
+  [
+    "No strap is connected",
+    "未连接手环"
+  ],
+  [
+    "No strap is paired",
+    "未配对手环"
+  ],
+  [
+    "Notification - Bedtime Recommendation",
+    "通知 - 就寝时间建议"
+  ],
+  [
+    "Optimal Health",
+    "最佳健康"
+  ],
+  [
+    "Optimal Sleep",
+    "最佳睡眠"
+  ],
+  [
+    "Optimal Strain",
+    "最佳负荷"
+  ],
+  [
+    "PLAN YOUR\nBEDTIME",
+    "规划你的\n就寝时间"
+  ],
+  [
+    "Pair a Whoop device",
+    "配对一个 WHOOP 设备"
+  ],
+  [
+    "Pause Workout",
+    "暂停锻炼"
+  ],
+  [
+    "Peak membership",
+    "PEAK 会员"
+  ],
+  [
+    "Pick a strap",
+    "选择手环"
+  ],
+  [
+    "Post Workout",
+    "锻炼后"
+  ],
+  [
+    "Primary sensor",
+    "主传感器"
+  ],
+  [
+    "Recovery Deep Dive",
+    "恢复深度分析"
+  ],
+  [
+    "Recovery Deep Dive – Key Stat",
+    "恢复深度分析 – 关键指标"
+  ],
+  [
+    "Recovery Deep Dive – Trend",
+    "恢复深度分析 – 趋势"
+  ],
+  [
+    "Recovery Details",
+    "恢复详情"
+  ],
+  [
+    "Recovery Factors",
+    "恢复因素"
+  ],
+  [
+    "Recovery Graph",
+    "恢复图表"
+  ],
+  [
+    "Recovery Session",
+    "恢复时段"
+  ],
+  [
+    "Recovery Time Range",
+    "恢复时间范围"
+  ],
+  [
+    "Relative Blood Pressure",
+    "相对血压"
+  ],
+  [
+    "Remove Strap",
+    "移除手环"
+  ],
+  [
+    "Rename Workout",
+    "重命名锻炼"
+  ],
+  [
+    "Renew your subscription now",
+    "立即续订你的订阅"
+  ],
+  [
+    "Resting Heart Rate (RHR)",
+    "静息心率（RHR）"
+  ],
+  [
+    "Restorative Sleep",
+    "恢复性睡眠"
+  ],
+  [
+    "Review Sleep - Sleep Needed",
+    "回顾睡眠 - 所需睡眠"
+  ],
+  [
+    "Save Workout",
+    "保存锻炼"
+  ],
+  [
+    "Saving Workout",
+    "正在保存锻炼"
+  ],
+  [
+    "Select Calendar Date",
+    "选择日历日期"
+  ],
+  [
+    "Set Alarm Time (Noon)",
+    "设置闹钟时间（中午）"
+  ],
+  [
+    "Set Alarm Waketime Prompt",
+    "设置闹钟唤醒时间提示"
+  ],
+  [
+    "Set up your personalized alarm",
+    "设置你的个性化闹钟"
+  ],
+  [
+    "Set up your profile",
+    "设置你的个人资料"
+  ],
+  [
+    "Set up your sleep routine",
+    "设置你的睡眠作息"
+  ],
+  [
+    "Settings - Device Settings",
+    "设置 - 设备设置"
+  ],
+  [
+    "Settings - Hormonal Insights",
+    "设置 - 激素洞察"
+  ],
+  [
+    "Settings - Journal",
+    "设置 - 日志"
+  ],
+  [
+    "Settings - My Account",
+    "设置 - 我的账户"
+  ],
+  [
+    "Share your referral link",
+    "分享你的推荐链接"
+  ],
+  [
+    "Single Referral",
+    "单次推荐"
+  ],
+  [
+    "Sleep Awake",
+    "睡眠 - 清醒"
+  ],
+  [
+    "Sleep Consistency",
+    "睡眠一致性"
+  ],
+  [
+    "Sleep Data Required",
+    "需要睡眠数据"
+  ],
+  [
+    "Sleep Deep Dive",
+    "睡眠深度分析"
+  ],
+  [
+    "Sleep Deep Dive – Key Stat",
+    "睡眠深度分析 – 关键指标"
+  ],
+  [
+    "Sleep Deep Dive – Trend",
+    "睡眠深度分析 – 趋势"
+  ],
+  [
+    "Sleep Deep Sleep",
+    "睡眠 - 深睡"
+  ],
+  [
+    "Sleep Efficiency",
+    "睡眠效率"
+  ],
+  [
+    "Sleep Information",
+    "睡眠信息"
+  ],
+  [
+    "Sleep Insights",
+    "睡眠洞察"
+  ],
+  [
+    "Sleep Light Sleep",
+    "睡眠 - 浅睡"
+  ],
+  [
+    "Sleep Needed - Open",
+    "所需睡眠 - 开放"
+  ],
+  [
+    "Sleep Rem Sleep",
+    "睡眠 - 快速眼动睡眠"
+  ],
+  [
+    "Sleep Stress",
+    "睡眠压力"
+  ],
+  [
+    "Sleep Time Range",
+    "睡眠时间范围"
+  ],
+  [
+    "Sleep by 10:45 pm",
+    "晚上 10:45 前入睡"
+  ],
+  [
+    "Sleep in Dark Room",
+    "在黑暗的房间中睡眠"
+  ],
+  [
+    "Start Workout",
+    "开始锻炼"
+  ],
+  [
+    "Start activity",
+    "开始活动"
+  ],
+  [
+    "Steady Sleep Rhythm",
+    "稳定睡眠节律"
+  ],
+  [
+    "Strain Deep Dive",
+    "负荷深度分析"
+  ],
+  [
+    "Strain Deep Dive – Key Stat",
+    "负荷深度分析 – 关键指标"
+  ],
+  [
+    "Strain Deep Dive – Trend",
+    "负荷深度分析 – 趋势"
+  ],
+  [
+    "Strain Zone 1",
+    "负荷区间 1"
+  ],
+  [
+    "Strain Zone 2",
+    "负荷区间 2"
+  ],
+  [
+    "Strain Zone 3",
+    "负荷区间 3"
+  ],
+  [
+    "Strain Zone 4",
+    "负荷区间 4"
+  ],
+  [
+    "Strain Zone 5",
+    "负荷区间 5"
+  ],
+  [
+    "Strain and Recovery",
+    "负荷与恢复"
+  ],
+  [
+    "Strap Generation",
+    "手环代际"
+  ],
+  [
+    "Strap Not Connected",
+    "手环未连接"
+  ],
+  [
+    "Strap Settings",
+    "手环设置"
+  ],
+  [
+    "Strap Vibration",
+    "手环振动"
+  ],
+  [
+    "Strap locked",
+    "手环已锁定"
+  ],
+  [
+    "Strength Training",
+    "力量训练"
+  ],
+  [
+    "Strength Training Time",
+    "力量训练时长"
+  ],
+  [
+    "Stress During Non Strain",
+    "非负荷期间的压力"
+  ],
+  [
+    "Stress During Sleep",
+    "睡眠期间的压力"
+  ],
+  [
+    "Stress Hr Graph",
+    "压力心率图表"
+  ],
+  [
+    "Team Name",
+    "团队名称"
+  ],
+  [
+    "Team Overview",
+    "团队概览"
+  ],
+  [
+    "Team Recovery",
+    "团队恢复"
+  ],
+  [
+    "Team Sleep",
+    "团队睡眠"
+  ],
+  [
+    "Team Strain",
+    "团队负荷"
+  ],
+  [
+    "Tonight's Sleep",
+    "今晚的睡眠"
+  ],
+  [
+    "Training Tips",
+    "训练建议"
+  ],
+  [
+    "Unpause Membership",
+    "恢复会员资格"
+  ],
+  [
+    "Update Alarm",
+    "更新闹钟"
+  ],
+  [
+    "Upgrade Required",
+    "需要升级"
+  ],
+  [
+    "Upgrade to WHOOP Life",
+    "升级到 WHOOP Life"
+  ],
+  [
+    "View Profile",
+    "查看个人资料"
+  ],
+  [
+    "WHOOP Workout",
+    "WHOOP 锻炼"
+  ],
+  [
+    "Workout Builder",
+    "锻炼构建器"
+  ],
+  [
+    "Workout Settings could not be saved",
+    "无法保存锻炼设置"
+  ],
+  [
+    "Yesterday's journal",
+    "昨天的日志"
+  ],
+  [
+    "After accounting for other influences, Meditation has a -11% impact on your Recovery.",
+    "在排除其他影响因素后，冥想对你的恢复有 -11% 的影响。"
+  ],
+  [
+    "It's official. You're in the top 50% of referrers.",
+    "正式确认：你已跻身推荐人前 50%。"
+  ],
+  [
+    "Reach and maintain a BMI below 30 or lose at least 5% of your starting weight.",
+    "达到并维持 BMI 低于 30，或至少减掉初始体重的 5%。"
+  ],
+  [
+    "We recommend progressively improving by 5% each week until your 30 Day average is 75% or more.",
+    "我们建议每周逐步提升 5%，直到你的 30 天平均值达到 75% 或以上。"
+  ],
+  [
+    "Your 8:18 hours of sleep led to an 87% Recovery, indicating your body is primed to perform.",
+    "你 8:18 小时的睡眠带来了 87% 的恢复，说明你的身体已做好发挥的准备。"
+  ],
+  [
+    "Your HRV is up 12% this week. You're primed for a harder session today, so try to lock in your training before 6 pm.",
+    "本周你的 HRV 上升了 12%。你今天已准备好进行强度更高的训练，尽量在下午 6 点前完成训练。"
+  ],
+  [
+    "MEMORY",
+    "记忆"
+  ],
+  [
+    "Allow WHOOP to remember details from past conversations to provide personalized guidance. \nAll data is stored securely by WHOOP and never shared with a third party.",
+    "允许 WHOOP 记住过往对话中的细节，以提供个性化指导。\n所有数据均由 WHOOP 安全存储，绝不与第三方共享。"
+  ],
+  [
+    "Data privacy",
+    "数据隐私"
+  ],
+  [
+    "Automatically open your Journal each morning to log yesterday's behaviors.",
+    "每天早上自动打开你的日志，记录昨天的行为。"
+  ],
+  [
+    "DON'T SHOW THE DISMISS JOURNAL MESSAGE",
+    "不再显示“关闭日志”消息"
+  ],
+  [
+    "Wear WHOOP to sleep for 3 more nights to fully calibrate your Recovery Score. Right now, your score is based on general population data.",
+    "再佩戴 WHOOP 睡眠 3 晚，即可完全校准你的恢复分数。目前，你的分数基于一般人群数据。"
+  ],
+  [
+    "vs. last 30 days",
+    "对比过去 30 天"
+  ],
+  [
+    "Unlock behavior insights",
+    "解锁行为洞察"
+  ],
+  [
+    "SEE POPULAR IMPACTS",
+    "查看常见影响"
+  ],
+  [
+    "Understand how your behaviors impact your recovery",
+    "了解你的行为如何影响你的恢复"
+  ],
+  [
+    "Weekly Trends",
+    "每周趋势"
+  ],
+  [
+    "The limited sleep last night increased your sleep debt, while yesterday’s stress likely added to the strain your system is carrying. Red is a protective signal that your body hasn’t fully caught up yet.",
+    "昨晚有限的睡眠增加了你的睡眠债，而昨天的压力可能加重了你身体承受的负荷。红色是一种保护性信号，表明你的身体尚未完全恢复。"
+  ],
+  [
+    "Choose a lighter, recovery-focused day today.",
+    "今天选择更轻松、以恢复为重的一天。"
+  ],
+  [
+    "What support would help you create more space to recover today?",
+    "今天什么样的支持能帮你腾出更多恢复空间？"
+  ],
+  [
+    "LABS SUMMARY",
+    "化验摘要"
+  ],
+  [
+    "Sufficient",
+    "充足"
+  ],
+  [
+    "Out of Range",
+    "超出范围"
+  ],
+  [
+    "Search for Vitamin D, Cortisol, etc.",
+    "搜索维生素 D、皮质醇等"
+  ],
+  [
+    "FILTER & SORT",
+    "筛选与排序"
+  ],
+  [
+    "No Data Available",
+    "暂无可用数据"
+  ],
+  [
+    "1,5-Anhydroglucitol (1,5-AG)",
+    "1,5-脱水葡萄糖醇（1,5-AG）"
+  ],
+  [
+    "Adiponectin",
+    "脂联素"
+  ],
+  [
+    "Adiponectin / Leptin Ratio (LAR)",
+    "脂联素/瘦素比值（LAR）"
+  ],
+  [
+    "Alanine Aminotransferase (ALT)",
+    "丙氨酸氨基转移酶（ALT）"
+  ],
+  [
+    "Albumin",
+    "白蛋白"
+  ],
+  [
+    "Albumin/Globulin Ratio",
+    "白蛋白/球蛋白比值"
+  ],
+  [
+    "Alkaline Phosphatase (ALP)",
+    "碱性磷酸酶（ALP）"
+  ],
+  [
+    "Anion Gap",
+    "阴离子间隙"
+  ],
+  [
+    "Anti-Müllerian Hormone (AMH)",
+    "抗缪勒氏管激素（AMH）"
+  ],
+  [
+    "Apolipoprotein B (ApoB)",
+    "载脂蛋白 B（ApoB）"
+  ],
+  [
+    "Arachidonic Acid (AA)",
+    "花生四烯酸（AA）"
+  ],
+  [
+    "Arachidonic Acid/EPA Ratio (AA/EPA)",
+    "花生四烯酸/EPA 比值（AA/EPA）"
+  ],
+  [
+    "Aspartate Aminotransferase (AST)",
+    "天冬氨酸氨基转移酶（AST）"
+  ],
+  [
+    "Asymmetric Dimethylarginine (ADMA)",
+    "不对称二甲基精氨酸（ADMA）"
+  ],
+  [
+    "Atherogenic Index of Plasma (AIP)",
+    "血浆致动脉粥样硬化指数（AIP）"
+  ],
+  [
+    "BUN/Creatinine Ratio",
+    "BUN/肌酐比值"
+  ],
+  [
+    "Basophil %",
+    "嗜碱性粒细胞百分比"
+  ],
+  [
+    "Basophils",
+    "嗜碱性粒细胞"
+  ],
+  [
+    "Blood Urea Nitrogen",
+    "血尿素氮"
+  ],
+  [
+    "C-Peptide",
+    "C 肽"
+  ],
+  [
+    "Calcium",
+    "钙"
+  ],
+  [
+    "Carbon Dioxide",
+    "二氧化碳"
+  ],
+  [
+    "Chloride",
+    "氯"
+  ],
+  [
+    "Cholesterol / HDL Ratio",
+    "胆固醇/HDL 比值"
+  ],
+  [
+    "Copper (serum)",
+    "铜（血清）"
+  ],
+  [
+    "Corrected Calcium",
+    "校正钙"
+  ],
+  [
+    "Cortisol",
+    "皮质醇"
+  ],
+  [
+    "Creatine Kinase (CK)",
+    "肌酸激酶（CK）"
+  ],
+  [
+    "Creatinine",
+    "肌酐"
+  ],
+  [
+    "Cystatin C",
+    "胱抑素 C"
+  ],
+  [
+    "Cystatin C eGFR",
+    "胱抑素 C eGFR"
+  ],
+  [
+    "DHEA Sulfate",
+    "硫酸脱氢表雄酮（DHEA-S）"
+  ],
+  [
+    "Dihydrotestosterone (DHT)",
+    "双氢睾酮（DHT）"
+  ],
+  [
+    "Docosahexaenoic Acid (DHA)",
+    "二十二碳六烯酸（DHA）"
+  ],
+  [
+    "Docosapentaenoic Acid (DPA)",
+    "二十二碳五烯酸（DPA）"
+  ],
+  [
+    "Eicosapentaenoic Acid (EPA)",
+    "二十碳五烯酸（EPA）"
+  ],
+  [
+    "Eosinophil %",
+    "嗜酸性粒细胞百分比"
+  ],
+  [
+    "Eosinophils",
+    "嗜酸性粒细胞"
+  ],
+  [
+    "Estimated Average Glucose (eAG)",
+    "估算平均血糖（eAG）"
+  ],
+  [
+    "Estimated Glomerular Filtration Rate (eGFR)",
+    "估算肾小球滤过率（eGFR）"
+  ],
+  [
+    "Estradiol",
+    "雌二醇"
+  ],
+  [
+    "FIB-4 Index",
+    "FIB-4 指数"
+  ],
+  [
+    "Ferritin",
+    "铁蛋白"
+  ],
+  [
+    "Folate (Vitamin B9)",
+    "叶酸（维生素 B9）"
+  ],
+  [
+    "Follicle Stimulating Hormone (FSH)",
+    "促卵泡激素（FSH）"
+  ],
+  [
+    "Free Testosterone",
+    "游离睾酮"
+  ],
+  [
+    "Free Testosterone Calculated",
+    "计算游离睾酮"
+  ],
+  [
+    "Fructosamine",
+    "果糖胺"
+  ],
+  [
+    "Gamma-Glutamyl Transferase (GGT)",
+    "γ-谷氨酰转移酶（GGT）"
+  ],
+  [
+    "Globulin",
+    "球蛋白"
+  ],
+  [
+    "Glucose",
+    "葡萄糖"
+  ],
+  [
+    "HDL Cholesterol",
+    "高密度脂蛋白胆固醇"
+  ],
+  [
+    "HDL Large",
+    "大颗粒高密度脂蛋白"
+  ],
+  [
+    "HOMA-IR Score",
+    "HOMA-IR 评分"
+  ],
+  [
+    "Hematocrit",
+    "血细胞比容"
+  ],
+  [
+    "Hemoglobin",
+    "血红蛋白"
+  ],
+  [
+    "Hemoglobin A1c (HbA1c)",
+    "糖化血红蛋白（HbA1c）"
+  ],
+  [
+    "High-Sensitivity C-Reactive Protein (hs-CRP)",
+    "超敏 C 反应蛋白（hs-CRP）"
+  ],
+  [
+    "Homocysteine",
+    "同型半胱氨酸"
+  ],
+  [
+    "IGF-1",
+    "胰岛素样生长因子-1（IGF-1）"
+  ],
+  [
+    "Insulin",
+    "胰岛素"
+  ],
+  [
+    "Iodine",
+    "碘"
+  ],
+  [
+    "Iron",
+    "铁"
+  ],
+  [
+    "Iron % Saturation",
+    "铁饱和度百分比"
+  ],
+  [
+    "LDL Cholesterol",
+    "低密度脂蛋白胆固醇"
+  ],
+  [
+    "LDL Medium",
+    "中颗粒低密度脂蛋白"
+  ],
+  [
+    "LDL Particle Number",
+    "低密度脂蛋白颗粒数"
+  ],
+  [
+    "LDL Pattern",
+    "低密度脂蛋白表型"
+  ],
+  [
+    "LDL Peak Size",
+    "低密度脂蛋白峰值粒径"
+  ],
+  [
+    "LDL Small",
+    "小颗粒低密度脂蛋白"
+  ],
+  [
+    "LDL/HDL Ratio",
+    "低密度/高密度脂蛋白比值"
+  ],
+  [
+    "Leptin",
+    "瘦素"
+  ],
+  [
+    "Linoleic Acid (LA)",
+    "亚油酸（LA）"
+  ],
+  [
+    "Lipoprotein (a)",
+    "脂蛋白(a)"
+  ],
+  [
+    "Lipoprotein-Associated Phospholipase A₂ (LP-PLA₂)",
+    "脂蛋白相关磷脂酶 A₂（LP-PLA₂）"
+  ],
+  [
+    "Luteinizing Hormone (LH)",
+    "促黄体生成素（LH）"
+  ],
+  [
+    "Lymphocyte %",
+    "淋巴细胞百分比"
+  ],
+  [
+    "Lymphocytes",
+    "淋巴细胞"
+  ],
+  [
+    "Magnesium",
+    "镁"
+  ],
+  [
+    "Mean Corpuscular Hemoglobin (MCH)",
+    "平均红细胞血红蛋白含量（MCH）"
+  ],
+  [
+    "Mean Corpuscular Hemoglobin Concentration (MCHC)",
+    "平均红细胞血红蛋白浓度（MCHC）"
+  ],
+  [
+    "Mean Corpuscular Volume (MCV)",
+    "平均红细胞体积（MCV）"
+  ],
+  [
+    "Mean Platelet Volume (MPV)",
+    "平均血小板体积（MPV）"
+  ],
+  [
+    "Monocyte %",
+    "单核细胞百分比"
+  ],
+  [
+    "Monocytes",
+    "单核细胞"
+  ],
+  [
+    "Myeloperoxidase (MPO)",
+    "髓过氧化物酶（MPO）"
+  ],
+  [
+    "Neutrophil %",
+    "中性粒细胞百分比"
+  ],
+  [
+    "Neutrophils",
+    "中性粒细胞"
+  ],
+  [
+    "Non-HDL Cholesterol",
+    "非高密度脂蛋白胆固醇"
+  ],
+  [
+    "Omega-3 Total",
+    "Omega-3 总量"
+  ],
+  [
+    "Omega-6 Total",
+    "Omega-6 总量"
+  ],
+  [
+    "Omega-6/Omega-3 Ratio",
+    "Omega-6/Omega-3 比值"
+  ],
+  [
+    "PSA %, Free",
+    "游离 PSA 百分比"
+  ],
+  [
+    "PSA, Free",
+    "游离 PSA"
+  ],
+  [
+    "Phosphorus",
+    "磷"
+  ],
+  [
+    "Plasma Osmolality",
+    "血浆渗透压"
+  ],
+  [
+    "Platelets",
+    "血小板"
+  ],
+  [
+    "Potassium",
+    "钾"
+  ],
+  [
+    "Progesterone",
+    "孕酮"
+  ],
+  [
+    "Prolactin",
+    "催乳素"
+  ],
+  [
+    "CALCULATING",
+    "计算中"
+  ],
+  [
+    "SESSIONS",
+    "训练记录"
+  ],
+  [
+    "INCREASE RELAXATION",
+    "增强放松"
+  ],
+  [
+    "Guided Breathing",
+    "引导呼吸"
+  ],
+  [
+    "INCREASE ALERTNESS",
+    "提升警觉性"
+  ],
+  [
+    "WHAT IS STRESS?",
+    "什么是压力？"
+  ],
+  [
+    "Stress measures how alert and activated your body is. Stress isn’t always something to avoid - it can be used to help you achieve your goals.",
+    "压力衡量的是你身体的警觉和激活程度。压力并不总是需要避免的——它可以帮你实现目标。"
+  ],
+  [
+    "MEASURING STRESS",
+    "测量压力"
+  ],
+  [
+    "WHOOP measures stress on a scale of 0-3 using motion, HRV and heart rate. The higher your score, the more activated you are.",
+    "WHOOP 利用动作、HRV 和心率，按 0-3 的量表测量压力。分数越高，说明你被激活的程度越高。"
+  ],
+  [
+    "I feel pretty drained today",
+    "我今天感觉挺疲惫的"
+  ],
+  [
+    "What triggered my stress spike?",
+    "是什么导致我的压力骤升？"
+  ],
+  [
+    "SLEEP\nPERFORMANCE",
+    "睡眠\n表现"
+  ],
+  [
+    "HOURS VS. NEEDED",
+    "小时数对比需求"
+  ],
+  [
+    "3 more sleeps to view",
+    "还需 3 晚睡眠才能查看"
+  ],
+  [
+    "SLEEP EFFICIENCY",
+    "睡眠效率"
+  ],
+  [
+    "HIGH SLEEP STRESS",
+    "高睡眠压力"
+  ],
+  [
+    "Poor",
+    "较差"
+  ],
+  [
+    "Last Night's Sleep",
+    "昨晚的睡眠"
+  ],
+  [
+    "HOURS VS. NEEDED (HOURS)",
+    "小时数对比需求（小时）"
+  ],
+  [
+    "HOURS VS. NEEDED (%)",
+    "小时数对比需求（%）"
+  ],
+  [
+    "RESTORATIVE SLEEP (HOURS)",
+    "恢复性睡眠（小时）"
+  ],
+  [
+    "SLEEP DEBT",
+    "睡眠债"
+  ],
+  [
+    "SLEEP STRESS",
+    "睡眠压力"
+  ],
+  [
+    "LOW",
+    "低"
+  ],
+  [
+    " vs. prior 30 days",
+    "相较于之前 30 天"
+  ],
+  [
+    "TYPICAL RANGE",
+    "典型范围"
+  ],
+  [
+    "DURATION",
+    "时长"
+  ],
+  [
+    "AWAKE",
+    "清醒"
+  ],
+  [
+    "LIGHT",
+    "浅睡"
+  ],
+  [
+    "SWS (DEEP)",
+    "SWS（深睡）"
+  ],
+  [
+    "REM",
+    "REM"
+  ],
+  [
+    "Healthy Minimum",
+    "健康最低值"
+  ],
+  [
+    "ASLEEP",
+    "已入睡"
+  ],
+  [
+    "You slept less than two-thirds of your need, so Sleep Sufficiency held back your Sleep Performance. Your efficiency was strong, but your Sleep Stress was elevated, including 20 minutes in the high range. Start winding down by 9:30pm tonight to give your sleep time and deep sleep more room.",
+    "你的睡眠时间不足睡眠需求的三分之二，因此睡眠充足度拉低了你的睡眠表现。你的睡眠效率很高，但睡眠压力偏高，其中有 20 分钟处于高位区间。今晚 9:30 前开始放松下来，为睡眠时间和深度睡眠留出更多空间。"
+  ],
+  [
+    "What was going on in your evening before bed?",
+    "睡前那个晚上你在做什么？"
+  ],
+  [
+    "I stayed up later than usual",
+    "我比平时睡得更晚"
+  ],
+  [
+    "Work kept me up last night",
+    "昨晚工作让我熬夜了"
+  ],
+  [
+    "What is Sleep Efficiency?",
+    "什么是睡眠效率？"
+  ],
+  [
+    "Sleep Efficiency measures how much of your time in bed you actually spent asleep, removing any periods of awake time. It's scored on a 0-100% scale:",
+    "睡眠效率衡量的是你在床上的时间中实际入睡的比例，其中不含任何清醒时段。它按 0-100% 的尺度评分："
+  ],
+  [
+    "High (85%+) Sleep Efficiency is considered optimal, meaning you need to spend less time in bed to get sufficient sleep. If your efficiency is lower than 85%, behaviors like removing any bright lights or noises in your sleep environment can help you to improve it over time.",
+    "高（85%+）睡眠效率被认为是理想的，这意味着你只需在床上花更少的时间就能获得充足的睡眠。如果你的睡眠效率低于 85%，消除睡眠环境中的强光或噪音等做法可以帮助你逐步改善。"
+  ],
+  [
+    "What is Sleep Stress?",
+    "什么是睡眠压力？"
+  ],
+  [
+    "Sleep Stress measures the amount of time spent in the high stress zone during sleep. High sleep stress can sometimes indicate lower-quality or disruptive sleep.",
+    "睡眠压力衡量的是睡眠期间处于高压力区间的时间量。高睡眠压力有时可能表明睡眠质量较低或睡眠受到干扰。"
+  ],
+  [
+    "WHOOP measures stress by taking a reading of your heart rate (HR) and heart rate variability (HRV) in the moment. Your present reading is then compared to a personalized baseline to calculate your stress score.",
+    "WHOOP 通过读取当下的心率（HR）和心率变异性（HRV）来测量压力。然后将当前读数与个性化基线进行比较，计算出你的压力分数。"
+  ],
+  [
+    "What is Sleep Consistency?",
+    "什么是睡眠一致性？"
+  ],
+  [
+    "Sleep Consistency measures how similar your bed and wake times are over a 4-day period. It's scored on a 0-100% scale:",
+    "睡眠一致性衡量的是你在 4 天内就寝时间和起床时间的相似程度。它按 0-100% 的尺度评分："
+  ],
+  [
+    "High (80%+): Optimal for health and performance.",
+    "高（80%+）：对健康和表现最佳。"
+  ],
+  [
+    "Moderate (70-80%): Sufficient for getting by.",
+    "中等（70-80%）：足以应对日常。"
+  ],
+  [
+    "Low (<70%): Can disrupt your circadian rhythm, leading to poor sleep quality and fatigue.",
+    "低（<70%）：可能扰乱你的昼夜节律，导致睡眠质量差和疲劳。"
+  ],
+  [
+    "Consistent sleep-wake times regulate your internal clock, improving sleep quality, metabolism, and immune function.",
+    "一致的睡眠和觉醒时间会调节你的生物钟，改善睡眠质量、新陈代谢和免疫功能。"
+  ],
+  [
+    "Note: Naps that take place outside of your typical sleep time will hurt your sleep consistency, as they add sleep time that does not align with your typical sleep time. While naps help reduce Sleep Debt, they can actually hurt your Sleep Consistency.",
+    "注意：在通常睡眠时间之外小睡会损害你的睡眠一致性，因为这会增加与你的正常睡眠时间不一致的睡眠时间。虽然小睡有助于减少睡眠债，但实际上可能损害你的睡眠一致性。"
+  ],
+  [
+    "Need tips for improving your Sleep Consistency?",
+    "想要改善睡眠一致性的建议吗？"
+  ],
+  [
+    "What is Sleep Performance?",
+    "什么是睡眠表现？"
+  ],
+  [
+    "How Sleep Performance Is Calculated",
+    "睡眠表现如何计算"
+  ],
+  [
+    "Sleep Performance measures how well you slept last night while helping you optimize your sleep for better long-term health, factoring in sufficiency, consistency, efficiency, and sleep stress. Sleep Performance consists of four metrics that make up the score:\n",
+    "睡眠表现衡量你昨晚的睡眠质量，同时帮助你优化睡眠，以获得更好的长期健康，其中考虑了充足度、一致性、效率和睡眠压力。睡眠表现由四项指标组成，共同构成该分数："
+  ],
+  [
+    "Hours vs. Needed",
+    "实际睡眠时长与所需时长"
+  ],
+  [
+    "This is the percentage of your Sleep Need that you actually got the night before.",
+    "这是你前一晚实际睡眠量占睡眠需求的百分比。"
+  ],
+  [
+    "This compares the timing of last night's sleep to the timing of sleep on the previous four days, and is a measure of how consistent your bed and wake times are.",
+    "这项指标将昨晚的睡眠时间与之前四天的睡眠时间进行比较，衡量你上床和起床时间的一致性。"
+  ],
+  [
+    "This is the percentage of your time in bed that you actually spent asleep.",
+    "这是你实际睡着的时间占在床时间的百分比。"
+  ],
+  [
+    "This is how much time you spent in high stress throughout the night.",
+    "这是你整晚处于高压力状态的时间。"
+  ],
+  [
+    "How can I improve my sleep?",
+    "如何改善我的睡眠？"
+  ],
+  [
+    "You can look at each of the contributors to your Sleep Performance to understand what area you need to focus on most to improve your sleep. Each metric has a defined range for Poor, Sufficient, and Optimal.\n",
+    "你可以查看睡眠表现的各项构成因素，了解最需要关注哪个方面来改善睡眠。每项指标都有明确的较差、充足和最佳范围。"
+  ],
+  [
+    " - Optimal: 85%+\n - Sufficient: 70-85%\n - Poor: <70%",
+    "- 最佳：85%+\n - 充足：70-85%\n - 较差：<70%"
+  ],
+  [
+    " - Optimal: 80%+\n - Sufficient: 70-80%\n - Poor: <70%",
+    "- 最佳：80%+\n - 充足：70-80%\n - 较差：<70%"
+  ],
+  [
+    " - Optimal: <1%\n - Sufficient: 1-5%\n - Poor: >5%",
+    "- 最佳：<1%\n - 充足：1-5%\n - 较差：>5%"
+  ],
+  [
+    "What are the sleep stages?",
+    "什么是睡眠阶段？"
+  ],
+  [
+    "There are 4 sleep stages. Monitoring your sleep ensures you’re spending enough time in the SWS and REM stages for more quality, restorative rest.\n",
+    "共有 4 个睡眠阶段。监测你的睡眠可确保你有足够的时间处于 SWS 和 REM 阶段，从而获得更优质、更具恢复性的休息。"
+  ],
+  [
+    "Awake",
+    "清醒"
+  ],
+  [
+    "Brief periods in the night in which you are awake",
+    "夜间短暂的清醒时段"
+  ],
+  [
+    "Light Sleep",
+    "浅睡"
+  ],
+  [
+    "The transitional stage between awake and restorative stages",
+    "清醒与恢复性睡眠阶段之间的过渡阶段"
+  ],
+  [
+    "Deep/Slow Wave Sleep (SWS)",
+    "深度/慢波睡眠（SWS）"
+  ],
+  [
+    "A physically restorative state where your muscles repair and grow",
+    "身体恢复的状态，肌肉在此过程中修复和生长"
+  ],
+  [
+    "Rapid Eye Movement (REM) Sleep",
+    "快速眼动（REM）睡眠"
+  ],
+  [
+    "A mentally restorative state where your learning and memories are consolidated",
+    "精神恢复的状态，学习和记忆在此过程中得到巩固"
+  ],
+  [
+    "What is sleep need?",
+    "什么是睡眠需求？"
+  ],
+  [
+    "Sleep need is a personalized measure of how much sleep you need for peak performance.\n\nIt’s based on your unique physiology, recent strain, naps, and sleep debt (extra sleep you need to catch up on).\n\nBaseline +  Strain + Sleep Debt - Naps = Sleep Need",
+    "睡眠需求是一项个性化指标，衡量你为达到最佳表现所需的睡眠量。\n\n它基于你独特的生理特点、近期负荷、小睡和睡眠债（需要补足的额外睡眠）。\n\n基线 + 负荷 + 睡眠债 - 小睡 = 睡眠需求"
+  ],
+  [
+    "How do I use Sleep Planner?",
+    "如何使用睡眠规划？"
+  ],
+  [
+    "Sleep Planner recommends an ideal bedtime based on your typical sleep schedule to help you improve Sleep Performance. By default, it balances sleep duration and consistency. If you have an important day ahead, you can adjust your goal to get 100% of your Sleep Need and perform at your best.",
+    "睡眠规划会根据你通常的睡眠作息推荐理想的就寝时间，帮助你改善睡眠表现。默认情况下，它会平衡睡眠时长和一致性。如果你第二天有重要安排，可以调整目标，以达到 100% 的睡眠需求并发挥最佳表现。"
+  ],
+  [
+    "AVG. HIGH STRESS",
+    "平均高压力"
+  ],
+  [
+    "6M",
+    "半年"
+  ],
+  [
+    "You spent an average of 0:00 hours in the high-stress zone while sleeping this month. Keep wearing your WHOOP to see how this changes over time.",
+    "本月你在睡眠时平均有 0:00 小时处于高压力区间。请继续佩戴你的 WHOOP，观察这一数值随时间的变化。"
+  ],
+  [
+    "Dec",
+    "12月"
+  ],
+  [
+    "PODCAST",
+    "播客"
+  ],
+  [
+    "Introducing Stress Monitor",
+    "推出压力监测"
+  ],
+  [
+    "How to Break and Build Habit Loops with Dr. Jud Brewer",
+    "与 Jud Brewer 博士一起学习打破和建立习惯回路"
+  ],
+  [
+    "ARTICLE",
+    "文章"
+  ],
+  [
+    "How Does Stress Impact Our Sleep Patterns?",
+    "压力如何影响我们的睡眠模式？"
+  ],
+  [
+    "Stress is the body's natural response to a physical or mental challenge. It's a measure of how alert or activated your body is at any given time. Outside of chronic stress, stress isn't inherently good or bad - you just want to have the right amount of it depending on your goal or activity. Regulating your stress via breathwork exercises helps you gain more autonomy over your body and reach your performance goals.\n\nWHOOP measures stress by taking a reading of your heart rate (HR) and heart rate variability (HRV) in the moment. Your present reading is then compared to a personalized HRV baseline from the last 14 days and your typical resting heart rate.\n\nSleep Stress measures the stress your body experiences while sleeping. While the human body tends to have more stable vitals while at rest, physiological stress while sleeping can provide insight into your sleep quality.  A Higher Sleep Stress Score can sometimes indicate lower-quality, disruptive sleep. A lower Sleep Stress Score can sometimes indicate better sleep quality. In this case, a lower Sleep Stress Score is actually better.",
+    "压力是身体对生理或心理挑战的自然反应。它衡量你在任何时刻身体的警觉或激活程度。除慢性压力外，压力本身并无好坏之分——你只需根据目标或活动保持适量的压力。通过呼吸练习调节压力，有助于你更好地掌控自己的身体，并实现你的表现目标。\n\nWHOOP 通过即时读取你的心率（HR）和心率变异性（HRV）来测量压力。然后，将你当前的读数与过去 14 天的个性化 HRV 基线以及你的典型静息心率进行比较。\n\n睡眠压力衡量你的身体在睡眠期间所经历的压力。虽然人体在休息时生命体征往往更稳定，但睡眠期间的生理压力可以反映你的睡眠质量。较高的睡眠压力分数有时可能表明睡眠质量较低、容易中断。较低的睡眠压力分数有时可能表明睡眠质量更好。在这种情况下，较低的睡眠压力分数实际上更好。"
+  ],
+  [
+    "MEMBERSHIP & BILLING",
+    "会员与账单"
+  ],
+  [
+    "Your Membership",
+    "你的会员"
+  ],
+  [
+    "RENEWAL",
+    "续费"
+  ],
+  [
+    "Plus tax",
+    "另加税费"
+  ],
+  [
+    "BILLED",
+    "计费周期"
+  ],
+  [
+    "Annually",
+    "每年"
+  ],
+  [
+    "NEXT RENEWAL",
+    "下次续费"
+  ],
+  [
+    "Membership Options",
+    "会员选项"
+  ],
+  [
+    "MANAGE MEMBERSHIP",
+    "管理会员"
+  ],
+  [
+    "Explore membership options",
+    "探索会员选项"
+  ],
+  [
+    "CREATE FAMILY PLAN",
+    "创建家庭计划"
+  ],
+  [
+    "Switch to Family Plan—2-6 members, one bill",
+    "切换到家庭计划——2-6 名成员共用一张账单"
+  ],
+  [
+    "SWITCH BILLING PLAN",
+    "切换计费方案"
+  ],
+  [
+    "Available Upgrade",
+    "可升级"
+  ],
+  [
+    "The most powerful WHOOP ever, delivering medical-grade health and performance insights",
+    "有史以来最强大的 WHOOP，带来医疗级健康与表现洞察"
+  ],
+  [
+    "Everything on WHOOP Peak, plus:",
+    "包含 WHOOP Peak 的全部内容，另有："
+  ],
+  [
+    "Irregular Heart Rhythm Notifications (Not Available Yet)",
+    "不规则心律通知（暂未开放）"
+  ],
+  [
+    "Heart Screener with ECG (Not Available Yet)",
+    "带 ECG 的心脏筛查（暂未开放）"
+  ],
+  [
+    "Blood Pressure Insights for wellness",
+    "血压洞察（健康管理）"
+  ],
+  [
+    "UPGRADE TO WHOOP LIFE",
+    "升级到 WHOOP Life"
+  ],
+  [
+    "MEMBERSHIP EXTENSION",
+    "会员延期"
+  ],
+  [
+    "Choose a Membership Extension Plan",
+    "选择会员延期方案"
+  ],
+  [
+    "6 Months",
+    "6 个月"
+  ],
+  [
+    "12 Months",
+    "12 个月"
+  ],
+  [
+    "24 Months",
+    "24 个月"
+  ],
+  [
+    "Your membership will be renewed automatically at your current rate after the prepaid period.",
+    "预付期结束后，你的会员将按当前价格自动续费。"
+  ],
+  [
+    "Your payment method is used for membership renewals, WHOOP Shop, and other payments. Change anytime.",
+    "你的付款方式将用于会员续费、WHOOP 商店及其他付款。可随时更改。"
+  ],
+  [
+    "CHANGE",
+    "更改"
+  ],
+  [
+    "Saved Payment",
+    "已保存的付款方式"
+  ],
+  [
+    "Unlock Free Months",
+    "解锁免费月份"
+  ],
+  [
+    "Get 1 free month of WHOOP membership for each friend you refer.",
+    "每推荐一位好友，即可免费获得 1 个月 WHOOP 会员。"
+  ],
+  [
+    "SHARE REFERRAL LINK",
+    "分享推荐链接"
+  ],
+  [
+    "Wear WHOOP to sleep 6 more nights to calibrate.",
+    "再佩戴 WHOOP 睡 6 晚以完成校准。"
+  ],
+  [
+    "BLOOD OXYGEN (SPO₂)",
+    "血氧（SPO₂）"
+  ],
+  [
+    "Calibrating Range",
+    "正在校准范围"
+  ],
+  [
+    "SKIN TEMP (FROM BASELINE)",
+    "皮肤温度（相对基线）"
+  ],
+  [
+    "CALIBRATING RANGE",
+    "正在校准范围"
+  ],
+  [
+    "Respiratory rate (RR), the amount of breaths you take per minute while at rest, is a general indicator of cardiovascular fitness.",
+    "呼吸频率（RR）是安静状态下每分钟呼吸的次数，是心血管健康的总体指标。"
+  ],
+  [
+    "Your RR will calibrate after you log 7 recoveries within 90 days. Once calibrated, your health monitor will display your RR daily and let you know whether it is below, near, within, or above your typical range.",
+    "在 90 天内记录 7 次恢复数据后，你的呼吸频率将完成校准。校准完成后，健康监测会每天显示你的呼吸频率，并告知它低于、接近、处于还是高于你的典型范围。"
+  ],
+  [
+    "The respiratory rate monitor is not a medical device. Consult a medical professional before making medical decisions.",
+    "呼吸频率监测不是医疗器械。在作出医疗决定前，请咨询医疗专业人员。"
+  ],
+  [
+    "OPEN TREND VIEW",
+    "打开趋势视图"
+  ],
+  [
+    "HEART RATE SETTINGS",
+    "心率设置"
+  ],
+  [
+    "Heart Rate Zones",
+    "心率区间"
+  ],
+  [
+    "Calculated using the scientifically validated heart rate reserve formula, your heart rate (HR) zones are personalized using your baseline resting HR and maximum HR.",
+    "心率（HR）区间基于经科学验证的心率储备公式计算，并使用你的基线静息心率和最大心率进行个性化设置。"
+  ],
+  [
+    "RESTING HR",
+    "静息心率"
+  ],
+  [
+    "Manual Heart Rate Zones",
+    "手动心率区间"
+  ],
+  [
+    "As your fitness and RHR change, your HR zone ranges are adjusted automatically. You can manually update them if they don't feel normal to you.",
+    "随着体能和静息心率的变化，你的心率区间会自动调整。如果你觉得区间不准确，也可以手动更新。"
+  ],
+  [
+    "ZONE",
+    "区间"
+  ],
+  [
+    "ZONE MIN",
+    "区间下限"
+  ],
+  [
+    "ZONE MAX",
+    "区间上限"
+  ],
+  [
+    "This cyclic hyperventilation exercise involves several rounds of quick inhales and exhales followed by a breath hold. It is designed to activate your nervous system and increase your alertness.",
+    "这种循环过度通气练习包含多轮快速吸气和呼气，随后屏息。它旨在激活你的神经系统并提高警觉性。"
+  ],
+  [
+    "BREATHING REPS",
+    "呼吸次数"
+  ],
+  [
+    "ROUNDS",
+    "轮数"
+  ],
+  [
+    "KRISTEN HOLMES ON INCREASE ALERTNESS",
+    "Kristen Holmes 谈提升警觉性"
+  ],
+  [
+    "About Kristen Holmes",
+    "关于 Kristen Holmes"
+  ],
+  [
+    "START EXERCISE",
+    "开始练习"
+  ],
+  [
+    "This physiological sigh exercise involves several rounds of deep breathing. It is designed to soothe your nervous system and increase your feeling of relaxation.",
+    "这种生理性叹息练习包含多轮深呼吸。它旨在舒缓你的神经系统并增强放松感。"
+  ],
+  [
+    "BREATHING RATE",
+    "呼吸频率"
+  ],
+  [
+    "BASIC",
+    "基础"
+  ],
+  [
+    "5s | 10s",
+    "5 秒 | 10 秒"
+  ],
+  [
+    "KRISTEN HOLMES ON INCREASE RELAXATION",
+    "Kristen Holmes 谈增强放松"
+  ],
+  [
+    "What is Stress?",
+    "什么是压力？"
+  ],
+  [
+    "Stress is the body's natural response to a physical or mental challenge. It's a measure of how alert or activated your body is at any given time.",
+    "压力是身体对身心挑战的自然反应。它衡量你在任意时刻的警觉或激活程度。"
+  ],
+  [
+    "Outside of chronic stress, stress isn't inherently good or bad - you just want to have the right amount of it depending on your goal or activity.",
+    "除慢性压力外，压力本身并无好坏——你只需根据目标或活动获得适量的压力。"
+  ],
+  [
+    "SHARE YOUR HEALTH REPORT",
+    "分享你的健康报告"
+  ],
+  [
+    "Printable report for sharing with your doctor, physician, trainer, or anyone of your choosing.",
+    "可打印的报告，可与你的医生、医师、训练师或任何你选择的人分享。"
+  ],
+  [
+    "Respiratory rate (RR), the amount of breaths you take per minute while at rest, is a general indicator of cardiovascular fitness.\n\nYour RR will calibrate after you log 7 recoveries within 90 days. Once calibrated, your health monitor will display your RR daily and let you know whether it is below, near, within, or above your typical range.\n\nThe respiratory rate monitor is not a medical device.  Consult a medical professional before making medical decisions.",
+    "呼吸频率（RR）是你在静息状态下每分钟的呼吸次数，是心血管健康的一项总体指标。\n\n在你于 90 天内记录 7 次恢复后，你的 RR 将完成校准。校准后，你的健康监测将每天显示你的 RR，并告知你它低于、接近、处于还是高于你的典型范围。\n\n呼吸频率监测功能不是医疗设备。在做出医疗决定前，请咨询医疗专业人士。"
+  ],
+  [
+    "An 'Activity' will automatically generate when you exhibit sustained, significant cardiovascular exertion for at least 10 minutes.",
+    "当你持续进行显著的心血管运动负荷至少 10 分钟时，系统会自动生成一项“活动”。"
+  ],
+  [
+    "Feel in tune with your body",
+    "与身体保持同频"
+  ],
+  [
+    "Unlock insights and guidance aligned with your unique menstrual cycle, and hormonal changes so you can work with your body, not against it.",
+    "解锁与你的月经周期及激素变化相匹配的洞察与指导，让你顺应身体，而非与之对抗。"
+  ],
+  [
+    "You Control Your Data",
+    "你的数据由你掌控"
+  ],
+  [
+    "Are you pregnant?",
+    "你怀孕了吗？"
+  ],
+  [
+    "Your response helps improve the accuracy of your menstrual data and insights.",
+    "你的回答有助于提高你的月经数据与洞察的准确性。"
+  ],
+  [
+    "I'M NOT SURE",
+    "我不确定"
+  ],
+  [
+    "Kristen Holmes is the Global Head of Performance, Principal Scientist at WHOOP. She drives thought leadership. Kristen works with hundreds of the best tactical, professional, surgical, corporate and NCAA teams in the world, helping them interpret WHOOP data to optimize training, recovery, and sleep behavior.\n\nKristen was a 3x All American, 2x Big 10 Athlete in Field Hockey and Basketball, a 7-year member of the U.S. National Field Hockey Team, and one of the most successful coaches in Ivy League History at Princeton University. She has a M.A. in Psychology and Sports Performance.",
+    "Kristen Holmes 是 WHOOP 的全球表现主管兼首席科学家。她积极推动行业思想领导力。Kristen 与全球数百支顶尖的战术、职业、外科、企业和 NCAA 团队合作，帮助他们解读 WHOOP 数据，以优化训练、恢复和睡眠行为。\n\nKristen 在曲棍球和篮球项目中 3 次入选全美最佳阵容、2 次获评 Big 10 运动员，曾是美国国家曲棍球队成员，效力 7 年，也是普林斯顿大学常春藤联盟历史上最成功的教练之一。她拥有心理学与运动表现硕士学位。"
+  ],
+  [
+    "Benefits of Cyclic Hyperventilation",
+    "循环过度通气的益处"
+  ],
+  [
+    "By activating your sympathetic nervous system, this breathing exercise will trigger your body's natural \"fight-or-flight\" response. This is a survival mechanism designed to help your body respond quickly and effectively to a perceived threat.\n\nThis breathing technique will produce adrenaline and norepinephrine, which increases your stress levels. Being in this state for a short period of time will actually help you increase your tolerance to other forms of stress. This functional adaptation is called “hormesis” which has a variety of beneficial mental and physical effects on your body.\n\nThe acute stress generated from this breathing protocol can also prime your body for action, boost physical or cognitive performance, and increase energy levels.",
+    "通过激活你的交感神经系统，这项呼吸练习会触发你身体天然的“战斗或逃跑”反应。这是一种生存机制，旨在帮助你的身体对感知到的威胁做出快速而有效的反应。\n\n这种呼吸技巧会产生肾上腺素和去甲肾上腺素，从而提高你的压力水平。短暂处于这种状态实际上有助于增强你对其他形式压力的耐受能力。这种功能性适应被称为“激效效应（hormesis）”，会对你身体产生多种有益的心理和生理影响。\n\n这种呼吸方案产生的急性压力还能让身体做好行动准备、提升身体或认知表现，并提高能量水平。"
+  ],
+  [
+    "INTRO",
+    "入门"
+  ],
+  [
+    "ELITE",
+    "精英"
+  ],
+  [
+    "Stress is the body’s natural response to a physical or mental challenge. It’s a measure of how alert or activated your body is at any given time.\n",
+    "压力是身体对生理或心理挑战的自然反应。它衡量的是你的身体在任何特定时刻的警觉或激活程度。"
+  ],
+  [
+    "Outside of chronic stress, stress isn’t inherently good or bad - you just want to have the right amount of it depending on your goal or activity.\n",
+    "抛开慢性压力不谈，压力本身并无绝对的好坏之分——你只需要根据自身目标或活动，保持适量的压力。"
+  ],
+  [
+    "If you are in bed, you want your stress level to be low so you can relax and fall asleep easily. If you are in a boxing match, however, a moderate level of stress can actually help boost your performance.",
+    "如果你躺在床上，你会希望自己的压力水平较低，这样才能放松并轻松入睡。然而，如果你正在参加拳击比赛，适度的压力实际上可以帮助提升你的表现。"
+  ],
+  [
+    "Stress Score",
+    "压力分数"
+  ],
+  [
+    "WHOOP measures stress on a scale of 0-3.\n",
+    "WHOOP 以 0-3 的量表来测量压力。"
+  ],
+  [
+    "0.0 - 0.9 - Low",
+    "0.0 - 0.9 - 低"
+  ],
+  [
+    "You may be feeling calm, relaxed, or sleepy.\n",
+    "你可能会感到平静、放松或困倦。"
+  ],
+  [
+    "1.0 - 1.9 - Medium",
+    "1.0 - 1.9 - 中等"
+  ],
+  [
+    "You may be feeling neutral, alert, or mildly activated.\n",
+    "你可能会感到情绪平稳、警觉或轻度激活。"
+  ],
+  [
+    "2.0 - 3.0 - High",
+    "2.0 - 3.0 - 高"
+  ],
+  [
+    "You may be feeling excited, stressed, or highly activated.",
+    "你可能会感到兴奋、有压力或高度激活。"
+  ],
+  [
+    "How WHOOP Measures Stress",
+    "WHOOP 如何测量压力"
+  ],
+  [
+    "WHOOP measures stress by taking a reading of your heart rate (HR) and heart rate variability (HRV) in the moment. Your present reading is then compared to a personalized HRV baseline from the last 14 days and your typical resting heart rate.\n",
+    "WHOOP 通过读取你当下的心率（HR）和心率变异性（HRV）来测量压力。随后，系统会将你当前的读数与你过去 14 天的个性化 HRV 基线以及你的典型静息心率进行比较。"
+  ],
+  [
+    "To help you understand and isolate what impacts your stress levels, Stress Monitor measures your body's physiological stress based on changes to your vitals and breaks down your Stress into three categories:\n",
+    "为了帮助你了解并单独分析影响压力水平的因素，压力监测会根据你生命体征的变化来测量身体的生理压力，并将你的压力细分为三个类别："
+  ],
+  [
+    "Total Day Stress",
+    "全日压力"
+  ],
+  [
+    "Total Day Stress measures the physiological stress your body experiences over the course of the entire day. This includes any physiological stress you experience while exercising or sleeping.\n",
+    "全日压力衡量你的身体在整个一天中所经历的生理压力。这包括你在运动或睡眠期间经历的任何生理压力。"
+  ],
+  [
+    "Non-Activity Stress",
+    "非活动压力"
+  ],
+  [
+    "Non-Activity Stress measures stress experienced outside of Strain activities and Sleep. Reviewing this breakdown can give insight into how your body accumulates and manages physiological stress throughout the day, which can sometimes have emotional or interpersonal triggers.\n",
+    "非活动压力衡量你在负荷活动与睡眠之外所经历的压力。查看这一细分数据，可以深入了解你的身体如何在一天中累积和管理生理压力，而这些压力有时可能由情绪或人际因素触发。"
+  ],
+  [
+    "Sleep Stress measures the stress your body experiences while sleeping to provide insight into your sleep quality. A Higher Sleep Stress Score can sometimes indicate lower-quality, disruptive sleep. A lower Sleep Stress Score can sometimes indicate better sleep quality. In this case, a lower Sleep Stress Score is actually better.\n",
+    "睡眠压力衡量你的身体在睡眠期间经历的压力，帮助你了解自己的睡眠质量。较高的睡眠压力分数有时可能表明睡眠质量较低、易受干扰。较低的睡眠压力分数有时可能表明睡眠质量更好。在这种情况下，睡眠压力分数越低实际上越好。"
+  ],
+  [
+    "Causes of Stress",
+    "压力的成因"
+  ],
+  [
+    "Stress is caused by physical and/or mental stressors. Exercise is an example of a physical stressor that raises your heart rate. Your Stress Monitor can help you track how impactful a workout was and how long its effects persist on your body.\n",
+    "压力由生理和/或心理应激源引起。运动就是一种会提高心率的生理应激源。你的压力监测可以帮助你追踪一次锻炼的影响有多大，以及其效应在身体上持续多长时间。"
+  ],
+  [
+    "Mental stressors, on the other hand, vary from person to person. Public speaking can be very stressful for some, or not at all for others. Your Stress Monitor helps you identify, plan for, and build resilience to your stressors.",
+    "另一方面，心理应激源因人而异。公开演讲对某些人来说可能压力很大，对另一些人来说则完全不会。你的压力监测可以帮助你识别自己的应激源、提前做好规划，并增强你对应激源的韧性。"
+  ],
+  [
+    "Stress and Emotion",
+    "压力与情绪"
+  ],
+  [
+    "The Stress Monitor may not always reflect your emotional state. While emotions can sometimes act as physical stressors, this differs for everyone.\n",
+    "压力监测并不总能反映你的情绪状态。虽然情绪有时会充当生理应激源，但每个人的情况各不相同。"
+  ],
+  [
+    "For some, anger can trigger a higher heart rate, which registers as higher stress. For others, this may not happen. As a result, stress shouldn’t be used as a way to understand how you are feeling.\n",
+    "对某些人来说，愤怒可能引发心率升高，这会被记录为更高的压力。对另一些人来说，这种情况可能不会发生。因此，不应将压力用作了解自己感受的途径。"
+  ],
+  [
+    "Instead, stress should be used to understand how your body and mind are connected. Monitoring your stress helps you identify which situations or thoughts trigger your physiological responses.",
+    "相反，压力应当用来理解你的身体与心灵是如何相互关联的。监测压力有助于你识别哪些情境或想法会引发你的生理反应。"
+  ],
+  [
+    "Acute stress vs. Chronic stress",
+    "急性压力与慢性压力"
+  ],
+  [
+    "Acute stress is short-term, lasting anywhere from a brief moment to a few days. It is usually a physiological response to a specific event. The Stress Monitor helps measure and track acute stress.\n",
+    "急性压力是短期的，持续时间从短暂一刻到几天不等。它通常是对特定事件的生理反应。压力监测可以帮助测量和追踪急性压力。"
+  ],
+  [
+    "Sometimes illness, injury, travel, or other factors can lead to higher stress for a period. Pregnancy can also initially show up as higher stress.\n",
+    "有时，疾病、受伤、旅行或其他因素可能导致压力在一段时间内升高。怀孕初期也可能表现为较高的压力。"
+  ],
+  [
+    "Chronic stress is long-term — lasting several weeks or beyond. While the Stress Monitor does not track chronic stress, you can track long-term trends in your RHR and HRV to measure the effects of stress.",
+    "慢性压力是长期的——持续数周甚至更久。虽然压力监测并不追踪慢性压力，但你可以追踪静息心率和 HRV 的长期趋势，以衡量压力的影响。"
+  ],
+  [
+    "Controlling Stress with Breathwork",
+    "通过呼吸练习控制压力"
+  ],
+  [
+    "Regulating your stress via breathwork exercises helps you gain more autonomy over your body and reach your performance goals.\n",
+    "通过呼吸练习调节压力，能帮助你更好地掌控身体，并实现你的表现目标。"
+  ],
+  [
+    "You can try an \"Increase Relaxation\" session any time you are trying to react to a stressful physical or emotional response or activate the parasympathetic nervous system. Many members enjoy it as a way to wind down at the end of the day and to prepare for bed.\n",
+    "每当你需要应对压力引起的身体或情绪反应，或想激活副交感神经系统时，都可以尝试“增加放松”课程。许多会员喜欢在一天结束时用它来放松身心，为入睡做准备。"
+  ],
+  [
+    "The \"Increase Alertness\" exercise is especially useful when you need to be highly responsive to external stimuli or stay awake if you are feeling tired. Many members enjoy it as a way to prepare for peak performance during the day.\n",
+    "当你需要对外部刺激保持高度敏锐，或因感到疲倦而需要保持清醒时，“提高警觉性”练习尤其有用。许多会员喜欢用它来为白天的最佳状态做准备。"
+  ],
+  [
+    "WORKOUT DETAILS",
+    "锻炼详情"
+  ],
+  [
+    "By WHOOP",
+    "WHOOP 出品"
+  ],
+  [
+    "EST DURATION",
+    "预计时长"
+  ],
+  [
+    "TOTAL SETS",
+    "总组数"
+  ],
+  [
+    "Barbell, Medicine Ball, Dumbbell, Bodyweight",
+    "杠铃、药球、哑铃、自重"
+  ],
+  [
+    "MUSCLE GROUPS",
+    "肌群"
+  ],
+  [
+    "Legs, Chest",
+    "腿部、胸部"
+  ],
+  [
+    "Split Squat - Rear Foot Elevated - L - Dumbbell",
+    "后脚抬高分腿蹲（左）- 哑铃"
+  ],
+  [
+    "Split Squat - Rear Foot Elevated - R - Dumbbell",
+    "后脚抬高分腿蹲（右）- 哑铃"
+  ],
+  [
+    "Squat Jump",
+    "深蹲跳"
+  ],
+  [
+    "Bench Press - Barbell",
+    "杠铃卧推"
+  ],
+  [
+    "Standing Chest Throw - Med Ball",
+    "站姿药球胸前抛投"
+  ],
+  [
+    "Romanian Deadlift - Single Leg - Alternating - Barbell",
+    "单腿交替罗马尼亚硬拉 - 杠铃"
+  ],
+  [
+    "Front Squat - Barbell",
+    "杠铃前蹲"
+  ],
+  [
+    "Instructions",
+    "说明"
+  ],
+  [
+    "Grasp a dumbbell in each hand. Place one leg back behind you on a bench. Squat with the leg that's on the ground and extend your leg to the starting position. Repeat.",
+    "双手各握一只哑铃。将一条腿向后搭在训练凳上。用踩地的腿下蹲，再伸展腿部回到起始姿势。重复。"
+  ],
+  [
+    "Dumbbell",
+    "哑铃"
+  ],
+  [
+    "Legs",
+    "腿部"
+  ],
+  [
+    "Start Tracking Your Progress",
+    "开始追踪你的进度"
+  ],
+  [
+    "Complete a workout using the Split Squat - Rear Foot Elevated - L - Dumbbell exercise, and you’ll see your progress and trends appear here.",
+    "完成一次包含后脚抬高分腿蹲（左）- 哑铃动作的锻炼，你的进度和趋势就会显示在这里。"
+  ],
+  [
+    "One Rep Max (1RM) is now available",
+    "单次最大重量（1RM）现已推出"
+  ],
+  [
+    "One Rep Max (1RM) is your estimated max lift for one rep. Your 1RM can be found below exercise progress for eligible weighted exercises after you log a workout with at least one set of 12 reps or less.",
+    "单次最大重量（1RM）是对你一次重复所能举起的最大重量的估算值。记录一次锻炼，且其中至少有一组完成 12 次或更少次数后，在符合条件的负重动作的动作进度下方，你可以找到你的 1RM。"
+  ],
+  [
+    "EDUCATION",
+    "科普"
+  ],
+  [
+    "Exercise Progress: One Rep Max and Volume Load",
+    "动作进度：单次最大重量与容量负荷"
+  ],
+  [
+    "Strength is built through consistent resistance training over time. Exercise Progress helps you see how your training is translating into meaningful improvements in strength.\n\nBy tracking your One Rep Max alongside Volume Load, you can better understand how your training is contributing to long-term progress.",
+    "力量是通过长期坚持抗阻训练逐步建立的。动作进度可以帮助你了解训练如何转化为切实的力量提升。\n\n通过同时追踪单次最大重量和容量负荷，你可以更好地了解训练如何促进长期进步。"
+  ],
+  [
+    "What is One Rep Max?",
+    "什么是单次最大重量？"
+  ],
+  [
+    "One Rep Max measures the maximum weight you can lift for a single repetition of an exercise and is a widely used measure of strength. It also provides a way to measure intensity—the weight you lift relative to your One Rep Max.\n\nInstead of requiring a maximal lift, WHOOP estimates your One Rep Max for eligible weight-based exercises. Your estimate is based on the weight lifted, number of repetitions completed, manual One Rep Max entries, and your training history. Estimates are most accurate when you train close to failure. To unlock your One Rep Max estimate, log an eligible weight-based exercise for 12 reps or fewer.\n\nEligible exercises are strength exercises performed with a measurable external load where a One Rep Max can be meaningfully estimated. Exercises tracked by time, repetitions, or distance—as well as carries, sled work, throws, assisted movements, and certain explosive exercises—are excluded.\n\nStrength develops gradually, so your One Rep Max may not change after every workout. As you continue training, your estimate updates to reflect changes in your long-term strength. To keep your estimate current, WHOOP recommends logging the exercise again if it has been more than four weeks since your last One Rep Max estimate.",
+    "单次最大重量衡量的是某个动作单次重复能举起的最大重量，是一项广泛使用的力量指标。它还提供了一种衡量强度的方法——即你举起的重量相对于单次最大重量的比例。\n\nWHOOP 无需你进行极限试举，而是为符合条件的负重动作估算单次最大重量。你的估算值基于举起的重量、完成的次数、手动录入的单次最大重量以及你的训练历史。当你训练到接近力竭时，估算结果最准确。要解锁单次最大重量估算值，请记录一个完成次数不超过 12 次的符合条件的负重动作。\n\n符合条件的动作是指使用可测量的外部负荷进行、且能够合理估算单次最大重量的力量动作。按时间、次数或距离记录的动作——以及负重行走、雪橇训练、抛掷、辅助动作和某些爆发力动作——均不纳入估算范围。\n\n力量会逐步发展，因此你的单次最大重量可能不会在每次锻炼后都发生变化。随着你持续训练，估算值会更新，以反映你长期力量水平的变化。为了让估算值保持最新，如果距你上次估算单次最大重量已超过 4 周，WHOOP 建议再次记录该动作。"
+  ],
+  [
+    "What is Volume vs. Volume Load?",
+    "容量与容量负荷分别是什么？"
+  ],
+  [
+    "Volume measures the total amount of repetitions you completed. It’s calculated based on the type of exercise:\n\n • For weight-focused exercises, we use Volume Load: sets × reps × weight lifted.\n • For rep- or time-based exercises, we use Volume: total reps or time completed.\n\nBoth are great ways to track training stress, spot trends, and monitor progress in muscle growth, endurance, or capacity.\n\nTracking Volume (or Volume Load) ensures you’re progressing—and not doing too little (or too much).",
+    "容量衡量你完成的总次数。它根据动作类型进行计算：\n\n • 对于以重量为主的动作，我们使用容量负荷：组数 × 次数 × 举起的重量。\n • 对于以次数或时间为主的动作，我们使用容量：完成的总次数或总时长。\n\n两者都是追踪训练压力、发现趋势，以及监测肌肉增长、耐力或体能进展的好方法。\n\n追踪容量（或容量负荷）可确保你在不断进步——既不会练得太少，也不会练得太多。"
+  ],
+  [
+    "Why do they matter?",
+    "它们为什么重要？"
+  ],
+  [
+    "Together, Volume and One Rep Max provide a more complete picture of your training for externally loaded exercises.\n\n • Volume reflects the amount of training performed.\n • One Rep Max reflects how your strength changes over time and helps you understand the intensity of the weight you’re lifting relative to your current capability.\n\nTogether, they provide a more complete picture of your progress and can help you identify when it may be time to adjust your training. Volume Load shows the training you’re doing, while One Rep Max shows how your body is adapting to that training.\n\nStrength supports everyday mobility as you age. Whether you’re hiking a mountain or lifting your child, greater strength means greater freedom to move with confidence.",
+    "对于使用外部负荷的动作，容量与单次最大重量结合，可以更全面地反映你的训练情况。\n\n • 容量反映已完成的训练量。\n • 单次最大重量反映你的力量随时间的变化，并帮助你了解所举重量相对于你当前能力的强度。\n\n两者结合，可以更全面地反映你的进步，并帮助你判断何时可能需要调整训练。容量负荷显示你正在进行的训练，而单次最大重量则显示你的身体如何适应这些训练。\n\n随着年龄增长，力量有助于维持日常活动能力。无论你是登山徒步，还是抱起孩子，更强的力量都意味着能更自由、更自信地活动。"
+  ],
+  [
+    "What should I look for?",
+    "我应该关注什么？"
+  ],
+  [
+    "If you’re training to build muscle, increase endurance, or improve work capacity, look for a gradual upward trend in your Volume Load over time. Occasional dips often reflect deload or recovery weeks and are a normal part of long-term progress. If your trend remains flat for several weeks and that’s not intentional, consider adjusting your training or prioritizing recovery.\n\nYour estimated One Rep Max reflects your current strength. Improvements indicate you’re getting stronger, while little or no change may simply mean you’re maintaining strength or focusing on other training goals. If your One Rep Max hasn’t improved for an extended period and increasing strength is your goal, it may be time to adjust your training or recovery.",
+    "如果你正在通过训练增肌、提高耐力或提升体能，请关注你的容量负荷是否随时间逐渐呈上升趋势。偶尔下降通常反映了减量周或恢复周，是长期进步过程中的正常现象。如果你的趋势连续数周保持持平，且并非刻意安排，可以考虑调整训练或优先恢复。\n\n估算的单次最大重量反映了你当前的力量。提升说明你变得更强，而变化很小或没有变化，可能只是表明你正在维持力量，或专注于其他训练目标。如果你的单次最大重量在较长一段时间内没有提升，而你的目标是增强力量，那么可能该调整训练或恢复安排了。"
+  ],
+  [
+    "Barbell, Dumbbell, Medicine Ball, Bodyweight",
+    "杠铃、哑铃、药球、自重"
+  ],
+  [
+    "Complete a workout using the Split Squat - Rear Foot Elevated - R - Dumbbell exercise, and you’ll see your progress and trends appear here.",
+    "完成一次包含后脚抬高分腿蹲（右）- 哑铃动作的锻炼，你的进度和趋势就会显示在这里。"
+  ],
+  [
+    "Chest, Legs",
+    "胸部、腿部"
+  ],
+  [
+    "Tap to Expand & Collapse",
+    "轻点以展开和收起"
+  ],
+  [
+    "Tap on an exercise tile once to expand it, then tap on it again to collapse. ",
+    "轻点一次动作卡片即可展开，再次轻点即可收起。"
+  ],
+  [
+    "Start a Workout",
+    "开始锻炼"
+  ],
+  [
+    "Jump right into a workout and log exercises as you go.",
+    "立即开始一次锻炼，边练边记录动作。"
+  ],
+  [
+    "QUICK START",
+    "快速开始"
+  ],
+  [
+    "My Workouts",
+    "我的锻炼"
+  ],
+  [
+    "Create Your First Workout",
+    "创建你的第一个锻炼"
+  ],
+  [
+    "Build a workout in seconds with WHOOP AI. Type, speak or upload a photo — WHOOP does the rest.",
+    "借助 WHOOP AI，几秒钟即可创建锻炼。输入、语音或上传照片——其余交给 WHOOP。"
+  ],
+  [
+    "GENERATE WITH WHOOP AI",
+    "使用 WHOOP AI 生成"
+  ],
+  [
+    "BUILD MANUALLY",
+    "手动创建"
+  ],
+  [
+    "Complete a workout with Strength Trainer and you'll see your progress and trends here.",
+    "使用力量训练完成一次锻炼，你的进度和趋势就会显示在这里。"
+  ],
+  [
+    "Personal Records",
+    "个人纪录"
+  ],
+  [
+    "Deadlift - Barbell",
+    "硬拉 - 杠铃"
+  ],
+  [
+    "Overhead Press - Barbell",
+    "过顶推举 - 杠铃"
+  ],
+  [
+    "Bent Over Row - Barbell",
+    "俯身划船 - 杠铃"
+  ],
+  [
+    "Back Squat - Barbell",
+    "深蹲 - 杠铃"
+  ],
+  [
+    "Push Press - Barbell",
+    "借力推举 - 杠铃"
+  ],
+  [
+    "Power Clean - Barbell",
+    "高翻 - 杠铃"
+  ],
+  [
+    "Pull Up",
+    "引体向上"
+  ],
+  [
+    "Hang Clean - Barbell",
+    "悬垂高翻 - 杠铃"
+  ],
+  [
+    "Visualize your training journey",
+    "可视化你的训练历程"
+  ],
+  [
+    "Track weighted and non-weighted exercises, hit new personal bests, and celebrate every milestone for a complete picture of your training.",
+    "记录负重和非负重动作，刷新个人最佳成绩，庆祝每一个里程碑，全面了解你的训练。"
+  ],
+  [
+    "CHALLENGE",
+    "挑战"
+  ],
+  [
+    "Something big starts January 1",
+    "1 月 1 日，大事即将开启"
+  ],
+  [
+    "Make your first move count. Explore what's ahead for January Jumpstart and learn how to join before the challenge begins January 1.",
+    "让你的第一步更有意义。了解一月启程挑战的精彩内容，并在 1 月 1 日挑战开始前学会如何加入。"
+  ],
+  [
+    "JANUARY JUMPSTART",
+    "一月启程挑战"
+  ],
+  [
+    "AIM FOR THIS GOAL",
+    "瞄准这个目标"
+  ],
+  [
+    "Select your goal 💪",
+    "选择你的目标 💪"
+  ],
+  [
+    "Choose how many days you want to log a Strain activity this month. We recommend starting with 10 days.",
+    "选择你本月想记录负荷活动的天数。我们建议从 10 天开始。"
+  ],
+  [
+    "HIDE CHALLENGE",
+    "隐藏挑战"
+  ],
+  [
+    "Keep Wearing Your WHOOP",
+    "继续佩戴你的 WHOOP"
+  ],
+  [
+    "VO₂ Max calibrates after your 14th sleep on WHOOP. Check back soon to discover patterns in your VO₂ Max.",
+    "在 WHOOP 上完成第 14 次睡眠后，最大摄氧量将完成校准。请稍后再来，发现你的最大摄氧量变化规律。"
+  ],
+  [
+    "ADD MANUAL VO₂ MAX VALUE",
+    "添加手动最大摄氧量数值"
+  ],
+  [
+    "SEE ALL MANUAL RECORDINGS",
+    "查看所有手动记录"
+  ],
+  [
+    "UPDATE WEIGHT",
+    "更新体重"
+  ],
+  [
+    "Keep your weight up-to-date to ensure your VO₂ Max is as precise as possible.",
+    "及时更新体重，确保你的最大摄氧量尽可能准确。"
+  ],
+  [
+    "What is VO₂ Max?",
+    "什么是最大摄氧量？"
+  ],
+  [
+    "VO₂ Max is the maximum amount of oxygen your body can use during physical activity. It is the ultimate metric for long-term health and performance.\n\nThink of it as a measure of your cardio fitness level, indicating how well your heart, lungs, and muscles work together to keep you feeling strong and performing at your best, at any age.\n\nA higher VO₂ Max does more than just improve your athletic performance. It also enhances your resilience, which is your body's ability to adapt to anything that comes your way.\n\nVO₂ Max naturally declines with age, meaning your fitness level decreases as your body changes over time. By focusing on exercises that increase your VO₂ Max now, you can slow this decline.\n\nInvesting in your VO₂ Max today helps preserve your ability to enjoy the activities you love as you age, making daily life easier and more fulfilling in the future.",
+    "最大摄氧量是身体在体力活动期间能够使用的最大氧气量。它是衡量长期健康与表现的终极指标。\n\n可以把它看作衡量你心肺适能水平的指标，反映你的心脏、肺和肌肉如何协同工作，让你在任何年龄都保持强健、发挥最佳状态。\n\n更高的最大摄氧量不仅能提升你的运动表现，还能增强你的适应能力，也就是身体应对任何情况的能力。\n\n最大摄氧量会随年龄增长自然下降，这意味着随着身体随时间变化，你的体能水平也会下降。现在专注于能提高最大摄氧量的锻炼，可以减缓这一下降。\n\n从现在开始投资你的最大摄氧量，有助于你在年长时依然能享受自己热爱的活动，让未来的日常生活更轻松、更充实。"
+  ],
+  [
+    "Based on the graph by Jayson Gifford, Brigham Young University",
+    "基于杨百翰大学 Jayson Gifford 的图表"
+  ],
+  [
+    "How is it Estimated?",
+    "它是如何估算的？"
+  ],
+  [
+    "WHOOP estimates your VO₂ Max each week using your health and fitness data, like your RHR, HRV, activity details, and your demographic data including your age and biological sex.\n\nThe algorithm was trained on gold-standard data collected from a diverse set of individuals using a metabolic cart, a lab device that directly measures gas exchange during high-intensity exercise.\n\nAs a result, WHOOP gives you the estimates and insights you'd typically need a specialized VO₂ Max test to uncover.",
+    "WHOOP 每周都会利用你的健康和体能数据来估算你的最大摄氧量，例如静息心率、HRV、活动详情，以及包括年龄和生理性别在内的人口统计信息。\n\n该算法使用从多元化人群采集的金标准数据训练而成，这些数据由代谢车测量获得——这是一种直接测量高强度运动期间气体交换的实验室设备。\n\n因此，WHOOP 能为你提供通常需要专门的最大摄氧量测试才能得出的估算结果和洞察。"
+  ],
+  [
+    "MANUAL VO₂ MAX RECORDINGS",
+    "手动最大摄氧量记录"
+  ],
+  [
+    "Manual Data",
+    "手动数据"
+  ],
+  [
+    "If you have VO₂ Max assessment results, enter them manually to further improve the accuracy of WHOOP estimations.",
+    "如果你有最大摄氧量评估结果，请手动输入，以进一步提高 WHOOP 估算的准确性。"
+  ],
+  [
+    "PHYSICAL STRESS",
+    "身体压力"
+  ],
+  [
+    "Your body may experience more stress during and after exercise. This is normal — your body is working hard to match your needs and recover.",
+    "运动期间和运动后，你的身体可能会承受更多压力。这很正常——你的身体正在努力满足你的需求并恢复。"
+  ],
+  [
+    "MENTAL STRESS",
+    "心理压力"
+  ],
+  [
+    "Everyone has different mental triggers for stress. Stress Monitor helps you identify triggers and build more resilience towards them.",
+    "每个人引发压力的心理诱因各不相同。压力监测可帮助你识别这些诱因，并增强应对它们的能力。"
+  ],
+  [
+    "CONTROL YOUR STRESS",
+    "控制你的压力"
+  ],
+  [
+    "Try a breathwork exercise to make you more alert or calm you down, depending on your goals.",
+    "尝试一项呼吸练习，根据你的目标让自己更清醒或平静下来。"
+  ],
+  [
+    "YOU'RE ALL SET",
+    "一切就绪"
+  ],
+  [
+    "Find this information and more anytime by tapping the “i” at the top of the page.",
+    "随时点击页面顶部的“i”，即可查找此信息及更多内容。"
+  ],
+  [
+    "UNLOCK FREE MONTHS",
+    "解锁免费月份"
+  ],
+  [
+    "BE SOCIAL",
+    "参与社交"
+  ],
+  [
+    "Follow us on your favorite social media channels to stay connected to the WHOOP community.",
+    "在你喜爱的社交媒体渠道上关注我们，与 WHOOP 社区保持联系。"
+  ],
+  [
+    "NO SLEEP",
+    "无睡眠"
+  ],
+  [
+    "I’ll take it easy and prioritize rest",
+    "我会放轻松，优先休息"
+  ],
+  [
+    "Help me plan a low-stress day",
+    "帮我规划低压力的一天"
+  ],
+  [
+    "HEART RATE ZONES 1-3",
+    "心率区间 1-3"
+  ],
+  [
+    "HEART RATE ZONES 4-5",
+    "心率区间 4-5"
+  ],
+  [
+    "HR ZONES 1-3",
+    "心率区间 1-3"
+  ],
+  [
+    "ZONE 1",
+    "区间 1"
+  ],
+  [
+    "ZONE 2",
+    "区间 2"
+  ],
+  [
+    "ZONE 3",
+    "区间 3"
+  ],
+  [
+    "HR ZONES 4-5",
+    "心率区间 4-5"
+  ],
+  [
+    "ZONE 4",
+    "区间 4"
+  ],
+  [
+    "ZONE 5",
+    "区间 5"
+  ],
+  [
+    "Wear WHOOP to sleep for 3 more nights to start getting your personalized daily Strain target.",
+    "再佩戴 WHOOP 睡眠 3 晚，即可开始获得你的个性化每日负荷目标。"
+  ],
+  [
+    "I had trouble falling asleep",
+    "我入睡困难"
+  ],
+  [
+    "Strain refers to the exertion you put on your body. Your Day Strain is the cumulative measure of all the Strain you build over the course of an entire day. This includes your activities, but also Strain you might accumulate from just going about your day. \n",
+    "负荷是指你对身体施加的消耗。当日负荷是对你一整天所累积的全部负荷的累计衡量。这不仅包括你的活动，还包括你在日常活动中可能累积的负荷。"
+  ],
+  [
+    "Activity Strain can be further broken down into cardiovascular and muscular load. Currently, only Strength Trainer activities show your muscular load. \n",
+    "活动负荷可进一步细分为心血管负荷和肌肉负荷。目前，只有力量训练活动会显示你的肌肉负荷。"
+  ],
+  [
+    "Note that Strain is logarithmic, not linear. This means that the Strain of individual activities won’t add up to your total Day Strain. Instead, the higher your Strain gets, the harder it is to build more. \n",
+    "请注意，负荷呈对数关系，而非线性关系。这意味着各项活动各自的负荷相加，并不等于你的当日负荷总量。相反，你的负荷越高，再想累积更多负荷就越困难。"
+  ],
+  [
+    "How is Strain measured?",
+    "负荷是如何衡量的？"
+  ],
+  [
+    "Strain is measured on a scale from 0 to 21: \n",
+    "负荷按 0 到 21 的量表衡量："
+  ],
+  [
+    "Light (0-9)\n",
+    "轻度（0-9）"
+  ],
+  [
+    "Minimal exertion is being put on the body, which encourages active recovery.\n",
+    "对身体施加的消耗极小，有助于主动恢复。"
+  ],
+  [
+    "Moderate (10-13)\n",
+    "中度（10-13）"
+  ],
+  [
+    "Moderate exertion is being put on the body, which balances fitness gains and recovery.\n",
+    "对身体施加中等程度的消耗，可在体能提升与恢复之间取得平衡。"
+  ],
+  [
+    "High (14-17)\n",
+    "高（14-17）"
+  ],
+  [
+    "Increased exertion which builds fitness gains, but makes it more difficult for your body to recover the next day.\n",
+    "消耗增加，可促进体能提升，但会让你的身体在次日更难恢复。"
+  ],
+  [
+    "All Out (18-21)\n",
+    "全力以赴（18-21）"
+  ],
+  [
+    "Significant exertion which increases fitness gains, but puts your body at greater risk for injury or overtraining.\n",
+    "显著的消耗可增加体能收益，但会让你的身体面临更大的受伤或过度训练风险。"
+  ],
+  [
+    "What is Day Strain?",
+    "什么是当日负荷？"
+  ],
+  [
+    "Day Strain is your total Strain accumulated over the course of the entire day, including activity (e.g. workouts) and non-activity (e.g. sleep, stress, or chores) Strain.\n",
+    "当日负荷是你一整天累积的总负荷，包括活动（例如锻炼）和非活动（例如睡眠、压力或家务）产生的负荷。"
+  ],
+  [
+    "Anything that gets your heart rate up or is tracked in the Strength Trainer, like the muscular load you build while working out, can contribute to your Day Strain. This is why you can wake up with a Strain from 0-4. \n",
+    "任何让你的心率升高或在力量训练中被记录的内容，例如锻炼时累积的肌肉负荷，都可能计入你的当日负荷。这就是为什么你醒来时的负荷可能在 0-4 之间。"
+  ],
+  [
+    "Strain gives you valuable insight into how various stressors impact your heart and musculature. By understanding what strains your body most, you can better mitigate stress, manage your energy, and rest more effectively.\n",
+    "负荷让你深入了解各种压力源如何影响你的心脏和肌肉系统。通过了解哪些因素给你的身体带来最大负担，你可以更好地缓解压力、管理精力并更有效地休息。"
+  ],
+  [
+    "What is Activity Strain?",
+    "什么是活动负荷？"
+  ],
+  [
+    "Activity Strain measures your cardiovascular exertion during an exercise activity. When you use Strength Trainer, Activity Strain can also quantify and account for your muscular exertion (muscular load). This gives you insight into how strenuous an activity was for you.\n",
+    "活动负荷衡量你在进行运动活动时的心血管消耗。当你使用力量训练时，活动负荷还可以量化并计入你的肌肉消耗（肌肉负荷）。这让你了解一项活动对你来说有多费力。"
+  ],
+  [
+    "Different activities put Strain on different parts of your body. For example, running builds more cardiovascular load, which can be measured by your heart rate. In contrast, weightlifting puts more Strain on your musculoskeletal system, which is measured as muscular load.\n",
+    "不同的活动会给身体的不同部位带来负荷。例如，跑步会累积更多心血管负荷，这可以通过你的心率来衡量。相比之下，举重会给你的肌肉骨骼系统带来更多负荷，这会被衡量为肌肉负荷。"
+  ],
+  [
+    "It’s a personalized measure of how hard you worked, not what your body did. So, depending on your fitness level, an easy activity for you may be difficult for others. \n",
+    "这是一项个性化衡量，体现的是你付出了多大努力，而非你的身体做了什么。因此，根据你的体能水平，对你来说轻松的活动，对其他人来说可能很困难。"
+  ],
+  [
+    "What is muscular and cardiovascular load?",
+    "什么是肌肉负荷和心血管负荷？"
+  ],
+  [
+    "Muscular load:",
+    "肌肉负荷："
+  ],
+  [
+    "Muscular load quantifies the exertion placed on your muscles, bones, joints, and tissues. It is quantified based on the volume and intensity of your training. Strength Trainer uses biomechanics to track the impact each exercise has on your body. Every movement has a unique movement profile and uses a different percentage of the total musculoskeletal system. For instance, a back squat has a different load profile than a calf raise because it uses more muscles and joints, creating higher muscular load. \n",
+    "肌肉负荷量化你的肌肉、骨骼、关节和组织所承受的消耗。它根据你训练的容量和强度进行量化。力量训练运用生物力学来追踪每项练习对你的身体产生的影响。每个动作都有独特的动作特征，并会动用肌肉骨骼系统总量的不同比例。例如，杠铃深蹲与提踵的负荷特征不同，因为杠铃深蹲会动用更多肌肉和关节，从而产生更高的肌肉负荷。"
+  ],
+  [
+    "Most other strength training systems measure how much you lifted based on a 1-rep max model, whereas muscular load accounts for the cumulative effect of what the workout did to your body. \n",
+    "大多数其他力量训练系统都基于单次最大重量（1RM）模型来衡量你举起的重量，而肌肉负荷则考量锻炼对你的身体产生的累积影响。"
+  ],
+  [
+    "Cardiovascular load:",
+    "心血管负荷："
+  ],
+  [
+    "Cardiovascular load is the demand you put on your cardiovascular system, as measured by your heart rate. It compares your resting heart rate and your max heart rate to provide an overall summary of the Strain on your cardiovascular system. \n",
+    "心血管负荷是指你的心血管系统所承受的需求，以你的心率为衡量标准。它通过比较你的静息心率和最大心率，为你心血管系统所承受的负荷提供整体概览。"
+  ],
+  [
+    "How do I use Strain Target and Strength Trainer?",
+    "我如何使用负荷目标和力量训练？"
+  ],
+  [
+    "Based on your Recovery, Strain Target calculates an optimal Strain range to maximize performance without overtraining. Staying within this range will decrease your risk of injury or illness the next day. Within this range, you have a Strain target which will optimize your fitness gains. \n",
+    "负荷目标会根据你的恢复情况，计算出一个理想负荷区间，帮助你在不过度训练的前提下发挥最佳表现。保持在该区间内，可降低你第二天受伤或生病的风险。在这一区间内，你还有一个负荷目标，它将使你的体能提升达到最佳效果。"
+  ],
+  [
+    "You can build a workout and measure muscular load with Strength Trainer. After you finish, you will get a breakdown of how the exertion built during your workout was distributed between your cardiovascular and musculoskeletal systems. \n",
+    "你可以使用力量训练创建锻炼并测量肌肉负荷。完成后，你将获得一份明细，了解锻炼过程中累积的消耗如何在心血管系统和肌肉骨骼系统之间分配。"
+  ],
+  [
+    "AVERAGE",
+    "平均"
+  ],
+  [
+    "Your average Strain this month is 5.1. Keep wearing your WHOOP to see how this changes over time.",
+    "你本月的平均负荷为 5.1。继续佩戴你的 WHOOP，看看它会如何随时间变化。"
+  ],
+  [
+    "AVG.",
+    "平均"
+  ],
+  [
+    "STRAIN BREAKDOWN",
+    "负荷明细"
+  ],
+  [
+    "(DAYS)",
+    "（天）"
+  ],
+  [
+    "All Out ⁦(>18.0)⁩",
+    "极限 ⁦(>18.0)⁩"
+  ],
+  [
+    "Strenuous ⁦(14.1-18.0)⁩",
+    "剧烈 ⁦(14.1-18.0)⁩"
+  ],
+  [
+    "Moderate ⁦(10.1-14.0)⁩",
+    "中等 ⁦(10.1-14.0)⁩"
+  ],
+  [
+    "Light ⁦(<10.0)⁩",
+    "轻度 ⁦(<10.0)⁩"
+  ],
+  [
+    "VIDEO",
+    "视频"
+  ],
+  [
+    "Understanding Strain with Kristen Holmes",
+    "与 Kristen Holmes 一起了解负荷"
+  ],
+  [
+    "How Does WHOOP Strain Work?",
+    "WHOOP 负荷是如何运作的？"
+  ],
+  [
+    "Podcast 158: The Science of Strain with Dr. Andy Walshe",
+    "播客 158：与 Andy Walshe 博士一起探索负荷的科学"
+  ],
+  [
+    "Day Strain measures your total Strain accumulated over the course of the entire day. This includes both cardiovascular and muscular Strain.\n\nAnything that gets your heart rate up can build cardiovascular Strain. This is why you can wake up with a Strain from 0-4. Muscular Strain measures the exertion to your musculoskeletal system from activities like weightlifting. Together these make up your Day Strain.\n\nStrain gives you valuable insight into how various stressors impact your heart and musculature. The harder your body works, the more Strain you build. By understanding this you can train more effectively, manage your energy, and rest when needed.",
+    "当日负荷衡量的是你在整整一天中累积的总负荷。它同时包括心血管负荷和肌肉负荷。\n\n任何能让你心率升高的活动都可能产生心血管负荷。这就是为什么你醒来时负荷可能在 0-4 之间。肌肉负荷衡量的是举重等活动对你的肌肉骨骼系统造成的消耗。两者共同构成你的当日负荷。\n\n负荷能让你深入了解各种压力源如何影响你的心脏和肌肉。你的身体越努力，累积的负荷就越高。了解这一点，你就能更有效地训练、管理精力，并在需要时休息。"
+  ],
+  [
+    "Which activities receive automatic muscular strain credit?",
+    "哪些活动会自动计入肌肉负荷？"
+  ],
+  [
+    "• Babywearing\n• Barre\n• Barre3\n• Barry’s\n• Bodybuilding\n• Bouldering\n• Box Fitness\n• Canoeing\n• Cross Country Skiing\n• F45 Training\n• Functional Fitness\n• HIIT\n• Hot Yoga\n• Kayaking\n• Kite Boarding\n• Manual Labor\n• Pilates\n• Powerlifting\n• Reformer Pilates\n• Rock Climbing\n• Rowing\n• Rucking\n• Sculpt Yoga\n• Ski Touring\n• Skiing\n• Snow Shoveling\n• Snowboarding\n• solidcore\n• Toddlerwearing\n• Wakeboarding\n• Water Skiing\n• Weightlifting\n• Wheelchair Pushing\n• Yoga",
+    "• 背带携带婴儿\n• 把杆训练\n• Barre3\n• Barry’s\n• 健美\n• 抱石\n• 拳击健身\n• 独木舟\n• 越野滑雪\n• F45 Training\n• 功能性健身\n• 高强度间歇训练（HIIT）\n• 热瑜伽\n• 皮划艇\n• 风筝冲浪\n• 体力劳动\n• 普拉提\n• 力量举\n• Reformer 普拉提\n• 攀岩\n• 划船\n• 负重徒步\n• 塑形瑜伽\n• 滑雪登山\n• 滑雪\n• 铲雪\n• 单板滑雪\n• solidcore\n• 背带携带幼儿\n• 尾波滑水\n• 滑水\n• 举重\n• 推轮椅\n• 瑜伽"
+  ],
+  [
+    "HEART RATE ZONES ALL",
+    "心率区间 全部"
+  ],
+  [
+    "TOTAL VOLUME LOAD",
+    "总容量负荷"
+  ],
+  [
+    "Log An Activity",
+    "记录活动"
+  ],
+  [
+    "WHOOP calculates the amount of time you spend in different heart rate zones while you exercise.",
+    "WHOOP 会计算你在锻炼期间处于不同心率区间的时间。"
+  ],
+  [
+    "HR Zones: Calculated for Precision & Accuracy",
+    "心率区间：精准计算，准确可靠"
+  ],
+  [
+    "5 MIN. READ",
+    "5 分钟阅读"
+  ],
+  [
+    "What is Zone 1?",
+    "什么是区间 1？"
+  ],
+  [
+    "What is Zone 2?",
+    "什么是区间 2？"
+  ],
+  [
+    "What is Heart Rate Zone Training?",
+    "什么是心率区间训练？"
+  ],
+  [
+    "Heart rate (HR) zone training is an exercise method that focuses on tracking your heart rate during workouts and maintaining specific HR ranges. Training within these zones helps you manage workout intensity, boosting your cardiovascular health and overall fitness.\n\nOn WHOOP, your HR zones are personalized to your unique physiology, based on your heart rate reserve (HRR):\n\nHeart Rate Reserve (HRR) = Max HR - RHR\n\nSince your HRR evolves as your fitness level changes, WHOOP adjusts your zones dynamically.\n\n• Zone 5 (90-100%): All out intensity\n• Zone 4 (80-89%): High\n• Zone 3 (70-79%): Moderate\n• Zone 2 (60-69%): Light\n• Zone 1 (40-59%): Very light",
+    "心率区间训练是一种锻炼方法，重点是在锻炼期间追踪你的心率并将其保持在特定的心率范围内。在这些区间内训练有助于你管理锻炼强度，提升你的心血管健康和整体体能。\n\n在 WHOOP 上，你的心率区间会根据你的心率储备（HRR）进行个性化设置，以契合你独特的生理特征：\n\n心率储备（HRR）= 最大心率 - 静息心率\n\n由于你的心率储备会随着体能水平的变化而变化，WHOOP 会动态调整你的区间。\n\n• 区间 5（90-100%）：极限强度\n• 区间 4（80-89%）：高强度\n• 区间 3（70-79%）：中等强度\n• 区间 2（60-69%）：轻度\n• 区间 1（40-59%）：极轻度"
+  ],
+  [
+    "Why Does Exercise Intensity Matter?",
+    "为什么锻炼强度很重要？"
+  ],
+  [
+    "Balancing time in different HR zones is key to developing your long-term fitness by making your cells stronger to facilitate more sustainable progress towards your fittest and healthiest years.\n\nTraining in HR zones 1-3 helps you build your aerobic base—your body's ability to use oxygen efficiently during sustained activities like running and cycling, improving your endurance and long-term health. Prioritizing training in HR zones 1-3, rather than always pushing hard, maximizes your aerobic base-building efforts and supports your body’s recovery and long-term performance.\n\nExercising in HR zones 4-5 strengthens your heart, making it more efficient at pumping blood and adapting to intense demands. At the same time, this trains your body to perform short, high-intensity bursts, like sprinting. It improves your anaerobic capacity—the ability to sustain and recover from demanding efforts. It also increases your VO₂ Max, a key measure of your fitness and long-term health.",
+    "在不同心率区间之间合理分配时间，是发展长期体能的关键：它能让你的细胞更强壮，从而帮助你更可持续地迈向体能最佳、最健康的岁月。\n\n在心率区间 1-3 中训练有助于你建立有氧基础——即你的身体在跑步、骑行等持续运动中高效利用氧气的能力，从而提升你的耐力和长期健康。优先在心率区间 1-3 中训练，而不是总是拼尽全力，能最大程度地提升你的有氧基础建设效果，并支持你身体的恢复和长期表现。\n\n在心率区间 4-5 中锻炼能增强你的心脏，使其泵血更高效，并能适应高强度的需求。同时，这也能训练你的身体完成短时间的高强度爆发，比如冲刺。它能提升你的无氧能力——即承受高强度运动并从中恢复的能力。它还能提高你的最大摄氧量，这是衡量你体能和长期健康的关键指标。"
+  ],
+  [
+    "AVG. WEEKLY TOTAL",
+    "每周平均总计"
+  ],
+  [
+    "You spent 0:00 in strength activities in the last 7 days. This is consistent with your weekly average from the last four weeks (0:00).",
+    "过去 7 天内，你在力量训练活动上花费了 0:00。这与你过去四周的每周平均值（0:00）一致。"
+  ],
+  [
+    "Strength activity time is derived from logged strength activities listed below",
+    "力量训练时间是根据下方列出的已记录力量训练活动推算得出的"
+  ],
+  [
+    "What is Strength Activity Time?",
+    "什么是力量训练时间？"
+  ],
+  [
+    "Strength training, also known as resistance training or weightlifting, involves exercises that strengthen your muscles by working against weight or force. While it’s often associated with building muscle mass, it’s also a key component of overall fitness that supports endurance, mobility, and long-term health.",
+    "力量训练，也称为抗阻训练或举重，指通过对抗重量或阻力来强化肌肉的练习。虽然它常与增加肌肉量联系在一起，但它也是整体体能的重要组成部分，有助于支持耐力、活动能力和长期健康。"
+  ],
+  [
+    "The Full-Body Benefits of Strength Training",
+    "力量训练对全身的益处"
+  ],
+  [
+    "Beyond building strength, resistance training helps maintain bone density, supports heart health, and enhances daily function. It reduces the risk of fractures and osteoporosis, improves mobility and independence, and lowers blood pressure while enhancing circulation—making it a foundation for lifelong wellness.",
+    "除了增强力量之外，抗阻训练还有助于维持骨密度、支持心脏健康并提升日常活动能力。它能降低骨折和骨质疏松的风险，改善活动能力和独立性，并在促进血液循环的同时降低血压——这使它成为终身健康的基础。"
+  ],
+  [
+    "Which activities count towards Strength Activity Time?",
+    "哪些活动会计入力量训练时间？"
+  ],
+  [
+    "• Babywearing\n• Barre\n• Barre3\n• Barry’s\n• Bodybuilding\n• Bouldering\n• Box Fitness\n• Breakdancing\n• Canoeing\n• F45 Training\n• Firefighting\n• Functional Fitness\n• HIIT\n• Hot Yoga\n• Jiu Jitsu\n• Kayaking\n• Kite Boarding\n• Manual Labor\n• Pilates\n• Powerlifting\n• Reformer Pilates\n• Rock Climbing\n• Rucking\n• Sculpt Yoga\n• Snow Shoveling\n• solidcore\n• Strength Trainer\n• Toddlerwearing\n• Wakeboarding\n• Weightlifting\n• Wheelchair Pushing\n• Yoga",
+    "• 背带携带婴儿\n• 把杆训练\n• Barre3\n• Barry’s\n• 健美\n• 抱石\n• 拳击健身\n• 霹雳舞\n• 独木舟\n• F45 Training\n• 消防\n• 功能性健身\n• 高强度间歇训练（HIIT）\n• 热瑜伽\n• 柔术\n• 皮划艇\n• 风筝冲浪\n• 体力劳动\n• 普拉提\n• 力量举\n• Reformer 普拉提\n• 攀岩\n• 负重徒步\n• 塑形瑜伽\n• 铲雪\n• solidcore\n• 力量训练\n• 背带携带幼儿\n• 尾波滑水\n• 举重\n• 推轮椅\n• 瑜伽"
+  ],
+  [
+    "What is Zone 4?",
+    "什么是区间 4？"
+  ],
+  [
+    "What is Zone 5?",
+    "什么是区间 5？"
+  ],
+  [
+    "What is Max Heart Rate?",
+    "什么是最大心率？"
+  ],
+  [
+    "Why Change My Max HR or HR Zones?",
+    "为什么要更改我的最大心率或心率区间？"
+  ],
+  [
+    "Complete a workout using Strength Trainer, and you'll see your progress and trends here.",
+    "使用力量训练完成一次锻炼，你的进度和趋势就会显示在这里。"
+  ],
+  [
+    "START A STRENGTH WORKOUT",
+    "开始力量训练"
+  ],
+  [
+    "Your average steps for the last 30 days is 138. Wear WHOOP 24/7 to unlock personalized insights.",
+    "你过去 30 天的平均步数为 138。全天候佩戴 WHOOP，解锁个性化洞察。"
+  ],
+  [
+    "Start tracking steps with WHOOP",
+    "开始用 WHOOP 追踪步数"
+  ],
+  [
+    "Steps: A Measure of Daily Movement",
+    "步数：衡量日常活动的指标"
+  ],
+  [
+    "Steps: A Measure Of Daily Movement",
+    "步数：衡量日常活动的指标"
+  ],
+  [
+    "Daily steps are the total number of steps you take each day, providing a fundamental measure of daily movement and physical activity.\n\nAchieving your daily step goal is linked to numerous health benefits. Tracking steps can help reduce the risk of heart disease, obesity, sleep apnea, and improves digestion. Additionally, getting enough daily steps can improve skeletal health, boost overall well-being, and aid in recovery.\n\nTracking your daily Steps count over time, whether you walk long distances daily or need to break up sitting time, is essential for balancing your recovery and strain.",
+    "每日步数是你每天所走的总步数，是衡量日常活动和身体活动的一项基础指标。\n\n达成每日步数目标与众多健康益处相关。追踪步数有助于降低心脏病、肥胖和睡眠呼吸暂停的风险，并改善消化功能。此外，每日走够步数还能改善骨骼健康、提升整体健康水平，并帮助你恢复。\n\n长期追踪你的每日步数，无论你每天长距离步行，还是需要打断久坐时间，对于平衡你的恢复和负荷都至关重要。"
+  ],
+  [
+    "Cals",
+    "kcal"
+  ],
+  [
+    "You have burned an average of 201 calories this month. Wear your WHOOP consistently to see how this changes over time.",
+    "本月你平均燃烧了 201 卡路里。继续佩戴你的 WHOOP，看看它会如何随时间变化。"
+  ],
+  [
+    "The Science of Calorie Tracking",
+    "卡路里追踪的科学"
+  ],
+  [
+    "Understanding the Science of Tracking Calories",
+    "了解追踪卡路里的科学"
+  ],
+  [
+    "Dr. Hazel Wallace Talks Nutrition and Habit Formation",
+    "Hazel Wallace 博士谈营养与习惯的养成"
+  ],
+  [
+    "What are Calories?",
+    "什么是卡路里？"
+  ],
+  [
+    "Calories measure the number of calories that you burn per day. This is calculated based on an estimate of your Basal Metabolic Rate (BMR) and your heart rate throughout the day.\n\nYour BMR is estimated from the height, weight and gender in your profile. Generally, the more active you are, the more calories you will burn.\n\nIf you consume more calories than you burn you will gain weight (muscle or fat), if you consume less than you burn you will lose weight, and if you match the two you will maintain your current weight.",
+    "卡路里衡量的是你每天燃烧的卡路里数量。这一数值是根据对你的基础代谢率（BMR）的估算值和全天心率计算得出的。\n\n你的 BMR 是根据你个人资料中的身高、体重和性别估算的。一般来说，你的活动量越大，燃烧的卡路里就越多。\n\n如果你摄入的卡路里多于燃烧的，你的体重就会增加（肌肉或脂肪）；如果摄入的少于燃烧的，体重就会减轻；如果两者相等，则会维持当前的体重。"
+  ],
+  [
+    "Your average steps for the last 7 days is 138. Wear WHOOP 24/7 to unlock personalized insights.",
+    "你过去 7 天的平均步数为 138。全天候佩戴 WHOOP，解锁个性化洞察。"
+  ],
+  [
+    "Your average steps for the last 6 months is 138. Wear WHOOP 24/7 to unlock personalized insights.",
+    "你过去 6 个月的平均步数为 138。全天候佩戴 WHOOP，解锁个性化洞察。"
+  ],
+  [
+    "Aug",
+    "8 月"
+  ],
+  [
+    "Sep",
+    "9 月"
+  ],
+  [
+    "Oct",
+    "10 月"
+  ],
+  [
+    "Nov",
+    "11 月"
+  ],
+  [
+    "Recovery is a measure of how well the body adapts to physical, mental, and emotional stress.\n",
+    "恢复是衡量你的身体适应生理、心理和情绪压力的能力的指标。"
+  ],
+  [
+    "It isn’t a prescription on how much to work out, but rather an indicator of general well-being and your body's ability to adapt to life’s stressors.\n",
+    "它并不规定你应该锻炼多少，而是衡量你整体健康状况以及身体适应生活压力源能力的指标。"
+  ],
+  [
+    "While sleep is a big driver of Recovery it isn’t the only factor. Lifestyle choices like hydration, alcohol, diet, and socialization all influence Recovery. This is why you can have a low Recovery even with good sleep and a high Recovery even with poor sleep.\n",
+    "虽然睡眠是恢复的重要驱动因素，但它并非唯一因素。补水、酒精、饮食和社交等生活方式选择都会影响恢复。这就是为什么即使睡得好，你的恢复也可能很低；而即使睡得不好，恢复也可能很高。"
+  ],
+  [
+    "How is Recovery Measured?",
+    "如何衡量恢复？"
+  ],
+  [
+    "Recovery is reported on a 0-100% scale:\n",
+    "恢复以 0-100% 的评分表示："
+  ],
+  [
+    "Sufficient (>67%)",
+    "充足（>67%）"
+  ],
+  [
+    "Your body is well recovered and ready to perform. Whether it’s at work or the gym, your body is signaling it can handle a strenuous day. \n",
+    "你的身体已充分恢复，准备好发挥。无论是在工作中还是在健身房，你的身体都在表明它能够应对高强度的一天。"
+  ],
+  [
+    "Adequate (34-66%)",
+    "尚可（34-66%）"
+  ],
+  [
+    "Your body is maintaining health. You may not need rest and can still handle a moderately strenuous day.\n",
+    "你的身体正在维持健康。你可能不需要休息，仍然能够应对中等强度的一天。"
+  ],
+  [
+    "Low (< 33%)",
+    "偏低（< 33%）"
+  ],
+  [
+    "Your body is working hard to recover. Your body is signaling it needs an active rest day. \n",
+    "你的身体正在努力恢复。它发出的信号是需要一个主动休息日。"
+  ],
+  [
+    "How is Recovery calculated?",
+    "如何计算恢复？"
+  ],
+  [
+    "Recovery is based on how fast you bounce back to baseline after a stressor like illness, strain, or stress. This baseline is based on 4 key metrics:\n",
+    "恢复基于你在经历疾病、负荷或压力等应激源后，多快能回到基线水平。该基线基于 4 项关键指标："
+  ],
+  [
+    "The variance in time between your heartbeats.\n",
+    "心跳间隔时间的变异。"
+  ],
+  [
+    "The number of times your heart beats per minute while at rest. \n",
+    "静息状态下你的心脏每分钟跳动的次数。"
+  ],
+  [
+    "The number of breaths you take per minute while at rest, otherwise known as your breathing rate.\n",
+    "静息状态下你每分钟呼吸的次数，也称为呼吸频率。"
+  ],
+  [
+    "(Hours of) Sleep",
+    "睡眠（小时）"
+  ],
+  [
+    "The hours of sleep you get a night. Sufficient sleep gives your body time to rest and recover.\n",
+    "你每晚获得的睡眠小时数。充足的睡眠让身体有时间休息和恢复。"
+  ],
+  [
+    "How do I improve my Recovery?",
+    "如何改善我的恢复？"
+  ],
+  [
+    "Recovery is affected by key factors such as recent strain, hydration, diet, stress, health, and fitness.\n",
+    "恢复受到近期负荷、补水、饮食、压力、健康和体能等关键因素的影响。"
+  ],
+  [
+    "You can improve recovery with more sleep and a healthy diet. For example, hydrating sufficiently (0.5 to 1 oz of water per pound that you weigh), limiting alcohol intake, and avoiding junk food.\n",
+    "你可以通过更多睡眠和健康饮食来改善恢复。例如，充分补水（每磅体重补充 0.5 至 1 盎司水）、限制酒精摄入并避免垃圾食品。"
+  ],
+  [
+    "Lastly, cooling down after a workout lowers your chances of injury, promotes blood flow, and relaxes your body.\n",
+    "最后，锻炼后放松可以降低受伤的几率、促进血液流动并放松身体。"
+  ],
+  [
+    "Log your behaviors to reveal personalized insights",
+    "记录你的行为，发现个性化洞察"
+  ],
+  [
+    "Experiment with day-to-day changes related to lifestyle, nutrition, career, and more to learn how your behaviors impact your Recovery over time.",
+    "尝试与生活方式、营养、职业等相关的日常变化，了解你的行为如何随时间影响你的恢复。"
+  ],
+  [
+    "OPEN JOURNAL",
+    "打开日志"
+  ],
+  [
+    "START TRACKING",
+    "开始追踪"
+  ],
+  [
+    "Track favorite behaviors from other WHOOP members or add your own.",
+    "追踪其他 WHOOP 会员喜爱的行为，或添加你自己的行为。"
+  ],
+  [
+    "RECOMMENDED BEHAVIORS",
+    "推荐行为"
+  ],
+  [
+    "WHOOP members discovered",
+    "WHOOP 会员发现"
+  ],
+  [
+    "HURTS",
+    "不利"
+  ],
+  [
+    "% IMPACT",
+    "% 影响"
+  ],
+  [
+    "HELPS",
+    "有益"
+  ],
+  [
+    "Caffeine",
+    "咖啡因"
+  ],
+  [
+    "Read In Bed",
+    "床上阅读"
+  ],
+  [
+    "Late Meal",
+    "睡前加餐"
+  ],
+  [
+    "Avoid meals 2 hours before bedtime",
+    "睡前 2 小时避免进食"
+  ],
+  [
+    "Alcohol",
+    "酒精"
+  ],
+  [
+    "Limit alcohol to an avg of <1 drink/day",
+    "将酒精限制在平均每天 <1 杯"
+  ],
+  [
+    "Every check-in helps build that picture over time. What’s been taking up most of your energy lately?",
+    "每次打卡都有助于逐步构建这幅图景。最近是什么占用了你大部分精力？"
+  ],
+  [
+    "Work has been taking most of my energy",
+    "工作占据了我大部分精力"
+  ],
+  [
+    "I’ve been juggling a lot lately",
+    "我最近一直在同时应付很多事情"
+  ],
+  [
+    "Welcome to your Daily Journal",
+    "欢迎使用你的每日日志"
+  ],
+  [
+    "Track your behaviors to understand how they impact you",
+    "追踪你的行为，了解它们如何影响你"
+  ],
+  [
+    "Find out if your new sleep routine is working...",
+    "看看你的新睡眠习惯是否有效……"
+  ],
+  [
+    "Or how stress at work is impacting your performance.",
+    "或者工作中的压力如何影响你的表现。"
+  ],
+  [
+    "Let's start by customizing your journal",
+    "让我们从定制你的日志开始"
+  ],
+  [
+    "Choose 5 items to track, ideally ones that you don't do every day.",
+    "选择 5 个要追踪的项目，最好选你并非每天都会做的事。"
+  ],
+  [
+    "SELECT BEHAVIORS",
+    "选择行为"
+  ],
+  [
+    "Search for Behaviors",
+    "搜索行为"
+  ],
+  [
+    "Custom Behaviors",
+    "自定义行为"
+  ],
+  [
+    "Drugs & Medication",
+    "药物与用药"
+  ],
+  [
+    "Health & Symptoms",
+    "健康与症状"
+  ],
+  [
+    "Hormonal Health",
+    "激素健康"
+  ],
+  [
+    "Lifestyle",
+    "生活方式"
+  ],
+  [
+    "Mental Wellbeing",
+    "心理健康"
+  ],
+  [
+    "Nutrition",
+    "营养"
+  ],
+  [
+    "Sleep & Circadian Health",
+    "睡眠与昼夜节律健康"
+  ],
+  [
+    "Supplements",
+    "补充剂"
+  ],
+  [
+    "Create Custom Behaviors",
+    "创建自定义行为"
+  ],
+  [
+    "TEXT",
+    "文本"
+  ],
+  [
+    "TALK",
+    "语音"
+  ],
+  [
+    "Have any alcoholic drinks?",
+    "喝过酒吗？"
+  ],
+  [
+    "Consumed caffeine?",
+    "摄入咖啡因了吗？"
+  ],
+  [
+    "Ate food close to bedtime?",
+    "临近睡前吃过东西了吗？"
+  ],
+  [
+    "Read in Bed",
+    "床上阅读"
+  ],
+  [
+    "Read (non-screened device) while in bed?",
+    "在床上阅读（使用非屏幕设备）了吗？"
+  ],
+  [
+    "AD(H)D Medication",
+    "AD(H)D 药物"
+  ],
+  [
+    "Took AD(H)D medication?",
+    "服用过 AD(H)D 药物吗？"
+  ],
+  [
+    "AG1 - Foundational Nutritional Supplement",
+    "AG1 - 基础营养补充剂"
+  ],
+  [
+    "Did you drink AG1?",
+    "你喝 AG1 了吗？"
+  ],
+  [
+    "Accutane",
+    "Accutane"
+  ],
+  [
+    "Took Accutane?",
+    "服用过 Accutane 吗？"
+  ],
+  [
+    "Acne",
+    "痤疮"
+  ],
+  [
+    "Experienced acne?",
+    "长过痤疮吗？"
+  ],
+  [
+    "Acupuncture",
+    "针灸"
+  ],
+  [
+    "Received acupuncture therapy?",
+    "接受过针灸治疗吗？"
+  ],
+  [
+    "Adaptogen Mushrooms",
+    "适应原蘑菇"
+  ],
+  [
+    "Took adaptogen mushrooms?",
+    "服用过适应原蘑菇吗？"
+  ],
+  [
+    "Added Sugar",
+    "添加糖"
+  ],
+  [
+    "Consumed added sugar?",
+    "摄入添加糖了吗？"
+  ],
+  [
+    "Afternoon Snack ",
+    "下午加餐"
+  ],
+  [
+    "Ate an afternoon snack?",
+    "吃过下午加餐吗？"
+  ],
+  [
+    "Air Travel",
+    "乘飞机出行"
+  ],
+  [
+    "Traveled on a plane?",
+    "乘坐过飞机吗？"
+  ],
+  [
+    "Allergy Medication",
+    "过敏药物"
+  ],
+  [
+    "Took allergy medication?",
+    "服用过过敏药物吗？"
+  ],
+  [
+    "Alpha-lipoic acid (ALA) supplement",
+    "α-硫辛酸（ALA）补充剂"
+  ],
+  [
+    "Took Alpha-lipoic acid (ALA) supplements?",
+    "服用过 α-硫辛酸（ALA）补充剂吗？"
+  ],
+  [
+    "Anti-Androgen",
+    "抗雄激素"
+  ],
+  [
+    "Took anti-androgen medication (e.g., Spironolactone)?",
+    "服用过抗雄激素药物（例如螺内酯）吗？"
+  ],
+  [
+    "Anti-Anxiety Medication",
+    "抗焦虑药物"
+  ],
+  [
+    "Took anti-anxiety medication?",
+    "服用过抗焦虑药物吗？"
+  ],
+  [
+    "Anti-Inflammatory Drugs (e.g. Ibuprofen)",
+    "抗炎药（如布洛芬）"
+  ],
+  [
+    "Took an anti-inflammatory drug (NSAIDs)?",
+    "服用了抗炎药（NSAIDs）吗？"
+  ],
+  [
+    "Anxiety",
+    "焦虑"
+  ],
+  [
+    "Felt nervous or anxious?",
+    "感到紧张或焦虑了吗？"
+  ],
+  [
+    "Aromatherapy",
+    "芳香疗法"
+  ],
+  [
+    "Used aromatherapy/essential oils for relaxation?",
+    "使用芳香疗法/精油来放松了吗？"
+  ],
+  [
+    "Artificial Light",
+    "人造光"
+  ],
+  [
+    "Saw artificial light upon waking up?",
+    "醒来时看到了人造光吗？"
+  ],
+  [
+    "Ashwaganda",
+    "南非醉茄"
+  ],
+  [
+    "Took ashwaganda?",
+    "服用了南非醉茄吗？"
+  ],
+  [
+    "Ate before workout?",
+    "锻炼前进食了吗？"
+  ],
+  [
+    "Back Pain",
+    "背痛"
+  ],
+  [
+    "Experienced back pain?",
+    "出现背痛了吗？"
+  ],
+  [
+    "Beans",
+    "豆类"
+  ],
+  [
+    "Consumed beans?",
+    "吃了豆类吗？"
+  ],
+  [
+    "Beta Blockers",
+    "β受体阻滞剂"
+  ],
+  [
+    "Took beta blocking medication?",
+    "服用了β受体阻滞剂药物吗？"
+  ],
+  [
+    "Bloating",
+    "腹胀"
+  ],
+  [
+    "Experienced bloating?",
+    "出现腹胀了吗？"
+  ],
+  [
+    "Blood Donation",
+    "献血"
+  ],
+  [
+    "Donated blood?",
+    "献血了吗？"
+  ],
+  [
+    "Blood Pressure Medication",
+    "降压药"
+  ],
+  [
+    "Took blood pressure medication?",
+    "服用了降压药吗？"
+  ],
+  [
+    "Wore blue-light blocking glasses before bed?",
+    "睡前戴了防蓝光眼镜吗？"
+  ],
+  [
+    "Blue-Light Blocking Glasses (WHOOP All-Day Lenses)",
+    "防蓝光眼镜（WHOOP All-Day Lenses）"
+  ],
+  [
+    "Wore blue-light blocking glasses (WHOOP All-Day Lenses)?",
+    "戴了防蓝光眼镜（WHOOP All-Day Lenses）吗？"
+  ],
+  [
+    "Blue-Light Blocking Glasses (WHOOP Evening Lenses)",
+    "防蓝光眼镜（WHOOP Evening Lenses）"
+  ],
+  [
+    "Wore blue-light blocking glasses (WHOOP Evening Lenses)",
+    "戴了防蓝光眼镜（WHOOP Evening Lenses）"
+  ],
+  [
+    "Body Odor Changes",
+    "体味变化"
+  ],
+  [
+    "Noticed changes in body odor today?",
+    "今天注意到体味变化了吗？"
+  ],
+  [
+    "Body Pillow",
+    "长抱枕"
+  ],
+  [
+    "Used a body pillow?",
+    "使用了长抱枕吗？"
+  ],
+  [
+    "Bowel Movements",
+    "排便"
+  ],
+  [
+    "Experienced bowel movements?",
+    "排便了吗？"
+  ],
+  [
+    "Brain Fog",
+    "脑雾"
+  ],
+  [
+    "Experienced brain fog?",
+    "出现脑雾了吗？"
+  ],
+  [
+    "Breakfast ",
+    "早餐"
+  ],
+  [
+    "Ate breakfast?",
+    "吃了早餐吗？"
+  ],
+  [
+    "Breast Growth",
+    "乳房增大"
+  ],
+  [
+    "Noticed breast growth?",
+    "注意到乳房增大了吗？"
+  ],
+  [
+    "Breast Tenderness",
+    "乳房胀痛"
+  ],
+  [
+    "Experienced breast tenderness?",
+    "出现乳房胀痛了吗？"
+  ],
+  [
+    "Breathwork",
+    "呼吸练习"
+  ],
+  [
+    "Practiced breathwork?",
+    "做了呼吸练习吗？"
+  ],
+  [
+    "CBD",
+    "CBD"
+  ],
+  [
+    "Used CBD oil in any form?",
+    "使用过任何形式的 CBD 油吗？"
+  ],
+  [
+    "COVID-19 Symptoms",
+    "COVID-19 症状"
+  ],
+  [
+    "Experiencing COVID-19 symptoms?",
+    "出现 COVID-19 症状了吗？"
+  ],
+  [
+    "COVID-19 Vaccination (Booster)",
+    "COVID-19 疫苗接种（加强针）"
+  ],
+  [
+    "Received booster of COVID-19 vaccination?",
+    "接种了 COVID-19 疫苗加强针吗？"
+  ],
+  [
+    "COVID-19 Vaccination (Dose #1)",
+    "COVID-19 疫苗接种（第 1 剂）"
+  ],
+  [
+    "Received dose #1 of COVID-19 vaccination?",
+    "接种了第 1 剂 COVID-19 疫苗吗？"
+  ],
+  [
+    "COVID-19 Vaccination (Dose #2)",
+    "COVID-19 疫苗接种（第 2 剂）"
+  ],
+  [
+    "Received dose #2 of COVID-19 vaccination?",
+    "接种了第 2 剂 COVID-19 疫苗吗？"
+  ],
+  [
+    "CPAP Machine",
+    "CPAP 呼吸机"
+  ],
+  [
+    "Did you utilize a CPAP Machine?",
+    "你使用了 CPAP 呼吸机吗？"
+  ],
+  [
+    "Consumed calcium?",
+    "摄入钙了吗？"
+  ],
+  [
+    "Calcium Supplement",
+    "钙补充剂"
+  ],
+  [
+    "Took a calcium supplement?",
+    "服用了钙补充剂吗？"
+  ],
+  [
+    "Tracked your calories?",
+    "追踪了你的卡路里吗？"
+  ],
+  [
+    "Camping",
+    "露营"
+  ],
+  [
+    "Camped outdoors?",
+    "在户外露营了吗？"
+  ],
+  [
+    "Car or Train travel",
+    "乘汽车或火车出行"
+  ],
+  [
+    "Travelled in a car or train?",
+    "乘坐了汽车或火车吗？"
+  ],
+  [
+    "Carbohydrates",
+    "碳水化合物"
+  ],
+  [
+    "Consumed carbohydrates?",
+    "摄入了碳水化合物吗？"
+  ],
+  [
+    "Caregiving",
+    "照护"
+  ],
+  [
+    "Cared for the health of another?",
+    "照护了他人的健康吗？"
+  ],
+  [
+    "Cat in Bedroom",
+    "卧室里有猫"
+  ],
+  [
+    "Had a cat in the room while sleeping?",
+    "睡觉时房间里有猫吗？"
+  ],
+  [
+    "Cervical Mucus: Pink, Brown, or Tan",
+    "宫颈黏液：粉色、棕色或黄褐色"
+  ],
+  [
+    "Is your cervical mucus pink, brown, or tan?",
+    "你的宫颈黏液是粉色、棕色还是黄褐色？"
+  ],
+  [
+    "Challenge",
+    "挑战"
+  ],
+  [
+    "Faced challenges?",
+    "面临挑战了吗？"
+  ],
+  [
+    "Chemotherapy",
+    "化疗"
+  ],
+  [
+    "Received chemotherapy?",
+    "接受了化疗吗？"
+  ],
+  [
+    "Chicken/Poultry",
+    "鸡肉/禽肉"
+  ],
+  [
+    "Consumed chicken/poultry?",
+    "吃了鸡肉/禽肉吗？"
+  ],
+  [
+    "Child in Bedroom",
+    "卧室里有孩子"
+  ],
+  [
+    "Slept with a child in your bedroom?",
+    "睡觉时你的卧室里有孩子吗？"
+  ],
+  [
+    "Chills",
+    "寒战"
+  ],
+  [
+    "Experienced chills?",
+    "出现寒战了吗？"
+  ],
+  [
+    "Chiropractor",
+    "脊椎按摩师"
+  ],
+  [
+    "Visited the chiropractor?",
+    "看了脊椎按摩师吗？"
+  ],
+  [
+    "Clean Eating",
+    "清洁饮食"
+  ],
+  [
+    "Avoided processed foods?",
+    "避免了加工食品吗？"
+  ],
+  [
+    "Clonidine",
+    "可乐定"
+  ],
+  [
+    "Used clonidine for menopausal symptoms, e.g. hot flashes?",
+    "使用可乐定来缓解更年期症状（如潮热）了吗？"
+  ],
+  [
+    "Cold Shower",
+    "冷水淋浴"
+  ],
+  [
+    "Took a cold shower?",
+    "洗了冷水澡吗？"
+  ],
+  [
+    "Compression Therapy",
+    "加压疗法"
+  ],
+  [
+    "Did compression therapy?",
+    "做了加压疗法吗？"
+  ],
+  [
+    "Conception",
+    "备孕"
+  ],
+  [
+    "Trying to conceive?",
+    "正在备孕吗？"
+  ],
+  [
+    "Concussion",
+    "脑震荡"
+  ],
+  [
+    "Felt concussed?",
+    "感觉有脑震荡吗？"
+  ],
+  [
+    "Congestion",
+    "鼻塞"
+  ],
+  [
+    "Felt congested?",
+    "感觉鼻塞吗？"
+  ],
+  [
+    "Constipation",
+    "便秘"
+  ],
+  [
+    "Experienced constipation?",
+    "出现便秘了吗？"
+  ],
+  [
+    "Contrast Therapy",
+    "冷热交替疗法"
+  ],
+  [
+    "Practiced contrast therapy (hot/cold)?",
+    "做了冷热交替疗法（热/冷）吗？"
+  ],
+  [
+    "Control",
+    "掌控感"
+  ],
+  [
+    "Felt you had control over your life?",
+    "感觉你能够掌控自己的生活吗？"
+  ],
+  [
+    "Cooling Pad",
+    "冷却垫"
+  ],
+  [
+    "Used a cooling pad for muscle recovery?",
+    "使用冷却垫来帮助肌肉恢复了吗？"
+  ],
+  [
+    "Creatine",
+    "肌酸"
+  ],
+  [
+    "Took creatine?",
+    "服用了肌酸吗？"
+  ],
+  [
+    "Cryotherapy",
+    "冷冻疗法"
+  ],
+  [
+    "Used cryotherapy treatment?",
+    "接受了冷冻疗法治疗吗？"
+  ],
+  [
+    "Cupping",
+    "拔罐"
+  ],
+  [
+    "Received cupping therapy?",
+    "接受了拔罐治疗吗？"
+  ],
+  [
+    "Cycle Irregularity",
+    "月经周期不规律"
+  ],
+  [
+    "Experienced cycle irregularity or missed periods?",
+    "出现月经周期不规律或停经了吗？"
+  ],
+  [
+    "DHEA",
+    "DHEA"
+  ],
+  [
+    "Took DHEA supplements for adrenal support?",
+    "为支持肾上腺功能服用了 DHEA 补充剂吗？"
+  ],
+  [
+    "Consumed dairy?",
+    "摄入了乳制品吗？"
+  ],
+  [
+    "Dairy-Free Diet",
+    "无乳制品饮食"
+  ],
+  [
+    "Following a dairy-free diet?",
+    "遵循无乳制品饮食吗？"
+  ],
+  [
+    "Dark Chocolate",
+    "黑巧克力"
+  ],
+  [
+    "Consumed dark chocolate?",
+    "吃了黑巧克力吗？"
+  ],
+  [
+    "Daylight Eating",
+    "白天进食"
+  ],
+  [
+    "Ate all your meals during daylight hours?",
+    "白天时段吃完了所有餐食吗？"
+  ],
+  [
+    "Decreased Libido",
+    "性欲减退"
+  ],
+  [
+    "Experienced decreased libido?",
+    "出现性欲减退了吗？"
+  ],
+  [
+    "Depression",
+    "抑郁"
+  ],
+  [
+    "Felt depressed or down?",
+    "感到抑郁或情绪低落吗？"
+  ],
+  [
+    "Device (e.g. Phone) in Bed",
+    "床上使用设备（如手机）"
+  ],
+  [
+    "Viewed a screen device in bed?",
+    "在床上看了屏幕设备吗？"
+  ],
+  [
+    "Dialysis",
+    "透析"
+  ],
+  [
+    "Received dialysis treatment?",
+    "接受了透析治疗吗？"
+  ],
+  [
+    "Diarrhea",
+    "腹泻"
+  ],
+  [
+    "Experienced diarrhea?",
+    "腹泻了吗？"
+  ],
+  [
+    "Dim lights",
+    "调暗灯光"
+  ],
+  [
+    "Dimmed your lights after sunset?",
+    "日落后调暗了灯光吗？"
+  ],
+  [
+    "Dinner ",
+    "晚餐"
+  ],
+  [
+    "Ate dinner?",
+    "吃晚餐了吗？"
+  ],
+  [
+    "Dizzy / Lightheadedness",
+    "头晕/头昏"
+  ],
+  [
+    "Felt dizzy or lightheaded today?",
+    "今天感到头晕或头昏吗？"
+  ],
+  [
+    "Dog in Bedroom",
+    "卧室里有狗"
+  ],
+  [
+    "Had a dog in the room while sleeping?",
+    "睡觉时房间里有狗吗？"
+  ],
+  [
+    "Dry Skin",
+    "皮肤干燥"
+  ],
+  [
+    "Is your skin drier than usual?",
+    "你的皮肤比平时更干燥吗？"
+  ],
+  [
+    "Ear Plugs",
+    "耳塞"
+  ],
+  [
+    "Wore ear plugs to bed?",
+    "戴耳塞睡觉了吗？"
+  ],
+  [
+    "Efficacy",
+    "效能感"
+  ],
+  [
+    "Felt you had the resources/skills needed to complete your daily goals?",
+    "觉得自己拥有完成日常目标所需的资源/技能吗？"
+  ],
+  [
+    "Electrolytes",
+    "电解质"
+  ],
+  [
+    "Took electrolyte supplements?",
+    "服用了电解质补充剂吗？"
+  ],
+  [
+    "Emotional/Mental State",
+    "情绪/心理状态"
+  ],
+  [
+    "Felt emotionally and mentally stable?",
+    "感到情绪和心理稳定吗？"
+  ],
+  [
+    "Energy Level",
+    "精力水平"
+  ],
+  [
+    "Felt energized throughout the day?",
+    "全天都感到精力充沛吗？"
+  ],
+  [
+    "Epsom Salt Bath",
+    "泻盐浴"
+  ],
+  [
+    "Took a bath with epsom salts?",
+    "用泻盐泡澡了吗？"
+  ],
+  [
+    "Estrogen",
+    "雌激素"
+  ],
+  [
+    "Took estrogen-only supplements or patches?",
+    "服用了仅含雌激素的补充剂或贴片吗？"
+  ],
+  [
+    "Evening Snack ",
+    "晚间零食"
+  ],
+  [
+    "Ate an evening snack?",
+    "吃了晚间零食吗？"
+  ],
+  [
+    "Family and Friends",
+    "家人和朋友"
+  ],
+  [
+    "Connected with family and/or friends?",
+    "与家人和/或朋友保持联系了吗？"
+  ],
+  [
+    "Experienced fatigue?",
+    "感到疲劳吗？"
+  ],
+  [
+    "Fats",
+    "脂肪"
+  ],
+  [
+    "Consumed fats?",
+    "摄入了脂肪吗？"
+  ],
+  [
+    "Feeding Baby at Night",
+    "夜间喂奶"
+  ],
+  [
+    "Woke up for a nighttime feed?",
+    "夜里醒来喂奶了吗？"
+  ],
+  [
+    "Fever",
+    "发烧"
+  ],
+  [
+    "Experiencing a fever?",
+    "正在发烧吗？"
+  ],
+  [
+    "Fiber",
+    "膳食纤维"
+  ],
+  [
+    "Consumed fiber?",
+    "摄入了膳食纤维吗？"
+  ],
+  [
+    "Fish Oil",
+    "鱼油"
+  ],
+  [
+    "Took fish oil?",
+    "服用鱼油了吗？"
+  ],
+  [
+    "Flow State",
+    "心流状态"
+  ],
+  [
+    "Experienced flow state?",
+    "体验到了心流状态吗？"
+  ],
+  [
+    "Foam Roller",
+    "泡沫轴"
+  ],
+  [
+    "Used a foam roller for muscle tension?",
+    "用泡沫轴缓解肌肉紧张了吗？"
+  ],
+  [
+    "Food Cravings",
+    "食物渴望"
+  ],
+  [
+    "Experienced food cravings?",
+    "出现食物渴望了吗？"
+  ],
+  [
+    "Food Sensitivity",
+    "食物敏感"
+  ],
+  [
+    "Experienced food sensitivity?",
+    "出现食物敏感了吗？"
+  ],
+  [
+    "Forgetfulness",
+    "健忘"
+  ],
+  [
+    "Experienced memory lapses or forgetfulness?",
+    "出现记忆空白或健忘了吗？"
+  ],
+  [
+    "Fruits and Vegetables",
+    "水果和蔬菜"
+  ],
+  [
+    "Consumed fruits and/or vegetables?",
+    "摄入了水果和/或蔬菜吗？"
+  ],
+  [
+    "GLP-1",
+    "GLP-1"
+  ],
+  [
+    "Did you take your GLP-1 medication?",
+    "你服用了 GLP-1 药物吗？"
+  ],
+  [
+    "Gabapentin",
+    "加巴喷丁"
+  ],
+  [
+    "Used gabapentin for menopausal symptoms?",
+    "使用加巴喷丁缓解更年期症状了吗？"
+  ],
+  [
+    "Gas",
+    "胀气"
+  ],
+  [
+    "Experienced excessive gas?",
+    "出现过度胀气了吗？"
+  ],
+  [
+    "Gluten-Free Diet",
+    "无麸质饮食"
+  ],
+  [
+    "Following a gluten-free diet?",
+    "遵循无麸质饮食吗？"
+  ],
+  [
+    "Gratitude",
+    "感恩"
+  ],
+  [
+    "Expressed gratitude?",
+    "表达了感恩吗？"
+  ],
+  [
+    "Grounding Sheet",
+    "接地床单"
+  ],
+  [
+    "Slept with a grounding or earthing sheet?",
+    "使用接地床单睡觉了吗？"
+  ],
+  [
+    "Grounding or Earthing",
+    "接地"
+  ],
+  [
+    "Practiced grounding or earthing?",
+    "进行了接地练习吗？"
+  ],
+  [
+    "HRT",
+    "HRT"
+  ],
+  [
+    "Used combination hormone replacement therapy (HRT)?",
+    "使用了联合激素替代疗法（HRT）吗？"
+  ],
+  [
+    "Hair Thinning/Loss",
+    "头发稀疏/脱发"
+  ],
+  [
+    "Noticed thinning hair or hair loss?",
+    "注意到头发变稀疏或脱发了吗？"
+  ],
+  [
+    "Halal Diet",
+    "清真饮食"
+  ],
+  [
+    "Following a Halal diet?",
+    "遵循清真饮食吗？"
+  ],
+  [
+    "Headache",
+    "头痛"
+  ],
+  [
+    "Experienced a headache?",
+    "头痛了吗？"
+  ],
+  [
+    "Heart Palpitations",
+    "心悸"
+  ],
+  [
+    "Experienced heart palpitations today?",
+    "今天出现心悸了吗？"
+  ],
+  [
+    "Heartburn",
+    "胃灼热"
+  ],
+  [
+    "Experienced heartburn?",
+    "出现胃灼热了吗？"
+  ],
+  [
+    "Heating Pad",
+    "加热垫"
+  ],
+  [
+    "Used a heating pad for muscle recovery?",
+    "用加热垫促进肌肉恢复了吗？"
+  ],
+  [
+    "Herbal Tea",
+    "草本茶"
+  ],
+  [
+    "Drank herbal tea?",
+    "喝了草本茶吗？"
+  ],
+  [
+    "Home-cooked",
+    "家常菜"
+  ],
+  [
+    "Ate home-cooked food?",
+    "吃了家常菜吗？"
+  ],
+  [
+    "Hot Flash During Sleep",
+    "睡眠期间潮热"
+  ],
+  [
+    "Had a hot flash while sleeping?",
+    "睡觉时出现潮热了吗？"
+  ],
+  [
+    "Hot Flashes During the Day",
+    "白天潮热"
+  ],
+  [
+    "Experienced hot flashes during the day?",
+    "白天出现潮热了吗？"
+  ],
+  [
+    "Hot Shower Before Bed",
+    "睡前热水澡"
+  ],
+  [
+    "Took a hot shower before bed?",
+    "睡前洗热水澡了吗？"
+  ],
+  [
+    "Hot Tub",
+    "热水浴缸"
+  ],
+  [
+    "Spent time in a hot tub?",
+    "泡过热水浴缸吗？"
+  ],
+  [
+    "Humidifier",
+    "加湿器"
+  ],
+  [
+    "Used a humidifier while sleeping?",
+    "睡觉时使用加湿器了吗？"
+  ],
+  [
+    "Hydration",
+    "补水"
+  ],
+  [
+    "Hydrated sufficiently?",
+    "补水充足了吗？"
+  ],
+  [
+    "Hyperbaric Chamber",
+    "高压氧舱"
+  ],
+  [
+    "Used a hyperbaric chamber?",
+    "使用高压氧舱了吗？"
+  ],
+  [
+    "Ice Bath",
+    "冰浴"
+  ],
+  [
+    "Took an ice bath?",
+    "进行冰浴了吗？"
+  ],
+  [
+    "Increased Libido",
+    "性欲增强"
+  ],
+  [
+    "Experienced increased libido?",
+    "性欲增强了吗？"
+  ],
+  [
+    "Indigestion",
+    "消化不良"
+  ],
+  [
+    "Experienced indigestion?",
+    "出现消化不良了吗？"
+  ],
+  [
+    "Infrared PEMF Mat",
+    "红外 PEMF 垫"
+  ],
+  [
+    "Used an infrared PEMF Mat?",
+    "使用红外 PEMF 垫了吗？"
+  ],
+  [
+    "Injury",
+    "受伤"
+  ],
+  [
+    "Have an injury or wound?",
+    "有受伤或伤口吗？"
+  ],
+  [
+    "Intermittent Fasting",
+    "间歇性断食"
+  ],
+  [
+    "Followed an intermittent fasting diet?",
+    "进行了间歇性断食吗？"
+  ],
+  [
+    "Inversion Table",
+    "倒立床"
+  ],
+  [
+    "Used an inversion table?",
+    "使用倒立床了吗？"
+  ],
+  [
+    "Took Iron supplements?",
+    "服用铁补充剂了吗？"
+  ],
+  [
+    "Irritability",
+    "易怒"
+  ],
+  [
+    "Felt Irritable?",
+    "感到烦躁易怒吗？"
+  ],
+  [
+    "Ivabradine",
+    "伊伐布雷定"
+  ],
+  [
+    "Took Ivabradine?",
+    "服用伊伐布雷定了吗？"
+  ],
+  [
+    "Wore mouth tape while sleeping?",
+    "睡觉时使用口贴了吗？"
+  ],
+  [
+    "Mouthguard",
+    "护齿器"
+  ],
+  [
+    "Wore a mouthguard while sleeping?",
+    "睡觉时佩戴护齿器了吗？"
+  ],
+  [
+    "Multivitamin",
+    "复合维生素"
+  ],
+  [
+    "Took a multivitamin?",
+    "服用复合维生素了吗？"
+  ],
+  [
+    "Muscle/Body Aches",
+    "肌肉/身体酸痛"
+  ],
+  [
+    "Experienced muscle or body aches?",
+    "出现肌肉或身体酸痛了吗？"
+  ],
+  [
+    "Nasal Strip",
+    "鼻贴"
+  ],
+  [
+    "Wore a nasal strip while sleeping?",
+    "睡觉时贴鼻贴了吗？"
+  ],
+  [
+    "Nausea",
+    "恶心"
+  ],
+  [
+    "Experienced nausea?",
+    "感到恶心吗？"
+  ],
+  [
+    "Nicotine",
+    "尼古丁"
+  ],
+  [
+    "Consumed nicotine?",
+    "摄入尼古丁了吗？"
+  ],
+  [
+    "Night Shifts",
+    "夜班"
+  ],
+  [
+    "Worked the night shift?",
+    "上了夜班吗？"
+  ],
+  [
+    "Night Sweats",
+    "盗汗"
+  ],
+  [
+    "Noticed night sweats disrupting sleep?",
+    "注意到盗汗影响睡眠了吗？"
+  ],
+  [
+    "Nightguard or Retainer",
+    "护齿套或保持器"
+  ],
+  [
+    "Slept with a nightguard or retainer?",
+    "佩戴护齿套或保持器睡觉了吗？"
+  ],
+  [
+    "Nightmare",
+    "噩梦"
+  ],
+  [
+    "Had a nightmare?",
+    "做噩梦了吗？"
+  ],
+  [
+    "No Menstrual Flow",
+    "无经血"
+  ],
+  [
+    "Experienced period but no menstrual flow?",
+    "来月经但没有经血吗？"
+  ],
+  [
+    "Nursing?",
+    "哺乳吗？"
+  ],
+  [
+    "Nursing Infant",
+    "哺乳婴儿"
+  ],
+  [
+    "Nursing an infant?",
+    "给婴儿哺乳了吗？"
+  ],
+  [
+    "Nuts",
+    "坚果"
+  ],
+  [
+    "Consumed nuts?",
+    "摄入坚果了吗？"
+  ],
+  [
+    "Omega 3 Supplement",
+    "Omega 3 补充剂"
+  ],
+  [
+    "Took omega 3 supplement?",
+    "服用 Omega 3 补充剂了吗？"
+  ],
+  [
+    "On-Call Shift",
+    "待命班"
+  ],
+  [
+    "Worked an on-call shift?",
+    "上了待命班吗？"
+  ],
+  [
+    "Outdoor Time",
+    "户外时间"
+  ],
+  [
+    "Spend time outdoors?",
+    "在户外待了一段时间吗？"
+  ],
+  [
+    "Overwhelm",
+    "不堪重负"
+  ],
+  [
+    "Feeling overwhelmed?",
+    "感到不堪重负吗？"
+  ],
+  [
+    "Ovulation",
+    "排卵"
+  ],
+  [
+    "Ovulating?",
+    "正在排卵吗？"
+  ],
+  [
+    "Painful Intercourse",
+    "性交疼痛"
+  ],
+  [
+    "Had discomfort or pain during intercourse?",
+    "性交时感到不适或疼痛了吗？"
+  ],
+  [
+    "Paleo Diet",
+    "原始饮食"
+  ],
+  [
+    "Following a paleo diet?",
+    "遵循原始饮食吗？"
+  ],
+  [
+    "Parenting an infant?",
+    "照顾婴儿了吗？"
+  ],
+  [
+    "Parenting Sick Child",
+    "照顾生病的孩子"
+  ],
+  [
+    "Parenting a sick child?",
+    "照顾生病的孩子了吗？"
+  ],
+  [
+    "Pelvic Pain",
+    "骨盆疼痛"
+  ],
+  [
+    "Experienced pelvic pain?",
+    "出现骨盆疼痛了吗？"
+  ],
+  [
+    "Percussive Massage",
+    "冲击式按摩"
+  ],
+  [
+    "Used a percussive massager (e.g., Hypervolt, Theragun)?",
+    "使用过冲击式按摩仪（如 Hypervolt、Theragun）吗？"
+  ],
+  [
+    "Perimenopause",
+    "围绝经期"
+  ],
+  [
+    "Experiencing symptoms of perimenopause?",
+    "出现围绝经期症状了吗？"
+  ],
+  [
+    "Physical Therapy",
+    "物理治疗"
+  ],
+  [
+    "Received physical therapy?",
+    "接受了物理治疗吗？"
+  ],
+  [
+    "Plant-based protein",
+    "植物蛋白"
+  ],
+  [
+    "Ate plant-based protein?",
+    "摄入植物蛋白了吗？"
+  ],
+  [
+    "Plasma Donation",
+    "血浆捐献"
+  ],
+  [
+    "Donated plasma?",
+    "捐献血浆了吗？"
+  ],
+  [
+    "Platelet Donation",
+    "血小板捐献"
+  ],
+  [
+    "Donated platelets?",
+    "捐献血小板了吗？"
+  ],
+  [
+    "Positivity",
+    "积极性"
+  ],
+  [
+    "Feel generally positive about the future?",
+    "总体上对未来感到乐观吗？"
+  ],
+  [
+    "Post meal walk",
+    "餐后散步"
+  ],
+  [
+    "Walked after a meal?",
+    "餐后散步了吗？"
+  ],
+  [
+    "Postmenopause",
+    "绝经后"
+  ],
+  [
+    "Experiencing symptoms of postmenopause?",
+    "出现绝经后症状了吗？"
+  ],
+  [
+    "Postnatal Vitamins",
+    "产后维生素"
+  ],
+  [
+    "Took postnatal supplement(s)?",
+    "服用产后补充剂了吗？"
+  ],
+  [
+    "Pregnancy",
+    "怀孕"
+  ],
+  [
+    "Pregnant?",
+    "怀孕了吗？"
+  ],
+  [
+    "Prenatal Vitamins",
+    "产前维生素"
+  ],
+  [
+    "Took prenatal supplement(s)?",
+    "服用产前补充剂了吗？"
+  ],
+  [
+    "Prescription Pain Medication",
+    "处方止痛药"
+  ],
+  [
+    "Took prescription pain medication?",
+    "服用处方止痛药了吗？"
+  ],
+  [
+    "Prescription Sleep Medication",
+    "处方助眠药"
+  ],
+  [
+    "Took prescription sleep medication?",
+    "服用处方助眠药了吗？"
+  ],
+  [
+    "Probiotic",
+    "益生菌"
+  ],
+  [
+    "Took a probiotic?",
+    "服用益生菌了吗？"
+  ],
+  [
+    "Took progesterone supplements or injections?",
+    "服用孕酮补充剂或接受孕酮注射了吗？"
+  ],
+  [
+    "Progesterone Creams",
+    "孕酮乳膏"
+  ],
+  [
+    "Took over-the-counter progesterone creams?",
+    "使用非处方孕酮乳膏了吗？"
+  ],
+  [
+    "Protein",
+    "蛋白质"
+  ],
+  [
+    "Consumed protein?",
+    "摄入了蛋白质吗？"
+  ],
+  [
+    "Psilocybin",
+    "裸盖菇素"
+  ],
+  [
+    "Took Psilocybin (Magic Mushrooms)?",
+    "服用了裸盖菇素（致幻蘑菇）吗？"
+  ],
+  [
+    "Pumping",
+    "吸奶"
+  ],
+  [
+    "Breast milk pumping?",
+    "吸奶了吗？"
+  ],
+  [
+    "Purpose",
+    "目标感"
+  ],
+  [
+    "Felt a sense of purpose?",
+    "感到有目标感了吗？"
+  ],
+  [
+    "Radiation Therapy",
+    "放射治疗"
+  ],
+  [
+    "Received radiation therapy?",
+    "接受了放射治疗吗？"
+  ],
+  [
+    "Ramadan",
+    "斋月"
+  ],
+  [
+    "Observing Ramadan?",
+    "在过斋月吗？"
+  ],
+  [
+    "Felt recovered?",
+    "感到恢复了吗？"
+  ],
+  [
+    "Red Light Therapy",
+    "红光疗法"
+  ],
+  [
+    "Received red light therapy?",
+    "接受了红光疗法吗？"
+  ],
+  [
+    "Reduced Motivation",
+    "动力下降"
+  ],
+  [
+    "Experienced reduced motivation?",
+    "感到动力下降了吗？"
+  ],
+  [
+    "Relationship Status",
+    "感情状态"
+  ],
+  [
+    "Single?",
+    "单身吗？"
+  ],
+  [
+    "Relationship Stress",
+    "感情压力"
+  ],
+  [
+    "Experienced stress in a relationship?",
+    "在感情中感到压力了吗？"
+  ],
+  [
+    "Remote Work",
+    "远程办公"
+  ],
+  [
+    "Worked from home?",
+    "在家办公了吗？"
+  ],
+  [
+    "Rest Day",
+    "休息日"
+  ],
+  [
+    "Took a rest day?",
+    "休息了一天吗？"
+  ],
+  [
+    "Restaurant",
+    "餐厅"
+  ],
+  [
+    "Ate at a restaurant?",
+    "在餐厅吃饭了吗？"
+  ],
+  [
+    "Rhodiola Rosea",
+    "红景天"
+  ],
+  [
+    "Took rhodiola rosea extract?",
+    "服用了红景天提取物吗？"
+  ],
+  [
+    "SSRI Medication",
+    "SSRI 药物"
+  ],
+  [
+    "Took SSRI medication?",
+    "服用了 SSRI 药物吗？"
+  ],
+  [
+    "Sauna",
+    "桑拿"
+  ],
+  [
+    "Used a sauna?",
+    "蒸桑拿了吗？"
+  ],
+  [
+    "Seasonal Allergies",
+    "季节性过敏"
+  ],
+  [
+    "Experienced seasonal allergies?",
+    "出现季节性过敏了吗？"
+  ],
+  [
+    "Sensory Deprivation",
+    "感官剥夺"
+  ],
+  [
+    "Used a sensory deprivation tank?",
+    "使用了感官剥夺舱吗？"
+  ],
+  [
+    "Sexual Activity",
+    "性行为"
+  ],
+  [
+    "Engaged in sexual activity?",
+    "有性行为吗？"
+  ],
+  [
+    "Shared your bed?",
+    "与人同床了吗？"
+  ],
+  [
+    "Shared Bedroom With Child",
+    "与孩子共用卧室"
+  ],
+  [
+    "Shared a sleeping space with a child?",
+    "与孩子共用睡眠空间了吗？"
+  ],
+  [
+    "Sickness",
+    "生病"
+  ],
+  [
+    "Feeling sick or ill?",
+    "感觉生病或不适了吗？"
+  ],
+  [
+    "Skin Changes",
+    "皮肤变化"
+  ],
+  [
+    "Noticed skin changes, like dryness or sensitivity?",
+    "注意到皮肤变化，例如干燥或敏感吗？"
+  ],
+  [
+    "Sleep Disruption",
+    "睡眠中断"
+  ],
+  [
+    "Experienced a sleep disruption?",
+    "经历了睡眠中断吗？"
+  ],
+  [
+    "Sleep Mask",
+    "眼罩"
+  ],
+  [
+    "Wore a sleep mask?",
+    "戴眼罩了吗？"
+  ],
+  [
+    "Sleep Quality Decline",
+    "睡眠质量下降"
+  ],
+  [
+    "Experienced reduced sleep quality due to menopausal symptoms?",
+    "因更年期症状导致睡眠质量下降了吗？"
+  ],
+  [
+    "Sleep at High Altitude",
+    "高海拔睡眠"
+  ],
+  [
+    "Did you sleep at Altitude?",
+    "你在高海拔地区睡觉了吗？"
+  ],
+  [
+    "Slept in a dark room?",
+    "在黑暗的房间里睡觉了吗？"
+  ],
+  [
+    "Sleep in Own Bed",
+    "在自己的床上睡觉"
+  ],
+  [
+    "Slept in the same bed as usual?",
+    "像往常一样在同一张床上睡觉了吗？"
+  ],
+  [
+    "Snacking",
+    "吃零食"
+  ],
+  [
+    "Snacked in between meals?",
+    "在两餐之间吃零食了吗？"
+  ],
+  [
+    "Snoring (Partner)",
+    "打鼾（伴侣）"
+  ],
+  [
+    "Did your partner snore?",
+    "你的伴侣打鼾了吗？"
+  ],
+  [
+    "Social Fulfillment",
+    "社交满足感"
+  ],
+  [
+    "Felt socially fulfilled?",
+    "感到社交满足了吗？"
+  ],
+  [
+    "Social Media",
+    "社交媒体"
+  ],
+  [
+    "Used social media?",
+    "使用社交媒体了吗？"
+  ],
+  [
+    "Social Withdrawal",
+    "社交退缩"
+  ],
+  [
+    "Experienced social withdrawal?",
+    "出现社交退缩了吗？"
+  ],
+  [
+    "Socially drained",
+    "社交疲惫"
+  ],
+  [
+    "Felt socially drained?",
+    "感到社交疲惫了吗？"
+  ],
+  [
+    "Sodium",
+    "钠"
+  ],
+  [
+    "Consumed sodium?",
+    "摄入了钠吗？"
+  ],
+  [
+    "Solo time",
+    "独处时间"
+  ],
+  [
+    "Had some solo time?",
+    "有一些独处时间吗？"
+  ],
+  [
+    "Soreness",
+    "酸痛"
+  ],
+  [
+    "Experienced muscle soreness?",
+    "感到肌肉酸痛了吗？"
+  ],
+  [
+    "Sound Machine (e.g. white noise)",
+    "声音机（例如白噪音）"
+  ],
+  [
+    "Listened to noise while asleep?",
+    "睡觉时听噪音了吗？"
+  ],
+  [
+    "Sound bath",
+    "声音浴"
+  ],
+  [
+    "Participated in a sound bath?",
+    "参加声音浴了吗？"
+  ],
+  [
+    "Spirituality",
+    "灵性"
+  ],
+  [
+    "Engaged in spiritual practice?",
+    "进行灵性实践了吗？"
+  ],
+  [
+    "Standing Desk",
+    "站立式办公桌"
+  ],
+  [
+    "Used standing desk?",
+    "使用站立式办公桌了吗？"
+  ],
+  [
+    "Steam Room",
+    "蒸汽房"
+  ],
+  [
+    "Used a steam room?",
+    "使用蒸汽房了吗？"
+  ],
+  [
+    "Experienced stress?",
+    "感到压力了吗？"
+  ],
+  [
+    "Stretching",
+    "拉伸"
+  ],
+  [
+    "Spent time stretching?",
+    "花时间拉伸了吗？"
+  ],
+  [
+    "Sunset",
+    "日落"
+  ],
+  [
+    "Watched the sunset?",
+    "观看日落了吗？"
+  ],
+  [
+    "Takeout",
+    "外卖"
+  ],
+  [
+    "Ate takeout?",
+    "吃外卖了吗？"
+  ],
+  [
+    "Tart Cherry Juice",
+    "酸樱桃汁"
+  ],
+  [
+    "Drank tart cherry juice?",
+    "喝酸樱桃汁了吗？"
+  ],
+  [
+    "Temperature Sensitivity",
+    "温度敏感"
+  ],
+  [
+    "Felt unusually sensitive to temperature changes?",
+    "对温度变化感到异常敏感吗？"
+  ],
+  [
+    "Testosterone Gel/Cream",
+    "睾酮凝胶/乳膏"
+  ],
+  [
+    "Used testosterone gel or cream?",
+    "使用了睾酮凝胶或乳膏吗？"
+  ],
+  [
+    "Testosterone Supplements",
+    "睾酮补充剂"
+  ],
+  [
+    "Took testosterone supplements?",
+    "服用了睾酮补充剂吗？"
+  ],
+  [
+    "Therapy Session",
+    "治疗疗程"
+  ],
+  [
+    "Had a therapy session?",
+    "进行了治疗疗程吗？"
+  ],
+  [
+    "Threat",
+    "威胁"
+  ],
+  [
+    "Faced threats?",
+    "面临威胁了吗？"
+  ],
+  [
+    "Thyroid Medication",
+    "甲状腺药物"
+  ],
+  [
+    "Took thyroid medication to manage hormonal imbalances?",
+    "因激素失衡服用了甲状腺药物吗？"
+  ],
+  [
+    "Tingling / Numbness",
+    "刺痛/麻木"
+  ],
+  [
+    "Experienced tingling or numbness in extremities?",
+    "四肢出现刺痛或麻木了吗？"
+  ],
+  [
+    "Tinnitus",
+    "耳鸣"
+  ],
+  [
+    "Experienced Tinnitus?",
+    "出现耳鸣了吗？"
+  ],
+  [
+    "Tobacco",
+    "烟草"
+  ],
+  [
+    "Used tobacco in any form?",
+    "使用过任何形式的烟草吗？"
+  ],
+  [
+    "Tofu ",
+    "豆腐"
+  ],
+  [
+    "Consumed tofu?",
+    "摄入了豆腐吗？"
+  ],
+  [
+    "Trouble Concentrating",
+    "注意力难以集中"
+  ],
+  [
+    "Having trouble concentrating?",
+    "注意力难以集中吗？"
+  ],
+  [
+    "Turmeric",
+    "姜黄"
+  ],
+  [
+    "Took turmeric?",
+    "服用了姜黄吗？"
+  ],
+  [
+    "Urinary Symptoms",
+    "泌尿系统症状"
+  ],
+  [
+    "Experienced urinary symptoms (e.g., urgency or incontinence)?",
+    "出现泌尿系统症状（例如尿急或尿失禁）了吗？"
+  ],
+  [
+    "Vacation",
+    "休假"
+  ],
+  [
+    "Took a vacation day?",
+    "休了一天假吗？"
+  ],
+  [
+    "Vaginal Discharge - Creamy",
+    "阴道分泌物 - 乳霜状"
+  ],
+  [
+    "Noticed vaginal discharge is creamy?",
+    "注意到阴道分泌物呈乳霜状了吗？"
+  ],
+  [
+    "Vaginal Discharge - Egg White",
+    "阴道分泌物 - 蛋清状"
+  ],
+  [
+    "Noticed vaginal discharge has egg white consistency?",
+    "注意到阴道分泌物呈蛋清状了吗？"
+  ],
+  [
+    "Vaginal Discharge - Grey",
+    "阴道分泌物 - 灰色"
+  ],
+  [
+    "Noticed vaginal discharge is grey?",
+    "注意到阴道分泌物呈灰色了吗？"
+  ],
+  [
+    "Vaginal Discharge - Sticky",
+    "阴道分泌物 - 黏稠"
+  ],
+  [
+    "Noticed vaginal discharge is sticky?",
+    "注意到阴道分泌物黏稠了吗？"
+  ],
+  [
+    "Vaginal Discharge - Watery",
+    "阴道分泌物 - 水样"
+  ],
+  [
+    "Noticed vaginal discharge is watery?",
+    "注意到阴道分泌物呈水样了吗？"
+  ],
+  [
+    "Vaginal Dryness",
+    "阴道干涩"
+  ],
+  [
+    "Experienced vaginal dryness?",
+    "出现阴道干涩了吗？"
+  ],
+  [
+    "Vaginal Estrogen Cream",
+    "阴道雌激素乳膏"
+  ],
+  [
+    "Used vaginal estrogen creams?",
+    "使用了阴道雌激素乳膏吗？"
+  ],
+  [
+    "Vaginal Estrogen Rings",
+    "阴道雌激素环"
+  ],
+  [
+    "Used vaginal estrogen rings?",
+    "使用了阴道雌激素环吗？"
+  ],
+  [
+    "Vaginal Estrogen Tablets",
+    "阴道雌激素片剂"
+  ],
+  [
+    "Used vaginal estrogen tablets?",
+    "使用了阴道雌激素片剂吗？"
+  ],
+  [
+    "Vaginal Spotting",
+    "阴道点滴出血"
+  ],
+  [
+    "Noticed vaginal spotting?",
+    "注意到阴道点滴出血了吗？"
+  ],
+  [
+    "Vagus nerve stimulation",
+    "迷走神经刺激"
+  ],
+  [
+    "Used device for vagus nerve stimulation?",
+    "使用了迷走神经刺激设备吗？"
+  ],
+  [
+    "Valerian",
+    "缬草"
+  ],
+  [
+    "Took Valerian supplement for sleep?",
+    "为了助眠服用了缬草补充剂吗？"
+  ],
+  [
+    "Vegan Diet",
+    "纯素饮食"
+  ],
+  [
+    "Following a vegan diet?",
+    "遵循纯素饮食吗？"
+  ],
+  [
+    "Vegetarian Diet",
+    "素食饮食"
+  ],
+  [
+    "Following a vegetarian diet?",
+    "遵循素食饮食吗？"
+  ],
+  [
+    "Video Games",
+    "电子游戏"
+  ],
+  [
+    "Played video games?",
+    "玩电子游戏了吗？"
+  ],
+  [
+    "Vitamin B-12",
+    "维生素 B-12"
+  ],
+  [
+    "Took vitamin B-12?",
+    "服用了维生素 B-12 吗？"
+  ],
+  [
+    "Vitamin C",
+    "维生素 C"
+  ],
+  [
+    "Took vitamin C?",
+    "服用了维生素 C 吗？"
+  ],
+  [
+    "Vitamin D",
+    "维生素 D"
+  ],
+  [
+    "Took vitamin D?",
+    "服用了维生素 D 吗？"
+  ],
+  [
+    "Vomiting",
+    "呕吐"
+  ],
+  [
+    "Experienced vomiting?",
+    "出现呕吐了吗？"
+  ],
+  [
+    "Warm Bath",
+    "温水浴"
+  ],
+  [
+    "Took a warm bath?",
+    "泡了温水澡吗？"
+  ],
+  [
+    "Weight-Loss Medication",
+    "减重药物"
+  ],
+  [
+    "Took weight-loss medication?",
+    "服用了减重药物吗？"
+  ],
+  [
+    "Weighted Blanket",
+    "重力毯"
+  ],
+  [
+    "Used a weighted blanket while sleeping?",
+    "睡觉时使用了重力毯吗？"
+  ],
+  [
+    "Work Calls",
+    "工作通话"
+  ],
+  [
+    "Spent time on work video calls?",
+    "花时间进行工作视频通话了吗？"
+  ],
+  [
+    "Work Commute",
+    "上班通勤"
+  ],
+  [
+    "Commuted to work?",
+    "通勤上班了吗？"
+  ],
+  [
+    "Work Late",
+    "工作到很晚"
+  ],
+  [
+    "Worked late?",
+    "工作到很晚了吗？"
+  ],
+  [
+    "Zinc",
+    "锌"
+  ],
+  [
+    "Took a zinc supplement?",
+    "服用了锌补充剂吗？"
+  ],
+  [
+    "Zone 2 Cardio",
+    "2 区有氧运动"
+  ],
+  [
+    "Did Zone 2 cardio?",
+    "做了 2 区有氧运动吗？"
+  ],
+  [
+    "No Custom Behaviors Yet",
+    "尚无自定义行为"
+  ],
+  [
+    "Create custom behaviors with WHOOP AI to track how your routines influence Recovery over time. Your results will show up here.",
+    "使用 WHOOP AI 创建自定义行为，追踪你的日常习惯如何随着时间的推移影响你的恢复。你的结果将显示在这里。"
+  ],
+  [
+    "Nicely done, your journal is now customized",
+    "做得不错，你的日志现已自定义完成。"
+  ],
+  [
+    "Journal everyday to get insights of how your behaviors impact you",
+    "每天记录日志，了解你的行为如何影响你。"
+  ],
+  [
+    "See patterns that emerge as you track your behaviors over time.",
+    "随着你持续追踪自己的行为，发现逐渐显现的规律。"
+  ],
+  [
+    "Let’s add your first journal entry",
+    "让我们来添加你的第一条日志记录吧"
+  ],
+  [
+    "Log your journal entry as it happens or take a moment to reflect the next day - whenever it works best for you.",
+    "在事情发生时记录日志，或者在第二天花点时间回顾——选择对你来说最合适的时机。"
+  ],
+  [
+    "ADD FIRST ENTRY",
+    "添加第一条记录"
+  ],
+  [
+    "What's happening today, December 29?",
+    "今天（12 月 29 日）发生了什么？"
+  ],
+  [
+    "Smart log with WHOOP AI",
+    "使用 WHOOP AI 进行智能记录"
+  ],
+  [
+    "BEHAVIORS",
+    "行为"
+  ],
+  [
+    "DONE",
+    "完成"
+  ],
+  [
+    "What happened on Sat, December 26?",
+    "周六（12 月 26 日）发生了什么？"
+  ],
+  [
+    "What happened yesterday, December 28?",
+    "昨天（12 月 28 日）发生了什么？"
+  ],
+  [
+    "Record at least 5 yes's and no's in your journal to see how behaviors impact your Recovery.",
+    "在日志中至少记录 5 个“是”和“否”的回答，了解行为如何影响你的恢复。"
+  ],
+  [
+    "6%+ of the Day in High Stress Zone",
+    "处于高压力区间的时间占一天的 6% 以上"
+  ],
+  [
+    "73%+ Sleep Performance",
+    "睡眠表现 73% 以上"
+  ],
+  [
+    "Recovery is highly personalized to each person which means two people with the same data can still get very different Recoveries.",
+    "每个人的恢复都高度个性化，这意味着即使两个人的数据相同，他们得到的恢复结果也可能大不相同。"
+  ],
+  [
+    "Understanding Recovery with Kristen Holmes",
+    "与 Kristen Holmes 一起理解恢复"
+  ],
+  [
+    "How Does WHOOP Recovery Work?",
+    "WHOOP 恢复如何运作？"
+  ],
+  [
+    "The Science of Recovery with Dr. Robin Thorpe",
+    "与 Robin Thorpe 博士一起了解恢复的科学"
+  ],
+  [
+    "Recovery is a measure of your body’s readiness to take on Strain and perform.\n\nRecovery is calculated overnight using your RHR, HRV, RR, sleep, SpO2 and skin temperature. Factors like Strain, stress and lifestyle choices can all affect your Recovery. This is why you can have a low Recovery even with good sleep, and vice versa.\n\nMonitoring Recovery over time can be helpful to guide your performance and avoid injury. Track daily behaviors in the WHOOP Journal to understand which of these most positively and negatively impact your Recovery.",
+    "恢复是衡量你的身体是否准备好承受负荷并发挥最佳表现的指标。\n\n恢复会在夜间根据你的静息心率、HRV、呼吸频率、睡眠、SpO2 和皮肤温度计算得出。负荷、压力和生活方式选择等因素都会影响你的恢复。这就是为什么即使睡眠良好，你的恢复也可能偏低，反之亦然。\n\n长期监测恢复有助于指导你的表现并避免受伤。在 WHOOP 日志中追踪每日行为，了解其中哪些行为对你的恢复有最大的积极或消极影响。"
+  ],
+  [
+    "RESTORATIVE SLEEP (%)",
+    "恢复性睡眠（%）"
+  ],
+  [
+    "OTHER",
+    "其他"
+  ],
+  [
+    "WEIGHT",
+    "体重"
+  ],
+  [
+    "TOTAL DAY STRESS",
+    "全日压力"
+  ],
+  [
+    "NON ACTIVITY STRESS",
+    "非活动压力"
+  ],
+  [
+    "You spent an average of 0:27 hours in the high-stress zone this month. Keep wearing your WHOOP to see how this changes over time.",
+    "本月你在高压力区间平均停留了 0:27 小时。请继续佩戴你的 WHOOP，观察这一数值随时间的变化。"
+  ],
+  [
+    "What is Total Day Stress?",
+    "什么是全日压力？"
+  ],
+  [
+    "Stress is the body's natural response to a physical or mental challenge. It's a measure of how alert or activated your body is at any given time. Outside of chronic stress, stress isn't inherently good or bad - you just want to have the right amount of it depending on your goal or activity. Regulating your stress via breathwork exercises helps you gain more autonomy over your body and reach your performance goals.\n\nWHOOP measures stress by taking a reading of your heart rate (HR) and heart rate variability (HRV) in the moment. Your present reading is then compared to a personalized HRV baseline from the last 14 days and your typical resting heart rate.\n\nTotal Day Stress measures the physiological stress your body experiences over the course of the entire day. This includes any physiological stress you experience while exercising or sleeping. A higher Day Stress Score can indicate you're feeling excited, highly activated, or overwhelmed. A lower Day Stress Score can indicate you're feeling calm, relaxed, or sleepy.",
+    "压力是身体对生理或心理挑战的自然反应。它衡量你在任何时刻身体的警觉或激活程度。除慢性压力外，压力本身并无好坏之分——你只需根据目标或活动保持适量的压力。通过呼吸练习调节压力，有助于你更好地掌控自己的身体，并实现你的表现目标。\n\nWHOOP 通过即时读取你的心率（HR）和心率变异性（HRV）来测量压力。然后，将你当前的读数与过去 14 天的个性化 HRV 基线以及你的典型静息心率进行比较。\n\n全日压力衡量你的身体在整个一天中所经历的生理压力。这包括你在运动或睡眠期间经历的任何生理压力。较高的日间压力分数可能表明你感到兴奋、高度激活或不堪重负。较低的日间压力分数可能表明你感到平静、放松或困倦。"
+  ],
+  [
+    "Weight measures how heavy you are, expressed by units of pounds or kilograms.",
+    "体重衡量你有多重，以磅或千克为单位表示。"
+  ],
+  [
+    "6 Ways to Lose Weight That Having Nothing to Do With Exercise",
+    "与运动无关的 6 种减重方法"
+  ],
+  [
+    "How to Count Macros—And How It Impacts Recovery",
+    "如何计算宏量营养素——以及它如何影响恢复"
+  ],
+  [
+    "Body Composition and Weight Trends",
+    "身体成分与体重趋势"
+  ],
+  [
+    "Weight: An Essential Health Marker",
+    "体重：重要的健康指标"
+  ],
+  [
+    "Understanding your weight's impact on overall health helps you make informed choices for a healthy body at every age.\n\nTo accurately track weight changes, weigh yourself at the same time and under the same conditions every day.\n\nIt's normal for weight to change. It fluctuates due to diet, exercise, hydration, stress, and metabolism.\n\nWeight measurement is complex. Factors like muscle mass, body composition, and fat distribution matter. Understanding these aspects of weight can influence more targeted strategies for weight management.\n\nStrive for a healthy weight through consistent monitoring and lifestyle adjustments.",
+    "了解体重对整体健康的影响，有助于你在每个年龄阶段做出明智选择，拥有健康的身体。\n\n为了准确追踪体重变化，请每天在同一时间、相同条件下称重。\n\n体重发生变化是正常的。它会因饮食、运动、水分摄入、压力和代谢而波动。\n\n体重测量很复杂。肌肉量、身体成分和脂肪分布等因素都很重要。了解体重的这些方面，可以帮助制定更有针对性的体重管理策略。\n\n通过持续监测和调整生活方式，努力保持健康体重。"
+  ],
+  [
+    "What is Non-Activity Stress?",
+    "什么是非活动压力？"
+  ],
+  [
+    "Stress is the body's natural response to a physical or mental challenge. It's a measure of how alert or activated your body is at any given time. Outside of chronic stress, stress isn't inherently good or bad - you just want to have the right amount of it depending on your goal or activity. Regulating your stress via breathwork exercises helps you gain more autonomy over your body and reach your performance goals.\n\nWHOOP measures stress by taking a reading of your heart rate (HR) and heart rate variability (HRV) in the moment. Your present reading is then compared to a personalized HRV baseline from the last 14 days and your typical resting heart rate.\n\nNon-Activity Stress measures the physiological stress you accumulate outside of Strain activities and sleep. Since this excludes the stress you experience while exercising and sleeping, Non-Activity Stress can sometimes have an emotional or interpersonal trigger. However, it is possible to experience Non-Activity Stress even if you are relaxed or mentally calm. For example, a higher Non-Activity Stress score could be due to illness, high altitude, injury, travel, digestive distress, or pregnancy. A lower Non-Activity Stress Score may indicate your body is being minimally taxed.",
+    "压力是身体对生理或心理挑战的自然反应。它衡量你在任何时刻身体的警觉或激活程度。除慢性压力外，压力本身并无好坏之分——你只需根据目标或活动保持适量的压力。通过呼吸练习调节压力，有助于你更好地掌控自己的身体，并实现你的表现目标。\n\nWHOOP 通过即时读取你的心率（HR）和心率变异性（HRV）来测量压力。然后，将你当前的读数与过去 14 天的个性化 HRV 基线以及你的典型静息心率进行比较。\n\n非活动压力衡量你在负荷活动与睡眠之外累积的生理压力。由于这不包括你在运动或睡眠期间经历的压力，非活动压力有时可能由情绪或人际因素触发。然而，即使你处于放松或内心平静的状态，也可能经历非活动压力。例如，较高的非活动压力分数可能是由疾病、高海拔、受伤、旅行、消化不适或怀孕所致。较低的非活动压力分数可能表明你的身体承受的负担很小。"
+  ],
+  [
+    "Sleep efficiency is the percentage of the time you spend in bed in which you are actually asleep.",
+    "睡眠效率是指你在卧床时间内实际睡着的时间所占的百分比。"
+  ],
+  [
+    "SLEEP EFFICIENCY BREAKDOWN",
+    "睡眠效率细分"
+  ],
+  [
+    "1x",
+    "1x"
+  ],
+  [
+    "Optimal ⁦(90%+)⁩",
+    "最佳 ⁦(90%+)⁩"
+  ],
+  [
+    "Sufficient ⁦(80-89%)⁩",
+    "充足 ⁦(80-89%)⁩"
+  ],
+  [
+    "Poor ⁦(<80%)⁩",
+    "较差 ⁦(<80%)⁩"
+  ],
+  [
+    "3 Tips to Improve Your Sleep",
+    "改善睡眠的 3 个建议"
+  ],
+  [
+    "Understanding Circadian Rhythm & Benefits of Maintaining It with Sleep Consistency",
+    "了解昼夜节律，以及通过睡眠一致性维持它的益处"
+  ],
+  [
+    "Sleep efficiency is the percentage of the time you spend in bed actually asleep. To calculate sleep efficiency, you divide the time you spent sleeping by the total time you spent in bed then multiply by 100. This ratio can help evaluate your quality of sleep. Scored on a 0-100% scale, a sleep efficiency of 85% or higher is considered good. Good sleep efficiency means you can spend less time in bed and still get the amount of sleep you need. It helps regulate your body's circadian rhythm, which helps ensure higher Sleep Performance and sufficient restorative sleep.\n\nIf you have trouble sleeping or wake up frequently throughout the night, you will have lower sleep efficiency. It is common to experience lower sleep efficiency as you age or if you have a sleep disorder, such as insomnia or sleep apnea. To increase sleep efficiency, create an ideal sleep environment with low noise and light. Bright lights can exert strong negative effects on melatonin production, which may make it difficult to sleep. Other factors that can disrupt your sleep include caffeine, alcohol, and large or high-fat meals especially before bed. By following these tips and using Sleep Planner, you can improve your sleep consistency and maximize your time in bed.",
+    "睡眠效率是指你在卧床时间内实际睡着的时间占比。计算睡眠效率的方法是：用你实际睡着的时间除以卧床总时间，再乘以 100。这个比例可以帮助评估你的睡眠质量。睡眠效率按 0-100% 的评分尺度衡量，85% 或更高被视为良好。良好的睡眠效率意味着你可以减少卧床时间，同时仍然获得所需的睡眠量。它有助于调节身体的昼夜节律，从而帮助确保更高的睡眠表现和充足的恢复性睡眠。\n\n如果你有入睡困难，或整晚频繁醒来，你的睡眠效率就会降低。随着年龄增长，或患有失眠症、睡眠呼吸暂停等睡眠障碍，睡眠效率降低都是常见现象。要提高睡眠效率，请营造安静、光线较暗的理想睡眠环境。强光会显著抑制褪黑素的分泌，可能让你难以入睡。其他会干扰睡眠的因素包括咖啡因、酒精，以及尤其是睡前大量进食或摄入高脂肪餐食。遵循这些建议并使用睡眠规划器，你可以改善睡眠一致性，并充分利用卧床时间。"
+  ],
+  [
+    "Sleep debt is the amount of extra sleep you need due to insufficient sleep on previous nights.",
+    "睡眠债是指由于前几晚睡眠不足而需要额外补足的睡眠量。"
+  ],
+  [
+    "SLEEP DEBT BREAKDOWN",
+    "睡眠债分级"
+  ],
+  [
+    "High ⁦(>0:45)⁩",
+    "高 ⁦(>0:45)⁩"
+  ],
+  [
+    "Moderate ⁦(0:30-0:45)⁩",
+    "中等 ⁦(0:30-0:45)⁩"
+  ],
+  [
+    "Low ⁦(<0:30)⁩",
+    "低 ⁦(<0:30)⁩"
+  ],
+  [
+    "What is Sleep Debt & How Do You Catch Up on Sleep?",
+    "什么是睡眠债，以及如何补觉？"
+  ],
+  [
+    "What is Sleep Debt?",
+    "什么是睡眠债？"
+  ],
+  [
+    "Sleep debt is the accumulated loss of sleep that occurs when you don't get enough sleep on a regular basis. It is the difference between the amount of sleep you need and the amount you actually get. A sleep debt under 30-45 minutes is optimal for performance. Higher levels of sleep debt can negatively impact your physical and mental health, resulting in fatigue, irritability, decreased concentration, poor memory, and impaired immune function.\n\nGetting extra sleep or taking naps can help you repay this debt. Depending on how much sleep debt you have accrued, it may take several nights of quality rest to recover. However, even 10-15 minutes of extra sleep per night can go a long way towards overcoming sleep debt. Make sure to avoid long naps close to bedtime and sleeping in too much on the weekends, both of which make it harder to sleep at night. Limiting naps to 20-30 minutes is optimal for reducing sleep debt.",
+    "睡眠债是指当你长期睡眠不足时累积的睡眠亏欠。它是你所需的睡眠量与你实际获得的睡眠量之间的差值。低于 30-45 分钟的睡眠债对表现而言是最理想的。较高的睡眠债水平会对你的身心健康产生负面影响，导致疲劳、易怒、注意力下降、记忆力差以及免疫功能受损。\n\n多睡一会儿或小睡可以帮助你偿还这笔债。根据你累积的睡眠债多少，可能需要连续几晚的高质量休息才能恢复。不过，每晚哪怕多睡 10-15 分钟，也能在消除睡眠债方面发挥很大作用。务必避免在临近就寝时长时间小睡，以及周末过度补觉，这两者都会让你晚上更难入睡。将小睡控制在 20-30 分钟，是减少睡眠债的最佳做法。"
+  ],
+  [
+    "Restorative sleep is when your body restores itself. Ensure you're getting enough to maximize your Recovery.",
+    "恢复性睡眠是指身体进行自我修复的过程。确保获得足够的恢复性睡眠，以最大限度地提升你的恢复。"
+  ],
+  [
+    "What Is Restorative Sleep?",
+    "什么是恢复性睡眠？"
+  ],
+  [
+    "3 Tips On Getting More Restorative Sleep",
+    "获得更多恢复性睡眠的 3 个建议"
+  ],
+  [
+    "What Is REM Sleep?",
+    "什么是 REM 睡眠？"
+  ],
+  [
+    "What is Restorative Sleep?",
+    "什么是恢复性睡眠？"
+  ],
+  [
+    "Restorative Sleep reflects how many hours you spent in the Deep (SWS) and REM stages of sleep each night.\n\nDeep sleep is known as the \"physically restorative\" stage of sleep. This is where many of your body's regenerative processes happen. REM sleep is known as the \"mentally restorative\" stage of sleep. This is where most dreams occur, and short-term memories are converted into long-term memories.\n\nMaximize restorative sleep each day to give your body the best chance at recovering. Spending 40-50% of your total time in bed in these restorative stages is considered optimal for most people. Increasing time in bed, improving your sleep consistency and avoiding alcohol before bed are effective ways to improve restorative sleep.",
+    "恢复性睡眠反映你每晚在深睡（SWS）和 REM 睡眠阶段度过的小时数。\n\n深睡被称为“身体恢复性”睡眠阶段。身体的许多再生过程都在此时发生。REM 睡眠被称为“精神恢复性”睡眠阶段。大多数梦境发生在这个阶段，短期记忆也在此期间转化为长期记忆。\n\n每天最大限度地增加恢复性睡眠，为身体创造最佳的恢复机会。对大多数人来说，卧床总时间的 40-50% 处于这些恢复性阶段被认为是最理想的。增加卧床时间、改善睡眠一致性以及避免睡前饮酒，都是改善恢复性睡眠的有效方法。"
+  ],
+  [
+    "RESTORATIVE % BREAKDOWN",
+    "恢复性睡眠占比分级"
+  ],
+  [
+    "High ⁦(>45%)⁩",
+    "高 ⁦(>45%)⁩"
+  ],
+  [
+    "Sufficient ⁦(30-45%)⁩",
+    "充足 ⁦(30-45%)⁩"
+  ],
+  [
+    "Low ⁦(<30%)⁩",
+    "低 ⁦(<30%)⁩"
+  ],
+  [
+    "Understanding Restorative Sleep",
+    "了解恢复性睡眠"
+  ],
+  [
+    "WHOOP automatically measures how similar your wake and bed time are over a rolling 4-day period.",
+    "WHOOP 会自动测量你在滚动 4 天周期内起床时间和就寝时间的相似程度。"
+  ],
+  [
+    "Sleep Consistency: Why We Track it and How Do You Compare?",
+    "睡眠一致性：我们为何追踪它，以及你的水平如何？"
+  ],
+  [
+    "Sleep Consistency measures how similar your sleep and wake times are over a 4-day period. Going to bed and waking up at consistent times helps regulate your circadian rhythm, which is responsible for various physiological processes such as sleep, metabolism, and immune function. Scored on a 0-100% scale, a higher sleep score indicates more consistent sleep patterns, while a lower score indicates greater variability in day-to-day sleep timing. Aim for a sleep consistency above 90% for optimal physical and mental health benefits. To get by, aim for sufficient sleep consistency with a score between 80-90%.\n\nGoing to bed and waking up at the same time every day - even on the weekends - trains your body to anticipate your sleep-wake cycle. This leads to better sleep quality, greater daytime alertness, and overall health. In contrast, inconsistent or erratic sleep patterns can disrupt your body's internal clock, leading to poor sleep quality, fatigue, and decreased performance. \n\nOccasional, one-off naps will temporarily reduce sleep consistency, especially if they occur at irregular times or vary in duration, because they introduce sleep patterns your body is not accustomed to. You can improve your sleep consistency by using tools such as morning sunlight, daylight eating, consistent exercise timing, limited caffeine consumption in the 8 hours before bed, decreased light exposure after dark and keeping naps consistent in timing and duration.",
+    "睡眠一致性衡量你在 4 天内睡眠和起床时间的相似程度。在固定时间就寝和起床有助于调节昼夜节律，而昼夜节律负责睡眠、新陈代谢和免疫功能等多种生理过程。它按 0-100% 的评分尺度衡量：分数越高，说明睡眠模式越一致；分数越低，说明每日睡眠时间的波动越大。为了获得最佳的身心健康益处，睡眠一致性应力争高于 90%。如果只求过得去，可以力争把睡眠一致性保持在 80-90% 的充足区间。\n\n每天在相同时间就寝和起床——即使是周末——能训练你的身体预期自己的睡眠-觉醒周期。这会带来更好的睡眠质量、更强的日间警觉性以及整体健康。相反，不规律或多变的睡眠模式会扰乱身体的内部时钟，导致睡眠质量差、疲劳以及表现下降。\n\n偶尔的一次性小睡会暂时降低睡眠一致性，尤其是当它们发生在不固定的时间或时长不一的时候，因为这引入了你的身体不习惯的睡眠模式。你可以通过一些方法改善睡眠一致性，例如晨间阳光、白天进食、固定的运动时间、睡前 8 小时内限制咖啡因摄入、天黑后减少光照，以及保持小睡时间和时长的规律。"
+  ],
+  [
+    "Good sleep accelerates recovery, improves the immune system, and boosts fitness gains.",
+    "良好的睡眠能加速恢复、增强免疫系统，并提升健身成效。"
+  ],
+  [
+    "HOURS VS. NEEDED (%) BREAKDOWN",
+    "睡眠时长与需求 (%) 分级"
+  ],
+  [
+    "Optimal ⁦(>85%)⁩",
+    "最佳 ⁦(>85%)⁩"
+  ],
+  [
+    "Sufficient ⁦(70-85%)⁩",
+    "充足 ⁦(70-85%)⁩"
+  ],
+  [
+    "Poor ⁦(<70%)⁩",
+    "较差 ⁦(<70%)⁩"
+  ],
+  [
+    "What is Sleep Hours vs. Need?",
+    "什么是睡眠时长与需求？"
+  ],
+  [
+    "Hours vs Need shows how many hours of sleep you got compared to how many you needed each night.\n\nSleep need is calculated each day based on your personalized baseline, as well as sleep debt, Day Strain and naps. It is a measure of how much sleep you need in order to hit peak performance.\n\nMeet your sleep need consistently to accelerate Recovery and maximize your performance.",
+    "睡眠时长与需求显示你每晚实际获得的睡眠小时数与你所需的睡眠小时数之间的对比。\n\n睡眠需求每天根据你的个性化基线以及睡眠债、当日负荷和小睡计算得出。它衡量你为了达到最佳表现需要多少睡眠。\n\n持续满足你的睡眠需求，以加速恢复并最大化你的表现。"
+  ],
+  [
+    "AVG. NEED",
+    "平均需求"
+  ],
+  [
+    "AVG. HOURS",
+    "平均时长"
+  ],
+  [
+    "Make sure you're getting enough hours of sleep every night to meet your sleep need.",
+    "确保每晚获得足够的睡眠小时数，以满足你的睡眠需求。"
+  ],
+  [
+    "Everything You Want to Know About Sleep & Tracking It with WHOOP",
+    "关于睡眠以及用 WHOOP 追踪睡眠，你想知道的一切"
+  ],
+  [
+    "Dr. Allison Brager on Health Effects of Sleep",
+    "Allison Brager 博士谈睡眠对健康的影响"
+  ],
+  [
+    "More consistent time in bed helps track Sleep Consistency by monitoring your bed and wake times.",
+    "更一致的卧床时间有助于追踪睡眠一致性，具体通过监测你的就寝和起床时间。"
+  ],
+  [
+    "Shift Work, Jet Lag, and Changes to Your Circadian Rhythm",
+    "轮班工作、时差反应以及昼夜节律的变化"
+  ],
+  [
+    "What is Time in Bed?",
+    "什么是卧床时间？"
+  ],
+  [
+    "Time in bed measures the amount of time between getting into bed and getting out of bed after waking up. This includes the time it takes you to fall asleep, also known as latency, and time awake during the night.\n\nMonitor your time in bed to maximize your sleep consistency. Keeping a consistent sleep schedule can improve your sleep quality and help you fall asleep and wake up more easily.",
+    "卧床时间衡量你从上床到睡醒后下床之间经过的时间。它包括你入睡所需的时间（也称为入睡潜伏期）以及夜间清醒的时间。\n\n监测你的卧床时间，以最大化睡眠一致性。保持规律的睡眠作息可以改善你的睡眠质量，并帮助你更轻松地入睡和醒来。"
+  ],
+  [
+    "Sleep Performance measures the overall quality of your sleep and helps you track improvements over time. Sleep Performance consists of four metrics that make up the score:\n\nHours vs. Needed\nThis is the percentage of your Sleep Need that you actually got the night before.\n\nSleep Consistency\nThis compares the timing of last night's sleep to the previous four nights to see how consistent your bed and wake times are.\n\nSleep Efficiency\nThis is how much of your time in bed you actually spent asleep.\n\nSleep Stress\nThis is how much time you spent in high stress throughout the night.\n\nGetting an 85%+ Sleep Performance score is considered optimal sleep, while 70-85% is considered sufficient, and <70% considered poor.",
+    "睡眠表现衡量你睡眠的整体质量，并帮助你追踪一段时间内的改善情况。睡眠表现由四项指标构成，共同组成该分数：\n\n时长与需求\n这是你前一晚实际获得的睡眠量占睡眠需求的百分比。\n\n睡眠一致性\n它将昨晚的睡眠时间与此前四晚进行对比，以查看你的就寝和起床时间有多一致。\n\n睡眠效率\n这是你在卧床时间内实际睡着的时间占比。\n\n睡眠压力\n这是你整晚处于高压力状态的时间。\n\n睡眠表现分数达到 85%+ 被视为最佳睡眠，70-85% 被视为充足，<70% 则被视为较差。"
+  ],
+  [
+    "Respiratory rate reflects your median breathing rate while asleep and is calculated from your heart rate data.",
+    "呼吸频率反映你睡眠时的呼吸频率中位数，并基于你的心率数据计算得出。"
+  ],
+  [
+    "Understanding Respiratory Rate: What it Is, What's Normal & Why You Should Track It",
+    "了解呼吸频率：它是什么、正常范围是多少，以及为什么要追踪它"
+  ],
+  [
+    "What Does an Infection Do to Your Respiratory Rate?",
+    "感染会如何影响你的呼吸频率？"
+  ],
+  [
+    "What is Respiratory Rate?",
+    "什么是呼吸频率？"
+  ],
+  [
+    "Respiratory rate (RR) measures how many breaths you take per minute while asleep.\n\nIt reflects your median respiratory rate over the course of the night, and is calculated from the cyclical pattern in your heart rate as you breathe in and out.\n\nRR is typically stable from night to night, meaning that any drastic changes are likely meaningful. These may be due to illness, fatigue, allergies or changes in altitude. Abnormally high or low RR can sometimes be a sign of underlying health issues.",
+    "呼吸频率（RR）衡量你睡眠时每分钟呼吸的次数。\n\n它反映你整晚的呼吸频率中位数，并根据你呼吸时心率的周期性模式计算得出。\n\nRR 通常每晚保持稳定，这意味着任何剧烈变化都可能具有意义。这些变化可能源于疾病、疲劳、过敏或海拔变化。异常偏高或偏低的 RR 有时可能是潜在健康问题的信号。"
+  ],
+  [
+    "Your RHR is measured as you sleep. It is usually slower than your average HR, which is measured during the day.",
+    "你的静息心率在睡眠时测量。它通常比你白天测得的平均心率更慢。"
+  ],
+  [
+    "What is RHR?",
+    "什么是静息心率？"
+  ],
+  [
+    "RHR: What’s Normal and How to Improve It",
+    "静息心率：正常范围是多少，以及如何改善"
+  ],
+  [
+    "What is a Good Resting Heart Rate by Age and Gender?",
+    "不同年龄和性别的理想静息心率是多少？"
+  ],
+  [
+    "What is Resting Heart Rate?",
+    "什么是静息心率？"
+  ],
+  [
+    "Resting heart rate (RHR) is the average number of times your heart beats per minute while in a complete state of rest. It is measured towards the end of your sleep cycle when your body is in its most restful state, Slow Wave Sleep.\n\nIn general, a lower RHR indicates better fitness. A low resting heart rate is an indication of a strong heart muscle that can pump more blood with every beat, so it doesn't have to beat as frequently.\n\nShort-term increases in RHR can signal fatigue or illness, while long-term decreases indicate improved cardiovascular health.",
+    "静息心率（RHR）是指你在完全静止状态下每分钟心跳的平均次数。它在你睡眠周期接近结束时测量，此时你的身体处于最放松的状态，即慢波睡眠。\n\n一般来说，较低的静息心率表明体能更好。低静息心率说明心肌强健，每次搏动都能泵出更多血液，因此不必跳动得那么频繁。\n\n静息心率的短期升高可能提示疲劳或疾病，而长期下降则表明心血管健康得到改善。"
+  ],
+  [
+    "Resting heart rate (RHR) is how often your heart beats while at rest. Short-term increases in RHR can indicate fatigue, while long-term decreases signal improved cardiovascular health.",
+    "静息心率（RHR）是指你在休息时的心跳频率。静息心率的短期升高可能提示疲劳，而长期下降则表明心血管健康得到改善。"
+  ],
+  [
+    "Read (non-screened device) while in bed",
+    "在床上阅读（非电子屏幕设备）"
+  ],
+  [
+    "Every check-in helps build that picture over time. What’s been taking up most of your energy lately",
+    "每次记录都有助于逐渐构建完整图景。最近是什么最消耗你的精力？"
+  ],
+  [
+    "Ate before workout",
+    "锻炼前吃东西"
+  ],
+  [
+    "Blue-Light Blocking Glasses",
+    "防蓝光眼镜"
+  ],
+  [
+    "Dairy",
+    "乳制品"
+  ],
+  [
+    "Nursing",
+    "哺乳"
+  ],
+  [
+    "Parenting",
+    "育儿"
+  ],
+  [
+    "Shared Bed",
+    "同床睡"
+  ],
+  [
+    "Stress",
+    "压力"
+  ],
+  [
+    "The WHOOP Recovery score measures how prepared your body is to perform each day. It considers various stressors, from intense athletic training to everyday activities like working from home. Each morning, WHOOP calculates your recovery as a percentage, categorizing it as green, yellow, or red.\n",
+    "WHOOP 恢复分数衡量你的身体每天为发挥表现做好了多少准备。它会综合考虑各种压力源，从高强度的运动训练到居家办公等日常活动。每天早晨，WHOOP 会把你的恢复计算为百分比，并分为绿色、黄色或红色。\n"
+  ],
+  [
+    "The WHOOP Strain score measures cardiovascular and muscular exertion, quantifying physical and mental stress on your body. Strain is tracked on a 0-21 scale for your entire day and specific activities. Inspired by Borg’s Rating of Perceived Exertion, strain levels are:\n",
+    "WHOOP 负荷分数衡量心血管和肌肉的消耗，量化身体承受的生理与心理压力。负荷按 0-21 的分制追踪你的全天和各项活动。受博格主观用力程度量表（Borg’s Rating of Perceived Exertion）启发，负荷等级分为：\n"
+  ],
+  [
+    "Understanding the relationship between Recovery and Strain helps guide your training. Higher Recovery days indicate your body can handle more Strain without excessive fatigue. However, a high Recovery score doesn't mean you must work out hard—it’s your choice.\n",
+    "理解恢复与负荷之间的关系有助于指导你的训练。恢复较高的日子意味着你的身体可以承受更多负荷而不会过度疲劳。不过，恢复分数高并不意味着你必须高强度锻炼——这由你决定。\n"
+  ],
+  [
+    "Each day, the WHOOP Recovery score provides insight into how our bodies are likely to respond to various cardiovascular and muscular loads. Based on your Recovery score, WHOOP offers an Optimal Strain Zone, indicating a range of Strain that balances effort and recovery.\n",
+    "每天，WHOOP 恢复分数都能让你了解身体可能如何应对各种心血管和肌肉负荷。根据你的恢复分数，WHOOP 会提供最佳负荷区间，指示一个能平衡努力与恢复的负荷范围。\n"
+  ],
+  [
+    "If your Day Strain is within the Optimal Strain Zone, your training is considered “Optimal.” If it’s above the zone, it’s “Overreaching,” and below the zone, it’s “Restorative.” These zones describe the short-term impact of training:\n",
+    "如果你的当日负荷处于最佳负荷区间内，你的训练就被视为“最佳”。高于该区间称为“过度训练”，低于该区间则称为“恢复性训练”。这些区间描述的是训练的短期影响：\n"
+  ],
+  [
+    "Expected to improve readiness compared to your baseline.\n",
+    "预计比基线更能提高身体准备状态。\n"
+  ],
+  [
+    "Expected to maintain your baseline readiness.\n",
+    "预计维持你的基线准备状态。\n"
+  ],
+  [
+    "Expected to decrease readiness compared to your baseline.\n",
+    "预计比基线降低身体准备状态。\n"
+  ],
+  [
+    "Following the Optimal Strain recommendation means that your body will get the maximum fitness gains without carried fatigue the next day.\n",
+    "遵循最佳负荷建议意味着你的身体能获得最大的体能收益，而不会把疲劳带到第二天。\n"
+  ],
+  [
+    "However, staying within the Optimal Strain Zone is not always the right way to train. While it allows your body to acutely recover from the day’s training stimulus, your training zone should align with your short- and long-term goals.\n",
+    "不过，始终保持在最佳负荷区间并不总是正确的训练方式。虽然它能帮助身体从当天的训练刺激中快速恢复，但你的训练区间应与短期和长期目标一致。\n"
+  ],
+  [
+    "For example, tapering--the act of acutely reducing training load to reduce fatigue prior to competition--increases performance, and typically places the athlete in the Restorative Zone. Spending too much time in that zone, however, will eventually lead to detraining and fitness loss.\n",
+    "例如，减量训练——在比赛前临时降低训练负荷以减少疲劳——能提升表现，通常会让运动员处于恢复性区间。然而，在该区间停留过久最终会导致训练效果下降和体能流失。\n"
+  ],
+  [
+    "On the other end of the spectrum, training in the Overreaching Zone day after day can lead to burnout, non-functional overreaching/overtraining syndrome, or injury. But, sequencing brief periods of overreaching and restorative training can create a supercompensation effect, and therefore can be a highly efficient way to train.\n",
+    "另一方面，日复一日地在过度训练区间训练可能导致倦怠、非功能性过度训练/过度训练综合征或受伤。但把短暂的过度训练期与恢复性训练合理交替，可以产生超量恢复效应，因而可能是一种非常高效的训练方式。\n"
+  ],
+  [
+    "MANAGE ACCESS",
+    "管理访问权限"
+  ],
+  [
+    "ENGLISH",
+    "英语"
+  ],
+  [
+    "DEUTSCH",
+    "德语"
+  ],
+  [
+    "FRANÇAIS",
+    "法语"
+  ],
+  [
+    "PORTUGUÊS (PORTUGAL)",
+    "葡萄牙语（葡萄牙）"
+  ],
+  [
+    "ITALIANO",
+    "意大利语"
+  ],
+  [
+    "ESPAÑOL (LATINOAMÉRICA)",
+    "西班牙语（拉丁美洲）"
+  ],
+  [
+    "Your HRV is controlled by the autonomic nervous system which regulates vital functions.",
+    "HRV 由自主神经系统调控，而自主神经系统负责调节各项重要生命机能。"
+  ],
+  [
+    "What is HRV?",
+    "什么是 HRV？"
+  ],
+  [
+    "Improving HRV Tips",
+    "改善 HRV 的小贴士"
+  ],
+  [
+    "What is Heart Rate Variability?",
+    "什么是心率变异性？"
+  ],
+  [
+    "Heart rate variability (HRV) measures the variance in time between your heartbeats while you are asleep. It is a great indicator of how well your body can adapt to its environment and perform.",
+    "心率变异性（HRV）衡量你睡眠时心跳间隔时间的变化。它能很好地反映身体适应环境并发挥表现的能力。"
+  ],
+  [
+    "HRV is a very individualized metric that differs for everyone. Age, gender, lifestyle, and fitness all impact your HRV. Rather than comparing yourself to others, compare your HRV to your baseline values over time. In general, improvements in your HRV indicate better fitness and overall health.",
+    "HRV 是一项高度个体化的指标，因人而异。年龄、性别、生活方式和体能都会影响你的 HRV。与其和别人比较，不如把 HRV 与自己的基线值随时间进行对比。一般来说，HRV 提升意味着体能和整体健康状况改善。"
+  ],
+  [
+    "Upward trends in HRV are a sign that your nervous system is balanced and your body is performing at its best. Downward trends can be a sign of overtraining, lack of sleep, dehydration, or other negative factors like stress.",
+    "HRV 呈上升趋势，说明你的神经系统处于平衡状态，身体也正处于最佳表现。下降趋势则可能提示过度训练、睡眠不足、脱水，或其他负面因素，例如压力。"
+  ],
+  [
+    "What is Heart Rate Variability?\n\nHeart rate variability (HRV) measures the variance in time between your heartbeats while you are asleep. It is a great indicator of how well your body can adapt to its environment and perform.\n\nHRV is a very individualized metric that differs for everyone. Age, gender, lifestyle, and fitness all impact your HRV. Rather than comparing yourself to others, compare your HRV to your baseline values over time. In general, improvements in your HRV indicate better fitness and overall health.\n\nUpward trends in HRV are a sign that your nervous system is balanced and your body is performing at its best. Downward trends can be a sign of overtraining, lack of sleep, dehydration, or other negative factors like stress.",
+    "什么是心率变异性？\n\n心率变异性（HRV）衡量你睡眠时心跳间隔时间的变化。它能很好地反映身体适应环境并发挥表现的能力。\n\nHRV 是一项高度个体化的指标，因人而异。年龄、性别、生活方式和体能都会影响你的 HRV。与其和别人比较，不如把 HRV 与自己的基线值随时间进行对比。一般来说，HRV 提升意味着体能和整体健康状况改善。\n\nHRV 呈上升趋势，说明你的神经系统处于平衡状态，身体也正处于最佳表现。下降趋势则可能提示过度训练、睡眠不足、脱水，或其他负面因素，例如压力。"
+  ],
+  [
+    "What is Heart Rate Variability?\n\n\n\nHeart rate variability (HRV) measures the variance in time between your heartbeats while you are asleep. It is a great indicator of how well your body can adapt to its environment and perform.\n\n\n\nHRV is a very individualized metric that differs for everyone. Age, gender, lifestyle, and fitness all impact your HRV. Rather than comparing yourself to others, compare your HRV to your baseline values over time. In general, improvements in your HRV indicate better fitness and overall health.\n\n\n\nUpward trends in HRV are a sign that your nervous system is balanced and your body is performing at its best. Downward trends can be a sign of overtraining, lack of sleep, dehydration, or other negative factors like stress.",
+    "什么是心率变异性？\n\n\n\n心率变异性（HRV）衡量你睡眠时心跳间隔时间的变化。它能很好地反映身体适应环境并发挥表现的能力。\n\n\n\nHRV 是一项高度个体化的指标，因人而异。年龄、性别、生活方式和体能都会影响你的 HRV。与其和别人比较，不如把 HRV 与自己的基线值随时间进行对比。一般来说，HRV 提升意味着体能和整体健康状况改善。\n\n\n\nHRV 呈上升趋势，说明你的神经系统处于平衡状态，身体也正处于最佳表现。下降趋势则可能提示过度训练、睡眠不足、脱水，或其他负面因素，例如压力。"
+  ],
+  [
+    "Heart rate variability (HRV) measures the variance in time between your heartbeats while you are asleep. It is a great indicator of how well your body can adapt to its environment and perform.\nHRV is a very individualized metric that differs for everyone. Age, gender, lifestyle, and fitness all impact your HRV. Rather than comparing yourself to others, compare your HRV to your baseline values over time. In general, improvements in your HRV indicate better fitness and overall health.\nUpward trends in HRV are a sign that your nervous system is balanced and your body is performing at its best. Downward trends can be a sign of overtraining, lack of sleep, dehydration, or other negative factors like stress.",
+    "心率变异性（HRV）衡量你睡眠时心跳间隔时间的变化。它能很好地反映身体适应环境并发挥表现的能力。\nHRV 是一项高度个体化的指标，因人而异。年龄、性别、生活方式和体能都会影响你的 HRV。与其和别人比较，不如把 HRV 与自己的基线值随时间进行对比。一般来说，HRV 提升意味着体能和整体健康状况改善。\nHRV 呈上升趋势，说明你的神经系统处于平衡状态，身体也正处于最佳表现。下降趋势则可能提示过度训练、睡眠不足、脱水，或其他负面因素，例如压力。"
+  ],
+  [
+    "Heart rate variability (HRV) measures the variance in time between your heartbeats while you are asleep. It is a great indicator of how well your body can adapt to its environment and perform.\n\nHRV is a very individualized metric that differs for everyone. Age, gender, lifestyle, and fitness all impact your HRV. Rather than comparing yourself to others, compare your HRV to your baseline values over time. In general, improvements in your HRV indicate better fitness and overall health.\n\nUpward trends in HRV are a sign that your nervous system is balanced and your body is performing at its best. Downward trends can be a sign of overtraining, lack of sleep, dehydration, or other negative factors like stress.",
+    "心率变异性（HRV）衡量你睡眠时心跳间隔时间的变化。它能很好地反映身体适应环境并发挥表现的能力。\n\nHRV 是一项高度个体化的指标，因人而异。年龄、性别、生活方式和体能都会影响你的 HRV。与其和别人比较，不如把 HRV 与自己的基线值随时间进行对比。一般来说，HRV 提升意味着体能和整体健康状况改善。\n\nHRV 呈上升趋势，说明你的神经系统处于平衡状态，身体也正处于最佳表现。下降趋势则可能提示过度训练、睡眠不足、脱水，或其他负面因素，例如压力。"
+  ],
+  [
+    "SKIN TEMPERATURE",
+    "皮肤温度"
+  ],
+  [
+    "LEARN MORE FROM MAYO CLINIC",
+    "从 Mayo Clinic 了解更多"
+  ],
+  [
+    "Blood oxygen levels measure how much oxygen your red blood cells are carrying. This metric indicates how well your lungs, heart, and circulatory system are working.",
+    "血氧水平反映红细胞携带的氧气量。这一指标可体现你的肺部、心脏和循环系统的工作状况。"
+  ],
+  [
+    "Each day your Health Monitor will update to show you if your blood oxygen level is in or out of the expected typical range.",
+    "你的健康监测会每天更新，显示你的血氧水平是在预期典型范围内还是范围外。"
+  ],
+  [
+    "Blood oxygen levels measure how much oxygen your red blood cells are carrying. This metric indicates how well your lungs, heart, and circulatory system are working.\n\nEach day your Health Monitor will update to show you if your blood oxygen level is in or out of the expected typical range.",
+    "血氧水平反映红细胞携带的氧气量。这一指标可体现你的肺部、心脏和循环系统的工作状况。\n\n你的健康监测会每天更新，显示你的血氧水平是在预期典型范围内还是范围外。"
+  ],
+  [
+    "Blood oxygen levels measure how much oxygen your red blood cells are carrying. This metric indicates how well your lungs, heart, and circulatory system are working.\n\nEach day your Health Monitor will update to show you if your blood oxygen level is in or out of the expected typical range.\n\nThe blood oxygen (SpO₂) monitor is not a medical device. Consult a medical professional before making medical decisions.",
+    "血氧水平反映红细胞携带的氧气量。这一指标可体现你的肺部、心脏和循环系统的工作状况。\n\n你的健康监测会每天更新，显示你的血氧水平是在预期典型范围内还是范围外。\n\n血氧（SpO₂）监测功能不是医疗设备。在作出医疗决定前，请咨询医疗专业人员。"
+  ],
+  [
+    "The blood oxygen (SpO₂) monitor is not a medical device. Consult a medical professional before making medical decisions.",
+    "血氧（SpO₂）监测功能不是医疗设备。在作出医疗决定前，请咨询医疗专业人员。"
+  ],
+  [
+    "Resting heart rate (RHR), the number of times your heart beats per minute when at rest, is an indicator of cardiovascular health.",
+    "静息心率（RHR）是你在静息状态下每分钟的心跳次数，是心血管健康的指标。"
+  ],
+  [
+    "Your resting heart rate range will calibrate after you log 7 recoveries in 90 days. Each day your Health Monitor will update to show you if your resting heart rate is in range or out of range.",
+    "在 90 天内记录 7 次恢复数据后，你的静息心率范围将完成校准。你的健康监测会每天更新，显示你的静息心率是在范围内还是范围外。"
+  ],
+  [
+    "Resting heart rate (RHR), the number of times your heart beats per minute when at rest, is an indicator of cardiovascular health.\n\nYour resting heart rate range will calibrate after you log 7 recoveries in 90 days. Each day your Health Monitor will update to show you if your resting heart rate is in range or out of range.",
+    "静息心率（RHR）是你在静息状态下每分钟的心跳次数，是心血管健康的指标。\n\n在 90 天内记录 7 次恢复数据后，你的静息心率范围将完成校准。你的健康监测会每天更新，显示你的静息心率是在范围内还是范围外。"
+  ],
+  [
+    "Resting heart rate (RHR), the number of times your heart beats per minute when at rest, is an indicator of cardiovascular health.\n\nYour resting heart rate range will calibrate after you log 7 recoveries in 90 days. Each day your Health Monitor will update to show you if your resting heart rate is in range or out of range.\n\nThe resting heart rate (RHR) monitor is not a medical device. Consult a medical professional before making medical decisions.",
+    "静息心率（RHR）是你在静息状态下每分钟的心跳次数，是心血管健康的指标。\n\n在 90 天内记录 7 次恢复数据后，你的静息心率范围将完成校准。你的健康监测会每天更新，显示你的静息心率是在范围内还是范围外。\n\n静息心率（RHR）监测功能不是医疗设备。在作出医疗决定前，请咨询医疗专业人员。"
+  ],
+  [
+    "The resting heart rate (RHR) monitor is not a medical device. Consult a medical professional before making medical decisions.",
+    "静息心率（RHR）监测功能不是医疗设备。在作出医疗决定前，请咨询医疗专业人员。"
+  ],
+  [
+    "Heart rate variability (HRV), the variance in time between heartbeats, is an indicator of how well your body can perform and adapt to its environment.",
+    "心率变异性（HRV）是心跳间隔时间的变化程度，可反映你的身体表现以及适应环境的能力。"
+  ],
+  [
+    "Your HRV range will calibrate after you log 7 recoveries in 90 days. Each day your Health Monitor will update to show you if your HRV is in range or out of range.",
+    "在 90 天内记录 7 次恢复数据后，你的 HRV 范围将完成校准。你的健康监测会每天更新，显示你的 HRV 是在范围内还是范围外。"
+  ],
+  [
+    "Heart rate variability (HRV), the variance in time between heartbeats, is an indicator of how well your body can perform and adapt to its environment.\n\nYour HRV range will calibrate after you log 7 recoveries in 90 days. Each day your Health Monitor will update to show you if your HRV is in range or out of range.",
+    "心率变异性（HRV）是心跳间隔时间的变化程度，可反映你的身体表现以及适应环境的能力。\n\n在 90 天内记录 7 次恢复数据后，你的 HRV 范围将完成校准。你的健康监测会每天更新，显示你的 HRV 是在范围内还是范围外。"
+  ],
+  [
+    "Heart rate variability (HRV), the variance in time between heartbeats, is an indicator of how well your body can perform and adapt to its environment.\n\nYour HRV range will calibrate after you log 7 recoveries in 90 days. Each day your Health Monitor will update to show you if your HRV is in range or out of range.\n\nThe heart rate variability (HRV) monitor is not a medical device. Consult a medical professional before making medical decisions.",
+    "心率变异性（HRV）是心跳间隔时间的变化程度，可反映你的身体表现以及适应环境的能力。\n\n在 90 天内记录 7 次恢复数据后，你的 HRV 范围将完成校准。你的健康监测会每天更新，显示你的 HRV 是在范围内还是范围外。\n\n心率变异性（HRV）监测功能不是医疗设备。在作出医疗决定前，请咨询医疗专业人员。"
+  ],
+  [
+    "The heart rate variability (HRV) monitor is not a medical device. Consult a medical professional before making medical decisions.",
+    "心率变异性（HRV）监测功能不是医疗设备。在作出医疗决定前，请咨询医疗专业人员。"
+  ],
+  [
+    "Skin temperature, the temperature of the outermost surface of your body, indicates how your body is regulating heat and varies day-to-day, unlike your core body temperature.",
+    "皮肤温度是身体最外层表面的温度，反映身体如何调节热量，并且与核心体温不同，会逐日变化。"
+  ],
+  [
+    "This metric is displayed as a daily + or - change from your baseline skin temperature.",
+    "这项指标显示为相对基线皮肤温度的每日 + 或 - 变化值。"
+  ],
+  [
+    "Your skin temperature range will calibrate after you log 7 recoveries in 90 days. Each day your Health Monitor will update to show you if your skin temperature is in or out of range.",
+    "在 90 天内记录 7 次恢复数据后，你的皮肤温度范围将完成校准。你的健康监测会每天更新，显示你的皮肤温度是在范围内还是范围外。"
+  ],
+  [
+    "Skin temperature, the temperature of the outermost surface of your body, indicates how your body is regulating heat and varies day-to-day, unlike your core body temperature.\n\nThis metric is displayed as a daily + or - change from your baseline skin temperature.\n\nYour skin temperature range will calibrate after you log 7 recoveries in 90 days. Each day your Health Monitor will update to show you if your skin temperature is in or out of range.",
+    "皮肤温度是身体最外层表面的温度，反映身体如何调节热量，并且与核心体温不同，会逐日变化。\n\n这项指标显示为相对基线皮肤温度的每日 + 或 - 变化值。\n\n在 90 天内记录 7 次恢复数据后，你的皮肤温度范围将完成校准。你的健康监测会每天更新，显示你的皮肤温度是在范围内还是范围外。"
+  ],
+  [
+    "Skin temperature, the temperature of the outermost surface of your body, indicates how your body is regulating heat and varies day-to-day, unlike your core body temperature.\n\nThis metric is displayed as a daily + or - change from your baseline skin temperature.\n\nYour skin temperature range will calibrate after you log 7 recoveries in 90 days. Each day your Health Monitor will update to show you if your skin temperature is in or out of range.\n\nThe skin temperature monitor is not a medical device. Consult a medical professional before making medical decisions.",
+    "皮肤温度是身体最外层表面的温度，反映身体如何调节热量，并且与核心体温不同，会逐日变化。\n\n这项指标显示为相对基线皮肤温度的每日 + 或 - 变化值。\n\n在 90 天内记录 7 次恢复数据后，你的皮肤温度范围将完成校准。你的健康监测会每天更新，显示你的皮肤温度是在范围内还是范围外。\n\n皮肤温度监测功能不是医疗设备。在作出医疗决定前，请咨询医疗专业人员。"
+  ],
+  [
+    "The skin temperature monitor is not a medical device. Consult a medical professional before making medical decisions.",
+    "皮肤温度监测功能不是医疗设备。在作出医疗决定前，请咨询医疗专业人员。"
+  ],
+  [
+    "Zone time is derived from logged activities",
+    "区间时间来自已记录的活动"
+  ],
+  [
+    "HR ZONES BREAKDOWN (AVG. WEEKLY TOTAL)",
+    "心率区间明细（每周平均总计）"
+  ],
+  [
+    "Unlock Key Milestones",
+    "解锁关键里程碑"
+  ],
+  [
+    "Every sleep counts! Wear your WHOOP to sleep to unlock features and smarter insights.",
+    "每一次睡眠都算数！佩戴 WHOOP 入睡，解锁更多功能与更深入的洞察。"
+  ],
+  [
+    "SLEEPS LOGGED",
+    "已记录睡眠"
+  ],
+  [
+    "Your Key Milestones",
+    "你的关键里程碑"
+  ],
+  [
+    "Discover how you slept and get tips for improving your sleep quality.",
+    "了解你的睡眠情况，并获取改善睡眠质量的建议。"
+  ],
+  [
+    "Personalized Recovery Score",
+    "个性化恢复分数"
+  ],
+  [
+    "Ready to get moving?",
+    "准备好动起来了吗？"
+  ],
+  [
+    "Start your first activity and come back to explore your heart rate zones and more on WHOOP.",
+    "开始你的第一次活动，之后回来查看心率区间及更多 WHOOP 功能。"
+  ],
+  [
+    "Ask a question, get support...",
+    "问个问题，获取支持…"
+  ],
+  [
+    "Ask a question, get support…",
+    "问个问题，获取支持…"
+  ],
+  [
+    "Walking",
+    "步行"
+  ],
+  [
+    "Walking Target",
+    "步行目标"
+  ],
+  [
+    "Duration (hrs)",
+    "时长（小时）"
+  ],
+  [
+    "Duration (hr)",
+    "时长（小时）"
+  ],
+  [
+    "Duration (mins)",
+    "时长（分钟）"
+  ],
+  [
+    "Distance (km)",
+    "距离（公里）"
+  ],
+  [
+    "Distance (mi)",
+    "距离（英里）"
+  ],
+  [
+    "START",
+    "开始"
+  ],
+  [
+    "SUGGESTED TIME TO BED",
+    "建议就寝时间"
+  ],
+  [
+    "YOUR WAKE TIME",
+    "你的起床时间"
+  ],
+  [
+    "Three consecutive nights of sleep needed to calculate optimal bed and wake times.",
+    "需要连续三晚的睡眠数据，才能计算最佳就寝和起床时间。"
+  ],
+  [
+    "When was your last meal?",
+    "你最后一餐是什么时候？"
+  ],
+  [
+    "How many servings of caffeine did you have?",
+    "你摄入了多少份咖啡因？"
+  ],
+  [
+    "Pushing Limits",
+    "突破极限"
+  ],
+  [
+    "You worked hard today and exceeded your Optimal Strain range. Overreaching will help you get fitter over time.",
+    "你今天非常努力，超出了最佳负荷区间。过度负荷会帮助你的体能随着时间提升。"
+  ],
+  [
+    "Welcome to WHOOP",
+    "欢迎来到 WHOOP"
+  ],
+  [
+    "More to Explore",
+    "探索更多"
+  ],
+  [
+    "Unite With Others",
+    "与他人携手"
+  ],
+  [
+    "Join a team in the WHOOP community to share data and get motivated.",
+    "加入 WHOOP 社区中的团队，分享数据并相互激励。"
+  ],
+  [
+    "FIND A TEAM",
+    "寻找团队"
+  ],
+  [
+    "Beyond First 7 Days",
+    "前 7 天之后"
+  ],
+  [
+    "VO₂ Max",
+    "最大摄氧量"
+  ],
+  [
+    "VO₂ Max is the maximum amount of oxygen your body can use during physical activity. It is the ultimate metric for long-term health and performance.",
+    "最大摄氧量是身体在体力活动期间能够使用的最大氧气量。它是衡量长期健康与表现的终极指标。"
+  ],
+  [
+    "VO₂ Max is the maximum amount of oxygen your body can use during physical activity.",
+    "最大摄氧量是身体在体力活动期间能够使用的最大氧气量。"
+  ],
+  [
+    "It is the ultimate metric for long-term health and performance.",
+    "它是衡量长期健康与表现的终极指标。"
+  ],
+  [
+    "Understanding VO₂ Max",
+    "了解最大摄氧量"
+  ],
+  [
+    "HEALTHSPAN",
+    "健康寿命"
+  ],
+  [
+    "WHOOP Age",
+    "WHOOP 年龄"
+  ],
+  [
+    "WHOOP Age measures how well your body is functioning compared to your chronological age. You can influence your WHOOP Age through small, consistent actions and habits.",
+    "WHOOP 年龄衡量你的身体机能相对于实际年龄的状态。你可以通过细小而持续的行动和习惯来影响自己的 WHOOP 年龄。"
+  ],
+  [
+    "WHOOP Age measures how well your body is functioning compared to your chronological age.",
+    "WHOOP 年龄衡量你的身体机能相对于实际年龄的状态。"
+  ],
+  [
+    "You can influence your WHOOP Age through small, consistent actions and habits.",
+    "你可以通过细小而持续的行动和习惯来影响自己的 WHOOP 年龄。"
+  ],
+  [
+    "Below is an example of what you might see once your Healthspan is unlocked:",
+    "以下是你的健康寿命解锁后可能看到的示例："
+  ],
+  [
+    "Understanding Healthspan",
+    "了解健康寿命"
+  ],
+  [
+    "Slow",
+    "慢"
+  ],
+  [
+    "Fast",
+    "快"
+  ],
+  [
+    "HR ZONES BREAKDOWN",
+    "心率区间明细"
+  ],
+  [
+    "(AVG. WEEKLY TOTAL)",
+    "（每周平均总计）"
+  ],
+  [
+    "Right now, your score is based on general population data.",
+    "目前你的分数基于一般人群数据。"
+  ]
+]

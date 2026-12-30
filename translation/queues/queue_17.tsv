@@ -1,0 +1,140 @@
+3215	share_toast_snapshot_failed	Failed to capture image
+3216	share_via	SHARE VIA
+3217	share_workout	SHARE WORKOUT
+3218	share_your_code	Share your code
+3219	sheet_handle	Sheet Handle
+3220	shepherd_content_description_clear_all	Clear All
+3221	shepherd_deleted	DELETED
+3222	shepherd_deleting_failed	DELETING FAILED
+3223	shepherd_detected	AFib detected
+3225	shepherd_detection_offline_all_history_tile_title	DETECTION HISTORY
+3226	shepherd_detection_offline_body	WHOOP checks your heart rhythm in the background to identify and notify you once daily of potential signs of atrial fibrillation (AFib).
+3228	shepherd_is_turned_off	Irregular Heart Rhythm Detection is turned off.
+3229	shepherd_not_detected	AFib not detected
+3230	shepherd_notifications_header_default_nav_title	HISTORY
+3231	shepherd_notifications_header_default_title	Irregular Heart Rhythm Notifications
+3232	shepherd_saving_failed	SAVING FAILED
+3237	shipping_address_country_dialog_box_cart_screen_body	To change your shipping country, please go back to the country selector screen. Select the country that you would like to ship to and proceed.
+3238	shipping_address_country_dialog_box_cart_screen_title	Change country on country selector screen
+3239	shipping_address_country_dialog_box_device_upsell_body	To change your shipping country, please update the country in your profile. Select the country that you would like to ship to and proceed.
+3240	shipping_address_country_dialog_box_device_upsell_title	Change Country in Your Profile
+3241	shipping_address_country_dialog_box_join_alternative_body	Visit [join.whoop.com/gift](https://join.whoop.com/gift) to update your shipping region and place your gift order.
+3242	shipping_address_country_dialog_box_join_alternative_title	Looking to ship your gift somewhere else?
+3243	shipping_address_country_dialog_box_join_body	To update your country, please start over and select the country you’d like to ship to.
+3244	shipping_address_country_dialog_box_shop_body	To shop in your region, please update your country in your play store settings.
+3245	shipping_address_country_dialog_box_title	"Can't update country here"
+3246	shipping_address_generic_inline_error	A valid %s is required
+3247	shipping_address_generic_inline_error_with_example	A valid %1$s is required. (eg. %2$s)
+3248	shipping_address_loading_subtitle	We’re updating your order details to make sure everything ships to the right place.
+3249	shipping_address_loading_title	Adding your new address
+3250	shipping_address_min_length_inline_error	%1$s must be at least %2$s characters
+3251	shipping_address_other	Other
+3252	shipping_address_submission_error_button	Edit address
+3253	shipping_address_submission_error_title	We were unable to verify this address, please try again
+3254	shopping_tile_coming_soon_tag	COMING SOON
+3255	shopping_tile_discover_more	Discover More
+3256	shopping_tile_exclusive_tag	EXCLUSIVE
+3257	shopping_tile_new_tag	NEW
+3258	shopping_tile_out_of_stock_tag	OUT OF STOCK
+3260	shopping_tile_sale_tag_percent	SALE %%%s
+3261	show_all_activities	All Activities
+3262	show_fewer_activities	Fewer Activities
+3263	show_less	SHOW LESS
+3264	side_sheet_accessibility_pane_title	Side Sheet
+3265	side_sheet_behavior	com.google.android.material.sidesheet.SideSheetBehavior
+3266	sign_up_error_account_lookup	There was an issue looking up your account. Please try again. If this issues persists, contact support.
+3267	sign_up_error_enter_baseline	Baseline Field Is Empty
+3268	sign_up_error_enter_gender	Gender Field Is Empty
+3269	signature	Signature
+278	SignUp.Error.Email.Invalid	Invalid email address
+279	SignUp.Error.EmptyFieldFormat.UserInfo	Please enter your %1$s.
+280	SignUp.Error.StrapUsed.Message	Please connect your new WHOOP Strap to complete setup.
+281	SignUp.Error.StrapUsed.Title	New Strap Required
+3270	signup_error_email_taken	Email already taken
+282	SignUp_Error_StrapError_Message	Setup cannot continue due to an issue with the connected WHOOP Strap. Please contact support for assistance.
+283	SignUp_Error_Title	Contact Support
+284	SignUp_Error_Unknown	Something went wrong. Please try again.
+3271	site_load_error_message	There was an issue loading your advanced labs data. Please try again.
+3273	site_selector_field_placeholder	Select region
+3274	skin_temp_baseline	"Skin Temp\n(From Baseline)"
+3275	skin_temperature	Skin Temperature
+3277	sleep_coach	Sleep Coach
+3291	sleep_coach_alarm_latest_wake_time	Latest Wake Time
+3293	sleep_coach_alarm_prefs_alarm_gen_3_sleep_planner_description	Please wait while WHOOP saves your Sleep Planner settings
+3294	sleep_coach_alarm_prefs_alarm_off	Turning Alarm Off…
+3295	sleep_coach_alarm_prefs_alarm_off_description	Keep your WHOOP nearby
+3296	sleep_coach_alarm_prefs_saved	Saved!
+3298	sleep_coach_alarm_prefs_saving_description	Keep your WHOOP nearby while your alarm saves.
+3299	sleep_coach_alarm_prefs_saving_fail_alarm_off_description	Your alarm could not be turned off. Please make sure your WHOOP is connected and near your phone.
+3300	sleep_coach_alarm_prefs_saving_fail_alarm_on_description	Your alarm could not be saved. Please make sure your WHOOP is connected and near your phone.
+3301	sleep_coach_alarm_prefs_saving_fail_description	Check your network connection and try again
+3302	sleep_coach_alarm_prefs_saving_failed	Saving Failed
+3304	sleep_coach_alarm_set_to	Alarm set to
+3305	sleep_coach_alarm_set_to_exact_time	Exact Time
+3307	sleep_coach_alarm_set_to_in_the_green	In The Green
+3308	sleep_coach_alarm_set_to_in_the_green_v2	Reach my Sleep Need
+3313	sleep_coach_alarm_set_to_weekly_plan_shortcut_button	Reach my weekly plan goal
+3315	sleep_coach_alarm_toggle_tooltip_cta_label	FINISH
+3316	sleep_coach_alarm_toggle_tooltip_title	Set your alarm
+3317	sleep_coach_alarm_turn_off_alarm	Turn Off Alarm
+3318	sleep_coach_alarm_turn_off_alarm_description	Turn off your alarm in the morning by tapping on your WHOOP twice.
+3319	sleep_coach_alarm_turned_off	Alarm off
+3289	sleep_coach_alarm_Wake_time_set_to	Wake Time Set To
+3320	sleep_coach_alarm_warning_dialog_description	This will not affect your recurring alarms and your schedule will remain the same.
+3321	sleep_coach_alarm_warning_dialog_leave_on	Leave On
+3322	sleep_coach_alarm_warning_dialog_title	Turn off alarm?
+3323	sleep_coach_alarm_warning_dialog_turn_off	Turn Off
+3324	sleep_coach_alarm_warning_keep_your_strap	Keep your WHOOP close by and connected.
+3325	sleep_coach_alarm_warning_off	Alarm Off
+3326	sleep_coach_alarm_warning_turning_off	TURNING OFF ALARM…
+3332	sleep_coach_bed_time_suggestion_tooltip_title	Follow bedtime suggestions
+3334	sleep_coach_button_tooltip_title	View Your Sleep Need
+3339	sleep_coach_check_out	Check out sleep coach
+3343	sleep_coach_collapsed_alarm	Alarm
+3346	sleep_coach_create_schedule	Create Schedule
+3348	sleep_coach_deleting_error	Deleting Failed
+3349	sleep_coach_deleting_error_description	Could not delete schedule. Please try again.
+3351	sleep_coach_error_cannot_turn_off_alarm	Cannot Turn Off Alarm
+3353	sleep_coach_error_occurred	Error Occurred
+3357	sleep_coach_get_in_the_green	Get In The Green
+3364	sleep_coach_in_the_green_subtitle	Optimize recovery
+3365	sleep_coach_latest_wake_time_tooltip_description	Enter when you need to wake up. Aim for routine bed and wake times for more consistent, restful sleep.
+3366	sleep_coach_latest_wake_time_tooltip_title	Set your wake time
+3367	sleep_coach_loading_sub_title	Please wait…
+3368	sleep_coach_low_battery_error	"Low\nbattery"
+3369	sleep_coach_low_battery_pop_up	whoop low battery
+3370	sleep_coach_low_battery_pop_up_description	Charge your WHOOP to ensure your alarm goes off by %s.
+3371	sleep_coach_low_battery_warning	"whoop\nLow battery"
+3372	sleep_coach_my_schedule	MY SCHEDULE
+3373	sleep_coach_network_connection_required	Network Connection Required
+3374	sleep_coach_network_connection_required_subtitle	Connect to save alarm settings
+3375	sleep_coach_no_enough_data	"Three consecutive nights of sleep needed to\n calculate optimal bed and wake times."
+3376	sleep_coach_onboarding_screen_one_description_sleep_coach_calculates	Sleep Coach calculates sleep need based on your unique physiology, daily strain, naps, and sleep debt for personalized insights.
+3377	sleep_coach_onboarding_screen_one_description_sleep_need	Healthy sleep looks different for everyone and how much sleep you need changes day to day.
+3378	sleep_coach_onboarding_screen_two_description_sleep_coach	Wake up at the optimal time using silent vibration alarms, exclusively for WHOOP.
+3379	sleep_coach_onboarding_sleep_foundation	Sleep is the foundation of performance
+3380	sleep_coach_onboarding_unlock_the_perfect_night_sleep	"unlock the perfect night's sleep"
+3386	sleep_coach_recommended_sleep	Recommended
+3389	sleep_coach_recommended_time_explanation_v3	"Your bedtime starts with Sleep Need. WHOOP then adjusts based on:\n• Your typical bed and wake times\n• Recent naps\n• Sleep debt"
+3391	sleep_coach_recovery_goal_label	Recovery Goal
+3393	sleep_coach_saving_wake_time_just_save	save wake time
+3394	sleep_coach_saving_wake_time_set_alarm	Set Alarm?
+3395	sleep_coach_saving_wake_time_set_alarm_description	Your alarm is off. Would you like to set your alarm with your new wake time?
+3397	sleep_coach_schedule_deleted	Schedule Deleted
+3398	sleep_coach_schedule_error_description	We were not able to save your schedule settings
+3400	sleep_coach_schedule_help	Sleep Schedule Help
+3401	sleep_coach_schedule_off	Schedule Off
+3402	sleep_coach_schedule_on	Schedule On
+3409	sleep_coach_sleep_coaching_goal	Sleep Coaching Goal
+3412	sleep_coach_sleep_efficiency_colon	Sleep Efficiency:
+3413	sleep_coach_sleep_goal	sleep goal
+3414	sleep_coach_sleep_goal_hours_of_sleep	%s Hours of Sleep
+3415	sleep_coach_sleep_goal_subtitle	Balance sleep need with performance
+3416	sleep_coach_sleep_goal_tooltip_description	"'Improve My Sleep' balances consistency with performance, or set a goal based on your priorities."
+3417	sleep_coach_sleep_goal_tooltip_title	Choose your sleep goal
+3418	sleep_coach_sleep_need	Sleep Need
+3419	sleep_coach_sleep_need_radio_get_by	70% - Get By
+3420	sleep_coach_sleep_need_radio_get_by_selected	70% of my Sleep Need - Get By
+3421	sleep_coach_sleep_need_radio_peak	100% - Peak
+3422	sleep_coach_sleep_need_radio_peak_selected	100% of my Sleep Need - Peak
+3423	sleep_coach_sleep_need_radio_perform	85% - Perform

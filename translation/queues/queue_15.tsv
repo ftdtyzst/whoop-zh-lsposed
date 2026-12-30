@@ -1,0 +1,140 @@
+2846	profile_edit_email_required	Email is required
+2847	profile_edit_email_validation_network_error	Unable to validate email. Please try again.
+2848	profile_edit_feet_invalid	Please enter a valid feet value
+2849	profile_edit_feet_required	Feet is required
+2850	profile_edit_feet_too_short	Feet value is too short
+2851	profile_edit_feet_too_tall	Feet value is too tall
+2853	profile_edit_first_name_required	First name is required
+2854	profile_edit_first_name_too_long	First name must be less than 50 characters
+2855	profile_edit_first_name_too_short	First name is too short
+2856	profile_edit_gender_label	Gender
+2857	profile_edit_height_invalid	Please enter a valid height
+2859	profile_edit_height_required	Height is required
+2860	profile_edit_height_too_short	Height is too short
+2861	profile_edit_height_too_tall	Height is too tall
+2862	profile_edit_imperial_label	IMPERIAL
+2863	profile_edit_inches_invalid	Please enter a valid inches value
+2864	profile_edit_inches_required	Inches is required
+2865	profile_edit_inches_too_many	Inches must be less than 12
+2867	profile_edit_last_name_required	Last name is required
+2868	profile_edit_last_name_too_long	Last name must be less than 50 characters
+2869	profile_edit_last_name_too_short	Last name is too short
+2870	profile_edit_metric_label	METRIC
+2871	profile_edit_name_invalid_characters	Name can only contain letters, spaces, hyphens, and apostrophes
+2872	profile_edit_physiological_baseline_label	Physiological Baseline
+2876	profile_edit_state_required_for_selected_country	State is required for the selected country
+2878	profile_edit_username_invalid_characters	Username can only contain letters, numbers, and underscores
+2879	profile_edit_username_label	Username
+2880	profile_edit_username_required	Username is required
+2881	profile_edit_username_too_long	Username must be less than 30 characters
+2882	profile_edit_username_too_short	Username must be at least 3 characters
+2883	profile_edit_username_validating	Validating username …
+2884	profile_edit_weight_invalid	Please enter a valid weight
+2886	profile_edit_weight_required	Weight is required
+2887	profile_edit_weight_too_heavy	Weight is too heavy
+2888	profile_edit_weight_too_light	Weight is too light
+2889	profile_enter_city_title	Enter Your City
+2890	profile_entitlement_logo_content_description	Entitlement Logo
+2891	profile_founding_member_icon_content_description	Founding Member Icon
+2892	profile_gender_man	Man
+2893	profile_gender_non_binary	Non-Binary
+2895	profile_gender_subtitle	Your gender helps WHOOP provide a more personalized experience.
+2896	profile_gender_woman	Woman
+2898	profile_level_title	LEVEL %1$s
+2899	profile_locked_recoveries	You must have at least 4 Recovery scores in the past 30 days to display Profile Statistics.
+2900	profile_more_menu_content_description	More Menu
+2901	profile_not_visible_description	This profile is only visible to members they have accepted
+2902	profile_not_visible_title	Profile not visible
+2903	profile_physiological_baseline_subtitle	Your physiological baseline reflects how your body functions at rest, shaped by factors such as metabolism, hormones, and recovery capacity. WHOOP uses it to fine-tune your data for accuracy and personalization.
+2904	profile_picture_content_description	Profile Avatar
+2907	profile_report_failure_title	Report Failed
+2908	profile_report_menu_item	Report Profile
+2909	profile_report_success_description	Thanks for letting us know. Our team will review this profile.
+2910	profile_report_success_title	Report Submitted
+2911	profile_search_countries_placeholder	Search countries
+2912	profile_select_birthday_title	Select Your Birthday
+2913	profile_select_country_title	Select Your Country
+2914	profile_select_state_title	Select Your State
+2915	profile_select_units_title	Select Units
+2916	profile_selection_fallback	%1$s Selection
+2917	profile_set_gender_title	Set Your Gender
+2918	profile_set_height_title	Set Your Height
+2919	profile_set_physiological_baseline_title	Set Physiological Baseline
+2920	profile_set_weight_title	Set Your Weight
+2921	profile_set_your_photo_title	Set Your Photo
+2923	profile_title	Profile
+2924	programs_home_tile_error_message	Unable to load your program
+2926	programs_home_tile_retry	Reload
+2927	programs_home_tile_title	My Program
+2928	progress_modal_canceled	Canceled
+2929	progress_modal_check_status	CHECK STATUS
+2930	progress_modal_check_status_description	"Server connection failed.\n\nWait a few moments, then try reloading."
+2931	progress_modal_check_status_title	LOOKS LIKE THE SERVER IS TAKING A QUICK NAP
+2932	progress_modal_deleting	Deleting…
+2933	progress_modal_ending	Ending…
+2936	progress_modal_not_found_description	The requested page could not be found.
+2937	progress_modal_not_found_title	NOT FOUND
+2938	progress_modal_offline_description	"Check that your Internet connection is working properly to continue.\n\nWait a few moments, then try reloading."
+2939	progress_modal_offline_title	"IT SEEMS YOU'RE OFFLINE"
+2942	progress_modal_save_failed	Unable to save
+2943	progress_modal_saved_offline	Saved offline
+2944	progress_modal_saved_offline_description	Your activity is saved on this device and will upload automatically when your connection is restored.
+2945	progress_modal_saved_successfully	Saved Successfully
+2947	progress_modal_submitting	Submitting…
+2948	progress_modal_subscription_updated	Subscription Updated
+2950	project_id	whoop-android-ceca5
+2951	promotion_code_copied_label	Promotion code copied
+2952	promotion_copy_code	COPY
+2953	promotion_see_terms_button_title	SEE TERMS
+2954	promotion_view_discount_button_title	VIEW DISCOUNT
+2955	push_primer_notifications	WHOOP Notifications
+2956	push_primer_notifications_primer	"WHOOP sends you push messages to let you know when it's the best time to go to sleep, when there's an activity to review, or when there is news from your teammates."
+2957	put_strap_in_pairing_mode_message	"1. Remove the WHOOP Strap from your wrist.\n\n2. Double-tap the WHOOP strap continuously until you see lights flashing in a cycle. This should take about 10 repeated taps.\n"
+2958	qa_total_comments	%1$s Comments
+2959	qr_code_default_accessibility_label	QR code
+2974	re_upload_button	Re-upload
+2989	reboot_positive_button	Reboot
+2990	reboot_strap_prompt	It will take a few minutes to reboot your WHOOP.
+2991	recalibrating	Recalibrating
+2992	recalibrating_range	Recalibrating range
+2996	recommended_time_explanation	The recommended time in bed for tonight is calculated based on your personal sleep need and the time you usually spend awake.
+2997	recommended_time_explanation_v2	WHOOP uses your typical bed and wake times to give realistic recommendations that optimize for sleep consistency and sleep need, while helping you to pay down sleep debt.
+2998	recommended_time_explanation_v3	"Your bedtime starts with Sleep Need. WHOOP then adjusts based on:\n• Your typical bed and wake time\n• Gradual Sleep Debt repayment\n• Time awake while in bed"
+2999	recommended_time_in_bed	"recommended \ntime in bed"
+3000	reconfirm_labs_reupload_button	REUPLOAD
+3003	recorded_data_measurement	EDIT MEASUREMENT
+275	Recovery.ProcessedNotification.Content	Your Recovery is ready for review.
+276	Recovery.ProcessedNotification.Title	Recovery Processed
+277	Recovery.Tutorial.Help.Text	Tap to learn more about HRV, RHR, and how Recovery is calculated.
+3006	recovery_impacts_subtitle	See how your behaviors impact your recovery
+3009	refer_a_friend_to_whoop	Refer a friend to WHOOP
+3010	regulatory_labels	Regulatory Labels
+3011	reimbursement_code_copied_label	Reimbursement Code copied
+3012	remove_exercise_cd	remove exercise
+3013	remove_promo_code_content_description	Remove promo code
+3014	rename_workout	RENAME WORKOUT
+3016	reply_message	<b>%1$s</b> %2$s
+3017	replying_to	Replying to
+3018	report_being_analyzed	Your report is being analyzed…
+3019	report_being_uploaded	Your report is being uploaded…
+3020	report_failed	Report Failed, Try Again Later
+3022	report_successful	Report Submitted Successfully
+3023	reps	reps
+3024	resend_code_part	"DIDN'T GET THE CODE? "
+3026	resend_code_request_new_countdown_part_2	REQUEST A NEW ONE IN %1$d
+3027	resend_code_request_new_part_2	REQUEST A NEW ONE
+3028	reset_language	"System default\nYour phone is currently set to %s"
+3029	reset_to_defaults	Reset To Defaults
+3030	resp	resp.
+3031	resp_rate	"Respiratory \nRate"
+3032	respiratory_rate	Respiratory Rate
+3033	rest_time	Rest Time
+3034	restore_header_content_description	Background Image
+3036	rhr	RHR
+3037	rhr_range	RHR Range
+3038	right_icon	right icon
+3039	rpm	rpm
+3040	russian	Russian
+3041	safety_regulatory	Safety & Regulatory
+3044	save_amp_set_alarm	Save & Set Alarm
+3045	save_changes_to_routine_checkbox_text	SAVE CHANGES TO ROUTINE

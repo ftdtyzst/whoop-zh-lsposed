@@ -1,0 +1,140 @@
+2497	native_store_product_video_mute	Mute
+2499	native_store_product_video_paused	Paused
+2501	native_store_product_video_playing	Playing
+2503	native_store_product_video_unavailable	Video unavailable
+2504	native_store_product_video_unmute	Unmute
+2509	nav_app_bar_open_drawer_description	Open navigation drawer
+2514	navigation_menu	Navigation menu
+2515	near	near
+2516	near_range	near range
+2519	new_exercise	New Exercise
+2520	new_journal_default_answer	USE PREVIOUS ANSWERS
+2521	new_journal_default_explainer	Enabling this will default Journal answers to your most recent entries.
+2522	new_journal_dismiss_dialog_description	"Choosing 'Yes' wil discard the data you have provided. You may return to complete your Journal entry later."
+2523	new_journal_dismiss_dialog_do_not_remind	"Don't show this message again"
+2524	new_journal_dismiss_dialog_no	NO, COMPLETE JOURNAL
+2525	new_journal_dismiss_dialog_title	Dismiss Journal?
+2526	new_journal_dismiss_dialog_yes	YES, DISMISS JOURNAL
+2528	new_journal_entry_header	What happened %s?
+2529	new_journal_entry_header_yesterday	What happened yesterday?
+2530	new_journal_entry_not_saved_title	Your entry was not saved
+2533	new_journal_exit_content_description	Exit journal
+2535	new_journal_go_to_yesterday	GO TO YESTERDAY
+2537	new_journal_intro_paragraph_one	Track bedtime routines, recovery tactics, lifestyle habits and more to understand their physiological impact.
+2538	new_journal_intro_paragraph_three	Note: Your responses are private.
+2539	new_journal_intro_title	THE WHOOP JOURNAL
+2541	new_journal_nav_bar_title	JOURNAL
+2542	new_journal_not_loaded_error_title	Journal could not load
+2543	new_journal_notes_title	Notes
+2545	new_journal_save_button_text	Save Journal
+2546	new_journal_saved_support_text	Have a great day!
+2548	new_replies	New Replies
+2549	next_set	Next Set
+2550	no_activities_in_thirty_days	"No Activities in the\nlast 30 days"
+2551	no_data	No Data
+2552	no_data_found	No Data found
+2553	no_data_vow_blood_oxygen	"Blood oxygen level is the amount of oxygen circulating in the blood. Most of the oxygen is carried by red blood cells, which collect oxygen from the lungs and deliver it to all parts of the body. \n\nLast night's recovery is required to present this data. If you have a recovery for last night your account may have experienced a processing error."
+2554	no_data_vow_hrv	"Heart rate variability is the variance in time between the beats of your heart. HRV is a great indicator of how well your body can adapt to its environment and perform at its best. \n\nLast night's recovery is required to present this data. If you have a recovery for last night your account may have experienced a processing error."
+2555	no_data_vow_resp_rate	"Your respiratory rate, often referred to as your breathing rate, is the number of breaths you take per minute. \n\nLast night's recovery is required to present this data. If you have a recovery for last night your account may have experienced a processing error."
+2556	no_data_vow_rhr	"Resting heart rate (RHR) is how often your heart beats while at rest. Short-term increases in RHR can indicate fatigue, while long-term decreases signal improved cardiovascular health. \n\nLast night's recovery is required to present this data. If you have a recovery for last night your account may have experienced a processing error."
+2557	no_data_vow_skin_temp	"Skin temperature differs slightly from core body temperature. Core body temperature is the metric with which you're most likely familiar and it's the measure of your internal body temperature that can be taken with an oral thermometer. Skin temperature, however, is the measure of your external body temperature that we can measure with your WHOOP device. \n\nLast night's recovery is required to present this data. If you have a recovery for last night your account may have experienced a processing error."
+2559	no_licenses_available	This app does not have any open source licenses.
+2560	no_messages_yet	No Messages yet.
+2562	no_network_required	A network connection is required
+2563	no_photo_pick_app	You do not have any apps that can be used to select a photo.
+2564	no_play_store	Google Play Store app not found. Update the WHOOP app from another app store.
+2565	no_range_found	No range found
+2566	no_search_results	no search results
+2567	no_search_results_hint	Try searching for a different name.
+2568	no_sleep_found	No sleep found
+2569	no_strap_connected	Whoop Device
+2571	normal_detected	Normal Sinus Rhythm detected
+2572	normal_not_detected	Normal Sinus Rhythm not detected
+2573	normal_title	Normal Sinus Rhythm
+2576	not_found_title	PAGE NOT FOUND
+2577	not_selected	Not selected
+2578	notification_card_all_set	"You're all set."
+2579	notification_card_error	Couldn’t load new notifications. We’ll try again later.
+2580	notification_card_expand	Expand card
+2581	notification_card_mark_read	Mark as read
+245	Notification_DeadBattery_Message	Your WHOOP battery has died. Time to power it up to get back to tracking.
+246	Notification_DeadBattery_Title	Dead Battery
+2582	notification_full_battery_message	Your WHOOP is now fully charged to 100%.
+2583	notification_full_battery_title	WHOOP Battery ⚡️
+247	Notification_LowBattery_10_Message	Your WHOOP battery is less than 10%. Charge it up.
+248	Notification_LowBattery_20_Message	Your WHOOP battery is less than 20%. Charge it up.
+249	Notification_LowBattery_5_Message	Your WHOOP battery is less than 5%. Charge it up to avoid losing insights.
+250	Notification_LowBattery_High_Message_Time_Gen4	Your WHOOP has less than 24 hours of battery life left. Time to charge.
+251	Notification_LowBattery_Low_Message_Time_Gen4	Your WHOOP has less than 4 hours remaining. Charge now to avoid losing data.
+252	Notification_LowBattery_Low_Title	Time to charge
+253	Notification_LowBattery_Medium_Message_Time_Gen4	Your WHOOP has less than 12 hours remaining. Charge before bed to avoid losing data.
+254	Notification_LowBattery_Medium_Title	Low Battery
+255	Notification_LowBattery_Message	"Your Strap's battery is less than 20%. Charge it up."
+256	Notification_LowBattery_Sleep_Message	"Your Strap's battery may not last the whole night."
+257	Notification_LowBattery_Sleep_Title	Charge Before Bed
+258	Notification_LowBattery_Streak_Body	"You built your %1$s day streak… don't let your battery ruin it. Charge your WHOOP to keep your streak alive."
+259	Notification_LowBattery_Streak_Gen4_Title	Less than 12 hours of battery
+260	Notification_LowBattery_Streak_Gen5_Title	Your battery is less than 5%
+2584	notification_screen_shepherd_navigation	OPEN ARRHYTHMIA NOTIFICATIONS
+2585	notification_screen_system_navigation	System Notification Settings
+2586	notification_screen_title	NOTIFICATION
+2587	notification_settings	Notification settings
+262	Notifications.Channel.ActivityProcessed.Description	Notifications when a sleep, workout, or recovery has been processed.
+263	Notifications.Channel.ActivityProcessed.Name	Activity Processed
+264	Notifications.Channel.Alerts.Name	Alerts
+265	Notifications.Channel.DataSyncing.Name	Data Syncing
+266	Notifications.Channel.FirmwareUpdate.Name	Firmware Update
+267	Notifications.Channel.LabradorReport.Name	ECG Report
+268	Notifications.Channel.SleepCoach.Name	Bedtime
+2589	notifications_channel_advanced_labs	Advanced Labs
+2590	notifications_channel_ama_name	Ama
+2591	notifications_channel_community_description	Notifications when an invite, ownership change, or other community event has occurred.
+2592	notifications_channel_community_name	Community
+2593	notifications_channel_gps_insights	GPS Insights
+2594	notifications_channel_humans_name	Humans
+2596	notifications_channel_privacy_settings_description	Changes to who can access your data have been made. Click here to view more
+269	Notifications_Channel_RealtimeActivities_Name	Realtime Activity
+2597	notifications_channel_shepherd	Possible Arrhythmias
+270	Notifications_Channel_StrapBattery_Name	Strap Low Battery
+2598	notifications_channel_streaks	Day Streak
+2599	notifications_channel_stress_monitor	Stress Monitor
+2600	notifications_channel_team_chat	Team Chat
+2602	notifications_channel_whoop_labs	Whoop Labs
+2603	notifications_general	General
+100	num_sets[one]	%d Set
+101	num_sets[other]	%d Sets
+2605	number_of	number of
+2606	number_picker_title	Pick Number
+2608	off	Off
+2609	offbody_body	Remember to wear your WHOOP consistently for uninterrupted data and more accurate insights.
+2610	offbody_channel_name	Device Off-Body
+2611	offbody_title	Your WHOOP is off body
+2617	on	On
+2618	on_demand	ON DEMAND
+2619	onboarding_story_done	DONE!
+2620	onboarding_story_error_support_text	Check your network connection and retry
+2625	onboarding_story_support_text	Fetching latest information
+2630	open_filters_cd	Open Filters
+2631	open_in_app_support_messages	Open in app support messages
+2632	open_link_in_browser	Copy and paste the link into your browser
+2633	open_source_licenses	Open Source Licenses
+2634	open_strain_coach	Open strain coach settings
+2635	open_strain_target	Open strain target settings
+2639	order_placed	Order placed
+2640	organization_logo_content_description	Organization Logo
+2641	oss_license_title	Open source licenses
+2642	ota_firmware_update_body	The latest firmware is ready to be installed on your WHOOP device.
+2644	ota_firmware_update_dialog_body	The latest firmware is ready to be installed on your WHOOP device. You can still use the WHOOP app during this update, but some live features will be temporarily unavailable.
+2646	ota_firmware_update_dialog_secondary_text	DO THIS LATER
+2647	ota_firmware_update_dialog_to_continue_body	We’re sorry for the interruption, but a firmware update is needed to continuing enjoying this feature. Update your firmware in just 30 seconds to unlock the latest improvements.
+2648	ota_firmware_update_dialog_to_continue_title	FIRMWARE: UPDATE TO CONTINUE
+2649	ota_firmware_update_dialog_to_unlock_body	Update your firmware in just 30 seconds to unlock new features and improvements. You can still use the app during the update, but some features may be unavailable during the update.
+2652	ota_firmware_update_failed_title	FIRMWARE: UPDATE UNSUCCESSFUL
+2653	ota_firmware_update_started_text	Firmware Update started. Refer to the home page for progress
+2655	ota_firmware_update_successful_title	FIRMWARE: UPDATE COMPLETE
+2656	ota_firmware_update_title	UPDATE YOUR FIRMWARE
+2657	ota_firmware_updating_body	Keep the app open and your device close by. Some features may be unavailable during the update.
+2658	ota_firmware_updating_title	UPDATING YOUR FIRMWARE…
+2660	overlay	Overlay
+2661	overview_gauge_day_strain	DAY STRAIN
+2664	overview_gauge_performance	PERFORMANCE

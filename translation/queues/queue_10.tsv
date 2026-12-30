@@ -1,0 +1,140 @@
+1976	lab_file_upload_image_preview	Image preview
+1977	lab_file_upload_image_preview_title	Image Preview
+1978	lab_file_upload_no_files_to_preview	No files to preview
+82	lab_file_upload_page_count[one]	%d Page
+83	lab_file_upload_page_count[other]	%d Pages
+1979	lab_file_upload_pdf_preview	PDF preview
+1980	lab_file_upload_pdf_preview_title	PDF Preview
+1981	lab_file_upload_preview_unavailable	Preview unavailable
+1982	labrador_action_add_symptoms	ADD SYMPTOMS
+1985	labrador_action_cancel_reading	CANCEL READING
+1988	labrador_action_retake	RETAKE
+1991	labrador_action_skip	SKIP
+1992	labrador_action_take_a_reading	TAKE A READING
+1994	labrador_add_symptoms	ADD SYMPTOMS & NOTES
+1995	labrador_added_symptoms	ADDED SYMPTOMS & NOTES
+1996	labrador_all_results	ALL RESULTS
+1997	labrador_all_results_title	All Results
+1998	labrador_average_hr_label	AVG. HEART RATE
+1999	labrador_calibrating	Calibrating…
+2000	labrador_calibrating_instructions	Please keep your fingers on the sensor
+2002	labrador_delete_dialog_description	Are you sure you want to delete this reading?
+2003	labrador_delete_dialog_title	DELETE READING
+2006	labrador_details_disclaimer	The waveform image displayed is not intended for medical diagnosis. A detailed report will follow.
+2009	labrador_details_title	ECG DETAILS
+2010	labrador_device_location_image_content_description	Device Location Image
+2011	labrador_device_location_instructions	Sit down and place your arm on a table or in your lap.
+2012	labrador_device_location_instructions_description	Try to stay still and avoid talking when you begin the reading to get the most accurate results possible.
+2013	labrador_device_location_strap_location_info	You need to confirm your strap location to properly interpret your results.
+2014	labrador_device_location_strap_placement_left_wrist	LEFT
+2015	labrador_device_location_strap_placement_right_wrist	RIGHT
+2016	labrador_device_location_strap_placement_title	WRIST LOCATION
+2017	labrador_device_location_title	ECG INSTRUCTIONS
+2018	labrador_enabled_card_offline_title	Your Last ECG Report
+2019	labrador_error_connection_support	Please stay connected to the internet and check back soon
+2020	labrador_error_connection_title	ECG REPORT PENDING
+2021	labrador_error_strap_connection_error_body	Please make sure to connect your device and try again.
+2022	labrador_error_strap_connection_error_tile	DEVICE NOT CONNECTED
+2024	labrador_header_title	Electrocardiogram (ECG)
+2026	labrador_heart_rate_below_40	Below 40
+2029	labrador_loading_error_title	"COULDN'T LOAD STATUS"
+84	labrador_local_reading_timestamp_days_ago[one]	%d day ago
+86	labrador_local_reading_timestamp_hours_ago[one]	%d hour ago
+88	labrador_local_reading_timestamp_minutes_ago[one]	%d minute ago
+2030	labrador_overwrite_dialog_description	If you start this ECG reading while offline, it will overwrite your previous reading.
+2031	labrador_overwrite_dialog_title	ARE YOU SURE?
+2032	labrador_reading_contact_lost_message	The reading will restart automatically. Place your thumb and index finger on the sensor indents and hold for 30 seconds.
+2033	labrador_reading_contact_lost_title	CONTACT LOST
+2034	labrador_reading_count_down_time_unit	SEC
+2035	labrador_reading_disclaimer	The live ECG waveform helps capture your reading and is not for diagnosis. A detailed report will follow.
+2036	labrador_reading_failed_dialog_message	"Something is interfering with your ECG. Try one of these tips:\n\n 1. Make sure you're seated and relaxed during the reading. Rest your arms on a table for extra stability.\n\n 2. Take your reading in a quiet and still environment.\n\n 3. Ensure there is no interference with the electrode to skin contact like hair, jewelry, clothing, etc."
+2037	labrador_reading_failed_dialog_title	ECG READING FAILED
+2039	labrador_reading_image_content_description	Reading Image
+2040	labrador_reading_in_progress_status_subtitle	Continue with your finger placed on the sensor. Try to stay still and avoid talking.
+2041	labrador_reading_in_progress_status_title	ECG Reading In Progress....
+2042	labrador_reading_initial_inconclusive_dialog_message	"Your latest reading was Inconclusive, which means your recording could not be accurately classified. This is typically due to insufficient signal quality, which could be from a loose band or excess movement, or could be due to signal irregularity.\n\n Please retake your ECG to get a classification."
+2043	labrador_reading_initial_inconclusive_dialog_title	ECG READING INCONCLUSIVE
+2044	labrador_reading_not_started_status_subtitle	The reading will automatically begin soon.
+2045	labrador_reading_not_started_status_title	Place your thumb and index finger on the sensor indents and hold for 30 seconds.
+2046	labrador_reading_signal_quality_good	GOOD
+2047	labrador_reading_signal_quality_poor	POOR
+2048	labrador_reading_signal_quality_title	SIGNAL QUALITY
+2049	labrador_reading_success_status_subtitle	Make sure you stay connected to the internet while your results are processing.
+2050	labrador_reading_success_status_title	ECG Reading Successful
+2051	labrador_reading_title	ECG READING
+2052	labrador_reading_unsuccessful_status_subtitle	This ECG Reading was unsuccessful. Please retake the ECG Reading.
+2053	labrador_reading_unsuccessful_status_title	ECG Reading Unsuccessful
+2054	labrador_result_high_hr_info	"A high heart rate, or tachycardia, means your heart is beating too fast to get an accurate ECG reading. WHOOP can only check for AFib with heart rates between 50 - 150 beats per minute.\n\nA high heart rate could be due to exercise, stress, nervousness, fever, effects of alcohol, caffeine, dehydration, infection, AFib, or another type of arrhythmia.\n\nMake sure you are in a state of rest/calm before taking an ECG reading. If this result does not feel normal for you, or if you are experiencing heart palpitations, lightheadedness or other symptoms please seek medical advice."
+2055	labrador_result_inconclusive_info	"An inconclusive result means the recording could not be classified. This is typically due to insufficient signal quality which could be due to the band being too loose or you may have been moving too much. This could also be due to irregularity in the signal that does not meet the classification for AFib or High and Low HR.\n\nTry taking the ECG reading again ensuring you are following the instructions carefully for best results. If you get inconclusive recordings repeatedly please seek medical advice.\n\nBased on this reading it’s not possible to determine whether AFib is detected or not, so if you are experiencing symptoms or repeatedly get an inconclusive result please seek medical advice."
+2056	labrador_result_low_hr_info	"A low heart rate, or bradycardia, means your heart is beating too slowly to get an accurate ECG reading. WHOOP can only check for AFib with heart rates between 50 - 150 beats per minute.\n\nA heart rate can be low because of certain medications, training to be an elite athlete, or due to an irregular heart rhythm.\n\nIf this result does not feel normal for you, or if you are experiencing lightheadedness, shortness of breath, or other symptoms please seek medical advice."
+2057	labrador_result_no_shepherd_high_hr_info	A No AFib - High Heart Rate result means no signs of atrial fibrillation were detected but your heart rate is higher than normal (more than 100 BPM). A high heart rate could be due to exercise, stress, nervousness, fever, alcohol, caffeine, dehydration, infection, or other arrhythmia.
+2058	labrador_result_normal_info	A normal sinus rhythm result means your heart is beating in a uniform pattern. This happens when the upper and lower chambers of the heart are beating in sync. It does not guarantee that you’re healthy or don’t have a heart condition. If you’re not feeling well or are experiencing any symptoms, you should talk to your doctor.
+2059	labrador_result_possible_shepherd_high_hr_info	"Atrial Fibrillation - High Heart Rate result means there were signs of atrial fibrillation and high heart rate detected.\n\nAtrial fibrillation means your heart is beating in an irregular pattern with the upper and lower chambers of the heart out of sync. AFib is the most common form of arrhythmia, or irregular heart rhythm. If you receive an AFib classification and you have not been diagnosed with AFib, you should talk to your doctor.\n\nWith this result, high heart rate means your heart is beating between 100-150 bpm, which is higher than is considered normal while at rest. WHOOP cannot detect AFib in heart rates that are over 150 bmp.\n\nWith both AFib detected and a high heart rate, it’s best to consult your doctor to get further advice."
+2060	labrador_result_possible_shepherd_info	"An Atrial Fibrillation (AFib) result means your heart is beating in an irregular pattern with the upper and lower chambers of the heart out of sync.\n\nAFib is the most common form of arrhythmia, or irregular heart rhythm. If you receive an AFib classification and you have not been diagnosed with AFib, you should talk to your doctor. The WHOOP ECG app can check for AFib between 51 and 150 BPM."
+2061	labrador_result_unreadable_info	An unreadable result means your ECG reading can’t be classified. This can happen if the signal does not meet the criteria for analysis. If you get an unreadable result, try taking the ECG reading again following the instructions carefully for best results.
+2062	labrador_results_disclaimer	"Take regular ECGs to stay proactive about your heart health. Doctors can use ECGs to gain insights about your heart rhythm and look for irregularities. \n\n If you believe you’re having a heart attack or a medical emergency, call emergency services."
+2063	labrador_results_remove	REMOVE THIS ECG RESULT
+2064	labrador_results_subtitle	View all of your past ECG readings below.
+2065	labrador_results_title	ECG RESULTS
+2066	labrador_saving_failed_subtitle	Check your network connection and try again.
+2067	labrador_share_results	Share your ECG results
+2068	labrador_symptom_bottom_sheet_subtitle	Logged symptoms will show up on your ECG PDF report and can be shared with your doctor.
+2069	labrador_symptom_bottom_sheet_title	Did you experience any of the following during your result?
+2070	labrador_symptom_chest_pain	Chest pain
+2071	labrador_symptom_dizziness_or_lightheadedness	Dizziness or lightheadedness
+2072	labrador_symptom_failed_to_save_message	An error occurred while saving your symptoms. Please try again.
+2074	labrador_symptom_fainting	Fainting
+2075	labrador_symptom_fatigue	Fatigue
+2076	labrador_symptom_hear_palpitations	Heart palpitations (rapid, fluttering, or pounding)
+2077	labrador_symptom_irregular_heartbeat	Irregular heartbeat
+2078	labrador_symptom_note_hint_text	Add a note…
+2079	labrador_symptom_note_label	Additional Notes
+2080	labrador_symptom_shortness_of_breath	Shortness of breath
+2082	language_prefs_subtitle	Please select your preferred language. By default, WHOOP will use the first supported language you’ve selected under your phone settings.
+2083	language_prefs_title	LANGUAGE PREFERENCES
+2084	last_night	LAST NIGHT
+2085	last_night_reading	Last night’s readings
+2086	last_night_readings_tooltip	The metrics shown on this dashboard are all measured during your previous night’s sleep. Measuring during this time decreases noise in your data and allows WHOOP to present more accurate metrics to you.
+2089	learn_more_member_story	Learn More in our Member Story
+2090	left_icon	left icon
+2091	less_than_1_min	< 1m
+2092	library_name	StfalconImageViewer
+2093	license_content_error	An error has occurred when fetching the license.
+2094	license_is_loading	License info is loading.
+2095	license_list_is_loading	License list is loading.
+2097	live_hr_device_disconnected	Device Disconnected
+2098	live_hr_device_off_body	Device off-body
+2099	live_hr_fw_update_in_progress	FW update in progress…
+2100	live_hr_off_body	Off-Body
+2102	live_hr_zone_0	Zone 0
+2103	live_hr_zone_1	Zone 1
+2104	live_hr_zone_2	Zone 2
+2105	live_hr_zone_3	Zone 3
+2106	live_hr_zone_4	Zone 4
+2107	live_hr_zone_5	Zone 5
+2108	live_qa_ask_your_question	Ask your question
+2109	live_qa_description_placeholder	Hi I’m Ted King, professional cyclist and recent winner of the 1,000 mile Arkansas High Country Race. This race was unlike anything I’ve done before and I’ve shared some of my WHOOP data in the Locker post below.
+2110	live_qa_join_live_discussion	Join the discussion
+2111	live_qa_schedule_time_placeholder	DEC 9, 2020 – 9pm EST
+2112	live_qa_title_placeholder	Q&A - Ted King
+2113	live_session_tab	LIVE SESSION
+2114	load_labrador_waveform_error_message	"Couldn't load latest reading. Please try again later."
+2115	load_status_error_message	"Couldn't load status. Please try again later."
+2118	location_enable_text	Ensure device location services are enabled to begin pairing with a WHOOP Strap.
+2119	location_enabled	Location service is enabled.
+2120	location_no_thanks_message	Location service is not enabled, turning track route off.
+2121	location_permission_prompt_description	Location permissions are required to track your route. Please allow WHOOP to access to your location
+2122	location_services_required	Device Location Required
+238	Login.ConnectStrap.Ble.Connected.Message	Your strap is connected!
+239	Login.ConnectStrap.Ble.Connected.TitleFormat	%1$s Connected
+240	Login.ConnectStrap.Ble.Connecting.MessageFormat	Pairing with %1$s
+241	Login.ConnectStrap.Ble.Connecting.Title	Connecting
+242	Login.ConnectStrap.Subtitle	Welcome to
+243	Login.Error.InvalidCredentials	We were not able to log you in using the email and password you entered.
+244	Login.Error.NoInternet	An internet connection is required to log in.
+2124	login_internal_error	Internal error. Try again later.
+237	LogProvider.CacheExportDir	ExportedLogs
+2125	longest	longest
+2126	low	low
+2127	low_heart_rate_detected	Low Heart Rate detected
+2128	low_heart_rate_not_detected	Low Heart Rate not detected

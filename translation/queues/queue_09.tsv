@@ -1,0 +1,140 @@
+1638	home_sleep_need_recent_strain	Recent Strain
+1639	home_sleep_need_sleep_debt	Sleep Debt
+1640	home_sleep_need_sleep_needed	Sleep Needed
+1641	home_sleep_need_title	HOW SLEEP NEED IS CALCULATED
+1642	home_spanish	Spanish
+1643	home_tilt_graph_entry_button	Enter Tilt Mode
+1644	home_title	Train
+1645	home_update	UPDATE
+1646	home_update_your_firmware_in_just_30_seconds_to_unlock_new_features_improvements_for_an_uninterrupted_experience	Update your firmware in just 30 seconds to unlock new features & improvements for an uninterrupted experience.
+1647	home_whoop_requires_location_permissions_to_update_your_device_firmware	WHOOP requires location permissions to update your device firmware.
+1648	home_your_action_button	Your Action Button
+1649	home_your_action_button_description	Tap this button to start something new. You can easily access common features, start an activity, or access your daily journal.
+1652	hormonalinsights_coach_education	Coach Education
+1654	hormonalinsights_due_date_title	DUE DATE
+1655	hormonalinsights_edit	Edit Pregnancy
+1659	hormonalinsights_error_selection_limit_body	Logging is limited to 30 days at a time. Trim your range to update your cycle.
+1660	hormonalinsights_error_selection_limit_primary_button_text	EDIT SELECTION
+1661	hormonalinsights_error_selection_limit_title	Adjust Your Selection
+1664	hormonalinsights_log_period_data	Log Period Data
+1666	hormonalinsights_log_symptoms_select_date	Select date
+1668	hormonalinsights_natural_cycles_icon_content_desc	Natural Cycles Logo
+1669	hormonalinsights_natural_cycles_navigate	Navigate to Natural Cycles
+1670	hormonalinsights_navigate_content_desc	Navigate
+1671	hormonalinsights_navigate_cycle_pattern	Navigate Cycle Pattern
+1672	hormonalinsights_phase_follicular	Follicular phase
+1673	hormonalinsights_phase_luteal	Luteal phase
+1674	hormonalinsights_phase_menstrual	Menstrual phase
+1675	hormonalinsights_phase_ovulatory	Ovulatory phase
+1676	hormonalinsights_previous_pregnancies	PREVIOUS PREGNANCIES
+1677	hormonalinsights_saved	Saved
+1679	hormonalinsights_symptom_patterns	SYMPTOM PATTERNS
+1680	hormonalinsights_updating_predictions	Updating predictions…
+1682	how_optimal_sleep_is_calculated	"How optimal sleep is \ncalculated"
+1683	how_optimal_sleep_is_calculated_v2	how recommended bedtime is calculated
+1684	how_optimal_sleep_is_calculated_v3	Your sleep recommendation
+1685	hr_broadcast_subtitle	To Compatible Apps & Devices
+1686	hr_broadcast_title	Broadcast heart rate
+1687	hrv	HRV
+1688	hrv_range	HRV Range
+1738	icon_content_description	Dialog Icon
+1899	in_app_support_button_tooltip_cta_label	GOT IT
+1900	in_app_support_button_tooltip_description	Our Membership Services team is here for you 24/7 to answer your questions or help solve a problem.
+1901	in_app_support_button_tooltip_title	MESSAGE US
+1903	in_range	In Range
+1904	in_the_green	in the green
+1905	in_the_green_subtitle	"Wake up once you’ve achieved \na green Recovery."
+229	Inches.ShortLabel	in
+1907	inconclusive_determination	Inconclusive (Possible Arrhythmia)
+1908	inconclusive_title	Inconclusive
+1909	indeterminate	Partially checked
+1911	input_weight_label	Input Weight
+1912	integrations_details_screen_title	INTEGRATION DETAILS
+1914	integrations_disconnect_dialog_cancel	NEVERMIND
+1915	integrations_disconnect_dialog_confirm	DISCONNECT
+1916	integrations_disconnect_dialog_description	Are you sure you want to disconnect? Your activities will no longer be shared.
+1917	integrations_disconnect_dialog_title	DISCONNECT FROM APP
+1918	integrations_disconnect_loading_title	DISCONNECTING…
+1919	integrations_discovery_screen_title	INTEGRATIONS
+1920	integrations_error_screen_button_text	GO BACK
+1921	integrations_error_screen_title	ERROR!
+1922	integrations_success_screen_title	SUCCESS!
+1923	intraday_hide_answers	HIDE ANSWERS
+1924	intraday_show_all	SHOW ALL
+1925	invite_a_friend	invite a friend
+1926	invite_code_error_characters	Only letters, numbers, and a hyphen are allowed.
+1927	invite_code_error_invalid	The code you entered is not valid. Possibly it is not recognized (check for typos), expired, or already claimed by someone else.
+1928	invite_code_error_is_not_valid	The team code you entered is not valid
+1929	invite_code_error_length	The invite code should be 8 or 10 characters split by a hyphen.
+1930	invite_code_error_not_athlete	The code you entered is not an athlete code.
+1931	invite_code_hint	Invitation Code
+1932	invite_code_subtitle	Enter an Invitation Code
+1934	item_view_role_description	Tab
+1935	iterable	Iterable
+1936	iterable_channel_name	Reminders
+42	joda_time_android_abbrev_in_num_days[one]	tomorrow
+43	joda_time_android_abbrev_in_num_days[other]	in %d days
+44	joda_time_android_abbrev_in_num_hours[one]	in 1 hour
+45	joda_time_android_abbrev_in_num_hours[other]	in %d hours
+46	joda_time_android_abbrev_in_num_minutes[one]	in 1 min
+47	joda_time_android_abbrev_in_num_minutes[other]	in %d mins
+48	joda_time_android_abbrev_in_num_seconds[one]	in 1 sec
+49	joda_time_android_abbrev_in_num_seconds[other]	in %d secs
+50	joda_time_android_abbrev_num_days_ago[one]	yesterday
+51	joda_time_android_abbrev_num_days_ago[other]	%d days ago
+52	joda_time_android_abbrev_num_hours_ago[one]	1 hour ago
+53	joda_time_android_abbrev_num_hours_ago[other]	%d hours ago
+54	joda_time_android_abbrev_num_minutes_ago[one]	1 min ago
+55	joda_time_android_abbrev_num_minutes_ago[other]	%d mins ago
+56	joda_time_android_abbrev_num_seconds_ago[one]	1 sec ago
+57	joda_time_android_abbrev_num_seconds_ago[other]	%d secs ago
+58	joda_time_android_duration_hours[one]	1 hour
+59	joda_time_android_duration_hours[other]	%d hours
+60	joda_time_android_duration_minutes[one]	1 minute
+61	joda_time_android_duration_minutes[other]	%d minutes
+62	joda_time_android_duration_seconds[one]	1 second
+63	joda_time_android_duration_seconds[other]	%d seconds
+68	joda_time_android_in_num_minutes[one]	in 1 minute
+69	joda_time_android_in_num_minutes[other]	in %d minutes
+70	joda_time_android_in_num_seconds[one]	in 1 second
+71	joda_time_android_in_num_seconds[other]	in %d seconds
+76	joda_time_android_num_minutes_ago[one]	1 minute ago
+77	joda_time_android_num_minutes_ago[other]	%d minutes ago
+78	joda_time_android_num_seconds_ago[one]	1 second ago
+79	joda_time_android_num_seconds_ago[other]	%d seconds ago
+1939	joda_time_android_preposition_for_date	on %s
+1940	joda_time_android_preposition_for_time	at %s
+1942	join_team_browse_description	Looking for a team to join? Choose from our list of teams to compete on Strain, Recovery and Sleep leaderboards.
+1943	join_team_browse_teams	Browse Teams
+1945	join_team_browse_whoop_teams	Browse Whoop Teams
+1946	join_team_invite_code	Enter an invitation code
+1947	join_team_invite_code_description	"Have a team code? Enter it below to find your \n team."
+1948	join_team_submit_code	Submit code
+1949	joining_organization_success	You are joining the organization:
+1950	joining_organization_success_details	"Now, let's create your account.\nYou will automatically be added to this team."
+230	JoinTeam.Confirmation.Message.Format	"%1$s\nhas successfully joined\n%2$s."
+231	JoinTeam.Confirmation.Subtext	You can view your team stats and leaderboard from your computer at app.whoop.com.
+232	JoinTeam.Failure	Failed to join team. Please check your network connection and try again.
+233	JoinTeam.Message.Format	"%1$s\nis about to join the\n%2$s\nas an athlete."
+234	JoinTeam.Progress	Joining
+235	JoinTeam.Subtitle	Team Invitation
+1953	journal_anything_about_your_day	Journal anything about your day.
+1954	journal_based_features	Journal Based Features
+1955	journal_filled_out_legend_label	Journal filled out
+1956	journal_home_tile_mini_arch_error_message	"Couldn't load data"
+1957	journal_home_tile_mini_arch_loading	Loading...
+1958	journal_home_tile_mini_arch_reload	RELOAD
+1960	journal_magnitude_out_of_range	A numeric value between %1$s and %2$s is required
+1961	journal_settings_ai_autopop_description	"WHOOP AI opens each morning with your Daily Outlook, including your Journal when it's enabled, and each evening with your Day in Review."
+1962	journal_settings_ai_autopop_title	Daily Outlook & Day in Review
+1964	journal_settings_description_text	Track and analyze how various behaviors and lifestyle choices affect your WHOOP data.
+1967	journal_settings_journal_autopop_description	"Automatically open your Journal each morning to log yesterday's behaviors."
+1968	journal_settings_journal_autopop_title	Morning Journal
+1970	journal_settings_saved_success_sub_text	Your preferences have been updated
+1971	journal_settings_saving_sub_text	This may take a moment
+1972	just_now	・ Just Now
+236	Kilograms.ShortLabel	kg
+80	lab_file_upload_document_count[one]	%d Document
+81	lab_file_upload_document_count[other]	%d Documents
+1974	lab_file_upload_document_count_format	%1$s, %2$s Total
+1975	lab_file_upload_file_not_found	File not found

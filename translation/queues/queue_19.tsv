@@ -1,0 +1,140 @@
+3611	strain_target_message_calibrating_state	**You need 4 days of data to generate a Strain Target.**
+3612	strain_target_message_stealth_mode	**A Strain Target is not available while your Recovery is hidden.**
+3613	strain_tolerance_colon	Strain Tolerance:
+292	StrainCoach.Cardio.0	Set your Activity Strain goal and track towards optimal Strain during your activity.
+293	StrainCoach.Cardio.1	Activity Strain levels below 6 reflect a minimal amount of cardiovascular exertion. Increase Strain to build fitness.
+294	StrainCoach.Cardio.2	Building a %1$.1f Activity Strain results in a restorative level of Strain. You should expect to Recover properly.
+295	StrainCoach.Cardio.3	Based on your %3$d﹪ Recovery, build a %4$.1f Activity Strain to reach your optimal Day Strain.
+296	StrainCoach.Cardio.4	Building a %1$.1f Activity Strain results in an optimal level of Strain. You should expect to maintain your current Recovery.
+297	StrainCoach.Cardio.5	Any additional Strain will result in overreaching. This can build fitness, but may be difficult to Recover from.
+298	StrainCoach.Cardio.6	You’ve already reached optimal Strain for the day. Set your own goal for this activity.
+299	StrainCoach.Cardio.7	Building a %1$.1f Activity Strain results in an overreaching level of Strain. This can build fitness, but may be difficult to Recover from.
+300	StrainCoach.Cardio.8	DEBUG - NO MATCH
+301	StrainCoach.DayStrain.Caveat	* Your Day Strain at the end of the day may vary due to non-workout Strain as well as additional workouts.
+302	StrainCoach.DayStrain.LearnLink	Learn more about optimal training
+308	StrainCoach.Label.ActivityStrain	"Activity\nStrain"
+309	StrainCoach.Label.CurrentDayStrain	"Current\nDay Strain"
+310	StrainCoach.Label.DayStrain	Day Strain
+311	StrainCoach.Label.EstimatedDayStrain	"Estimated\nDay Strain*"
+312	StrainCoach.Label.Optimal	OPTIMAL
+314	StrainCoach.Label.Training	TRAINING
+351	StrainCoach.max	%2$s, no one in the history of WHOOP has reached a 21 Strain. This requires sustained maximum HR for 24 hours. Good luck.
+315	StrainCoach.Muscular.0	Optimal Activity Strain is most appropriate for cardiovascular workouts. Set your own goal for %5$s.
+316	StrainCoach.Muscular.1	A %1$.1f Activity Strain represents minimal cardiovascular exertion.
+317	StrainCoach.Muscular.2	A %1$.1f Activity Strain represents light cardiovascular exertion, however muscle soreness may affect your Recovery tomorrow.
+318	StrainCoach.Muscular.3	A %1$.1f Activity Strain represents moderate cardiovascular exertion. You are likely to experience muscle soreness from this level of Strain during a muscular workout.
+319	StrainCoach.Muscular.4	A %1$.1f Activity Strain represents strenuous cardiovascular exertion. Building this much Strain while %5$s may cause considerable muscle soreness tomorrow. Plan for rest.
+320	StrainCoach.Muscular.5	A %1$.1f Activity Strain represents all out cardiovascular exertion. Building this much Strain while %5$s will likely take significant time and may result in extremely high muscle soreness. Plan for rest.
+323	StrainCoach.NonCardio.2	A %1$.1f Activity Strain represents light cardiovascular exertion.
+324	StrainCoach.NonCardio.3	A %1$.1f Activity Strain represents moderate cardiovascular exertion.
+325	StrainCoach.NonCardio.4	A %1$.1f Activity Strain represents strenuous cardiovascular exertion. This much Strain may be challenging to reach during activities with limited cardiovascular effort.
+326	StrainCoach.NonCardio.5	A %1$.1f Activity Strain represents all out cardiovascular exertion. Building this much Strain during activities with limited cardiovascular effort will likely take significant time.
+327	StrainCoach.Null.0	A Recovery is required to calculate an optimal Strain goal. Set your own goal and track towards it.
+331	StrainCoach.Null.4	A %1$.1f Activity Strain represents strenuous cardiovascular exertion.
+332	StrainCoach.Null.5	A %1$.1f Activity Strain represents all out cardiovascular exertion.
+333	StrainCoach.Restorative.0	Optimal Activity Strain is most appropriate for cardiovascular workouts. Set a low Strain goal for %5$s to accelerate Recovery.
+334	StrainCoach.Restorative.1	Maintain low Strain (under 6.0) for a restorative experience. Keep your heart rate lower than %6$d bpm to ensure minimal Strain build.
+335	StrainCoach.Restorative.2	%5$s activities with Strain 6 or above may not be effective for Recovery. Consider methods of keeping your heart rate lower than %6$d bpm.
+336	StrainCoach.Status.Calibrating	"Calibrating\nStrain"
+337	StrainCoach.Status.CalibratingCount	Ready in %1$d …
+338	StrainCoach.Status.Disconnected	"Strap\nDisconnected"
+339	StrainCoach.Status.EnableBluetooth	"Enable\nBluetooth"
+340	StrainCoach.StrainGraph.RecoveryRequired.Text1	A Recovery is required to calculate
+341	StrainCoach.StrainGraph.RecoveryRequired.Text2	your Day Strain impact.
+342	StrainCoach.StrainGraph.RecoveryRequired.Title	RECOVERY REQUIRED
+343	StrainCoach.StrainGraph.SetGoal.Text1	Set an Activity Strain goal to
+344	StrainCoach.StrainGraph.SetGoal.Text2	calculate your Day Strain impact.
+345	StrainCoach.StrainGraph.SetGoal.Title	SET GOAL
+347	StrainCoach.TitleGoalComplete	"Goal\nComplete"
+348	StrainCoach.TrackRoute	TRACK ROUTE
+349	StrainCoach.TrainingState.Title	Training State: %1$s
+350	StrainCoach.TrainingState.Title.Locked	Training State
+3597	strainCoach_strain_pending	Your optimal Strain for today is being calculated
+3615	strap_placement_left_wrist	LEFT WRIST
+3616	strap_placement_right_wrist	RIGHT WRIST
+3617	strap_settings_connected_to	Connected To
+3618	strap_settings_last_sync	Last Sync
+3619	strap_settings_not_connected_to	Not Connected To
+3620	strap_settings_tab_advanced	Advanced
+3621	strap_settings_tab_location	Location
+3622	strap_settings_tab_status	Status
+3623	strap_tutorial_how_to	How to wear your whoop
+3624	strap_tutorial_pair	pairing mode
+352	StrapStatus.Label.BluetoothOff	bluetooth off
+353	StrapStatus.Label.Calibrating	calibrating
+354	StrapStatus_Action_EnableBluetooth	Enable Bluetooth
+355	StrapStatus_Label_Disconnected	disconnected
+3625	strava_all_activities	ALL ACTIVITIES
+3628	strava_content_description_exit	exit
+3630	strava_popular_activities	POPULAR ON STRAVA
+3632	strava_selected_activities_description	Select activities to be shared to Strava automatically.
+3633	strava_selected_activities_save_selections	SAVE SELECTIONS
+3635	streak	Streak
+3638	stream_chat_error_notification_group_summary_content_text	"You've received new messages"
+3639	stream_chat_error_notification_group_summary_title	Chat messages
+3640	stream_chat_load_notification_data_title	Loading notification data
+3641	stream_chat_notification_channel_id	stream_GetStreamClient
+3642	stream_chat_notification_channel_name	New chat messages
+3643	stream_chat_notification_content	"You've received new message"
+3644	stream_chat_notification_empty_username	User without name
+3647	stream_chat_notification_reminder_due_title	You asked me to remind you about this message
+3649	stream_chat_notification_title	Chat message
+3650	stream_chat_notification_type_hint	Type message
+3651	stream_chat_other_notifications_channel_id	stream_GetStreamClientOther
+3652	stream_chat_other_notifications_channel_name	Other notifications
+3653	stream_hr	Stream HR
+3654	stream_push_permissions_notifications_message	Notifications blocked
+3656	stream_ui_attachment_gallery_count	%1$d of %2$d
+3657	stream_ui_attachment_gallery_date	Sent %1$s at %2$s
+3659	stream_ui_attachment_gallery_overview_title	Photos
+3660	stream_ui_attachment_gallery_preview_preparing	Preparing…
+3662	stream_ui_attachment_gallery_save_media	Save Media
+3663	stream_ui_attachment_gallery_share	Share Media
+3664	stream_ui_attachment_gallery_share_error	Could not share attachment
+3665	stream_ui_attachment_gallery_show_in_chat	Show in chat
+3666	stream_ui_attachment_gallery_video_display_error	"Error. Video can't be displayed"
+3667	stream_ui_attachment_list_recording	Recording
+3668	stream_ui_attachment_picker_error_unresolvable_attachments	Some files could not be loaded and were skipped.
+3669	stream_ui_attachment_unsupported_attachment	Unsupported attachment
+3671	stream_ui_channel_attachments_files_empty_text	Share a file to see it here
+3672	stream_ui_channel_attachments_files_empty_title	No files
+3673	stream_ui_channel_attachments_files_load_error	Failed to load files attachments!
+3674	stream_ui_channel_attachments_files_title	Files
+3675	stream_ui_channel_attachments_media_empty_text	Share a photo or video to see it here
+3676	stream_ui_channel_attachments_media_empty_title	No photos or videos
+3677	stream_ui_channel_attachments_media_item_photo	Photo
+3678	stream_ui_channel_attachments_media_item_photo_from_user	Photo from %1$s
+3680	stream_ui_channel_attachments_media_item_video_from_user	Video from %1$s
+3681	stream_ui_channel_attachments_media_load_error	Failed to load media attachments!
+3682	stream_ui_channel_attachments_media_title	Photos & Videos
+3683	stream_ui_channel_header_back_button_content_description	Back button
+3684	stream_ui_channel_header_disconnected	Waiting for network
+104	stream_ui_channel_header_member_count[one]	%1$d Member
+105	stream_ui_channel_header_member_count[other]	%1$d Members
+3685	stream_ui_channel_header_member_count_online	%1$s, %2$d Online
+3686	stream_ui_channel_header_offline	Disconnected
+3688	stream_ui_channel_header_thread_subtitle	with %1$s
+3689	stream_ui_channel_header_thread_title	Thread Reply
+106	stream_ui_channel_header_typing_users[one]	%s is typing
+107	stream_ui_channel_header_typing_users[other]	%1$s and %2$d more are typing
+3690	stream_ui_channel_header_untitled_channel	Channel without name
+3691	stream_ui_channel_info_add_members_error	Failed to add members
+3692	stream_ui_channel_info_ban_member_error	Failed to ban member
+3693	stream_ui_channel_info_ban_member_modal_no_timeout	Permanently
+3694	stream_ui_channel_info_ban_member_modal_timeout_one_day	One day
+3695	stream_ui_channel_info_ban_member_modal_timeout_one_hour	One hour
+3696	stream_ui_channel_info_ban_member_modal_timeout_one_week	One week
+3697	stream_ui_channel_info_ban_member_modal_title	Banning %s for:
+3698	stream_ui_channel_info_block_user_error	Failed to switch the user block state
+3699	stream_ui_channel_info_contact_title	Contact Info
+3700	stream_ui_channel_info_delete_conversation_error	Failed to delete conversation
+3701	stream_ui_channel_info_delete_conversation_modal_message	Are you sure you want to delete this conversation?
+3702	stream_ui_channel_info_delete_group_error	Failed to delete group
+3703	stream_ui_channel_info_delete_group_modal_message	Are you sure you want to delete this group?
+3705	stream_ui_channel_info_edit_choose_from_library	Choose Image
+3706	stream_ui_channel_info_edit_group_picture	Edit Group Picture
+3707	stream_ui_channel_info_edit_name_field_placeholder	Add a group name
+3708	stream_ui_channel_info_edit_remove_picture	Reset Picture
+3709	stream_ui_channel_info_edit_save_action	Save changes
+3710	stream_ui_channel_info_edit_save_error	Failed to save changes
+3714	stream_ui_channel_info_expand_button	%d more

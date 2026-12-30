@@ -1,0 +1,140 @@
+609	advanced_settings_power_cycle	Power cycle
+610	advanced_settings_power_cycle_description	Power cycle your WHOOP while working with WHOOP Membership Services.
+611	advanced_settings_reboot_device_description	Reboot your WHOOP to restart the device.
+612	advanced_settings_reboot_device_title	Reboot device
+613	advanced_settings_regulatory_labels_description	View regulatory labels and compliance information for your WHOOP device.
+614	advanced_settings_safety_regulatory_description	Important safety information, regulatory statements, and product compliance details.
+615	advanced_settings_unpair_device_description	Unpair your WHOOP from the WHOOP app. This will remove the Bluetooth connection.
+616	advanced_settings_unpair_device_title	Unpair device
+617	affiliates_book_time_subtitle	Book 1x1 time with a WHOOP team member
+618	affiliates_book_time_title	Book time with WHOOP
+619	affiliates_content_ideas_subtitle	Use WHOOP creative assets in your social posts
+620	affiliates_content_ideas_title	Get content ideas
+621	affiliates_earnings_subtitle	Check out your referrals and cash out your earnings
+622	affiliates_earnings_title	Track my earnings
+623	affiliates_refer_a_friend_share_message	Share message
+624	affiliates_share_link_subtitle	Get $50 for each referral who joins WHOOP
+625	affiliates_share_link_title	Share my link, earn $50
+626	affiliates_title	AFFILIATES
+628	aiinsights_deleting_message	Deleting
+629	aiinsights_error_title	Something went wrong
+630	aiinsights_exit_content_description	Exit
+632	aiinsights_success_message	Success
+633	aiinsights_support_text	Please try again later
+634	alarm_function_locked	Alarm function is locked for your strap. Please upgrade to use this feature.
+635	alarm_on	alarm on
+636	alarm_status	alarm status
+637	alarm_will_vibrate_between	Alarm will vibrate between %1$s - %2$s
+638	all_biomarkers_title	All Biomarkers
+639	all_invite_count_placeholder	All Invites (3)
+640	all_invites_accepted	All invites accepted
+641	all_invites_count	ALL INVITES (%1$d)
+642	all_invites_declined	All invites declined
+643	all_new_gen4	The All-New 4.0
+644	all_new_messages	All new messages
+645	all_time	all time
+646	allow_location_permissions	Allow Location Permissions
+647	allow_location_permissions_text	The WHOOP app requires access to location services to find your WHOOP Strap nearby.
+648	allowed_languages_popup_modal_message	%1$s is now available for you! Close and restart your app to see WHOOP in the same language as the rest of your phone!
+649	allowed_languages_popup_modal_message_button	Exit App
+650	allowed_languages_popup_modal_title	%1$s now available
+651	ama_abusive	Abusive
+652	ama_back_cd	AMA back button
+653	ama_banner_cd	AMA banner
+654	ama_copied_clipboard	Copied to clipboard
+655	ama_copy_text	Copy Text
+656	ama_empty_state_message	no comments yet. be the first!
+657	ama_inappropriate	Inappropriate
+658	ama_learn_more_cd	Learn more
+659	ama_live_cd	Ama live
+660	ama_message_deleted	(Deleted)
+661	ama_no_comments_cd	No comments
+662	ama_off_topic	Off topic
+663	ama_report	Report
+664	ama_report_label	Report %1$s
+665	ama_report_message	Report is successful
+666	ama_share_message	AMA
+667	ama_share_post_url	%1$sAMA?featuredContent=%2$s&post=%3$s
+668	ama_share_reply_url	%1$sAMA?featuredContent=%2$s&reply=%3$s
+669	ama_submit	Submit
+670	ama_unsuccessful_message	Something went wrong! Please try again.
+671	ama_url	/AMA
+672	android.credentials.TYPE_PASSWORD_CREDENTIAL	Password
+673	androidx.credentials.TYPE_PUBLIC_KEY_CREDENTIAL	Passkey
+674	androidx_compose_foundation_autofill	Autofill
+678	app_name	UniversalAdapter
+679	appbar_scrolling_view_behavior	com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior
+677	appLabel	WHOOP
+680	apply	apply
+681	appointment_summary_information	Information
+682	arabic	Arabic
+683	article_tile_discover_more	"DISCOVER\nMORE"
+684	assessment_error_title	Unable to load report
+685	attribution_gps_tracking	GPS Tracking
+686	auto_generated_behaviors	Auto-generated Behaviors
+687	average	Average
+688	average_awake_time	average awake time
+689	average_set_velocity	Average Set Velocity m/s
+690	avg_strain	Avg. Strain
+692	back_icon_content_description	back
+693	baseline	Baseline
+694	battery_indicator_charge_your_strap	Charge your WHOOP
+696	battery_indicator_generation_goose	WHOOP 5.0
+697	battery_indicator_generation_harvard	Whoop 4.0
+698	battery_indicator_generation_maverick	WHOOP MG
+699	be_the_first	Be the First!
+700	bed_time	"Suggested\nTime To Bed"
+701	behavior_impacts_behavior_nav_header	BEHAVIOR INSIGHTS
+702	behavior_impacts_details_header	BEHAVIOR DETAILS
+703	behavior_impacts_error_body	We had an issue performing this action. Please try again in a few minutes
+707	behavior_impacts_journal_enable_description	Track and analyze how various behaviors and lifestyle choices affect your WHOOP data .
+708	behavior_impacts_journal_enable_title	ENABLE YOUR JOURNAL
+710	behavior_impacts_recovery_nav_header	RECOVERY INSIGHTS
+711	behavior_insights_title	Behavior Insights
+712	beta	BETA
+26	biomarker_count[one]	%d Biomarker
+27	biomarker_count[other]	%d Biomarkers
+713	biomarker_invalid_number_format	Invalid number format
+714	biomarker_upload_failed_message	"We couldn't process your uploaded lab test. Please make sure the document is clear and readable before uploading again."
+715	biomarker_upload_failed_title	BIOMARKER UPLOAD FAILED
+716	biomarker_value_out_of_range	Enter a value between %1$s to %2$s.
+717	ble_pairing_dont_see_your_device	"Don't see your device?"
+718	ble_pairing_help_screen_cta_text	Need more help?
+719	ble_pairing_help_screen_header	Pairing Mode
+720	ble_pairing_help_screen_info_text	"A blinking blue light on your WHOOP means it's ready to pair with the app."
+721	ble_pairing_help_screen_message	Slide on the charger to wake up your WHOOP and begin pairing with the app.
+722	ble_pairing_help_screen_title	Wake up your WHOOP
+723	blood_oxygen	"Blood \nOxygen"
+724	blood_oxygen_no_new_line	Blood Oxygen
+725	bluetooth_required	Bluetooth Required
+726	bluetooth_required_text	Ensure Bluetooth is enabled to begin pairing with a WHOOP Strap.
+727	bottom_sheet_behavior	com.google.android.material.bottomsheet.BottomSheetBehavior
+728	bottomsheet_action_collapse	Collapse the bottom sheet
+729	bottomsheet_action_expand	Expand the bottom sheet
+730	bottomsheet_action_expand_halfway	Expand halfway
+731	bottomsheet_drag_handle_content_description	Drag handle
+732	bpm	BPM
+733	bpm_lower_case	bpm
+735	browse_exercises	Browse Exercises
+737	calendar_appointment_title	WHOOP Advanced Labs Appointment
+738	calendar_friday	FRI
+739	calendar_monday	MON
+740	calendar_saturday	SAT
+741	calendar_sunday	SUN
+742	calendar_thursday	THU
+743	calendar_tuesday	TUE
+744	calendar_wednesday	WED
+745	calibrating	CALIBRATING
+746	calibrating_range	Calibrating range
+747	call_notification_answer_action	Answer
+748	call_notification_answer_video_action	Video
+750	call_notification_hang_up_action	Hang Up
+751	call_notification_incoming_text	Incoming call
+752	call_notification_ongoing_text	Ongoing call
+753	call_notification_screening_text	Screening an incoming call
+756	camera_permission_description	Camera permissions are required to capture a photo. Please allow WHOOP to access to your camera
+757	card_illustration	Card Illustration
+759	catching_up	Catching Up
+760	celsius	C
+217	Centimeters.ShortLabel	cm
+762	cereal_box_adjustment_for_consistency	Consistency Adjustment

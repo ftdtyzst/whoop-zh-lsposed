@@ -1,0 +1,140 @@
+4044	strength_workout_start_moving_title	Start moving!
+4047	strength_workout_status_card_movement_detected	Movement detected...
+4048	strength_workout_status_card_set_discarded	Set Discarded
+4049	strength_workout_status_card_set_position	Set %1$d of %2$d
+4050	strength_workout_status_card_up_next	Up next
+4051	strength_workout_tab_live_workout	Live Workout
+4052	strength_workout_tab_log	Log
+4055	strength_workout_waiting_for_strap_body	You can continue logging sets manually in the meantime.
+4056	strength_workout_waiting_for_strap_title	Waiting for WHOOP to connect…
+4059	stress_cycle_toolbar_subtitle	ROUND %1$s/%2$s
+4061	stress_education_how_it_works	HOW IT WORKS
+4062	stress_finish_session	FINISH SESSION
+4063	stress_monitor	STRESS MONITOR
+4064	stress_monitor_bottom_sheet_activities	ACTIVITIES
+4069	stress_monitor_error_connection_support	Please connect to the internet and try again
+4070	stress_monitor_error_connection_title	NO NETWORK CONNECTION
+4071	stress_monitor_error_duplicate_support	Can’t add an activity with an overlapping activity
+4074	stress_monitor_more_info	More Info
+4076	stress_monitor_no_stress_state	NO DATA
+4077	stress_monitor_push_notification_off_body_title	Wear 24/7 for Improved Stress Summary
+4079	stress_saving_session	SAVING SESSION
+4080	stress_session_completed	Session done!
+4081	stress_session_title	SESSION DETAILS
+4082	stripe_3ds2_brand_amex	American Express
+4083	stripe_3ds2_brand_cartesbancaires	Cartes Bancaires
+4084	stripe_3ds2_brand_discover	Discover
+4085	stripe_3ds2_brand_mastercard	Mastercard
+4086	stripe_3ds2_brand_unionpay	UnionPay
+4087	stripe_3ds2_brand_visa	Visa
+4088	stripe_3ds2_bzv_issuer_image_description	Issuer Image
+4089	stripe_3ds2_bzv_payment_system_image_description	Payment System Image
+4093	stripe_3ds2_hzv_header_label	Secure Checkout
+4095	stripe_acc_label_card_number	Card number
+4096	stripe_acc_label_card_number_node	%s, Card number
+4097	stripe_acc_label_cvc_node	%s, CVC
+4098	stripe_acc_label_expiry_date	Expiration date
+4099	stripe_acc_label_expiry_date_node	%s, Expiration date
+4100	stripe_acc_label_zip	ZIP Code
+4101	stripe_acc_label_zip_short	ZIP
+4102	stripe_add_bank_account	Add bank account
+4104	stripe_add_payment_method	Add a payment method
+4105	stripe_added	Added %s
+4106	stripe_address_city_required	Please enter your city
+4107	stripe_address_country_invalid	Your country is invalid
+4108	stripe_address_county_required	Please enter your county
+4109	stripe_address_enter_manually	Enter address manually
+4110	stripe_address_google_maps	Google Maps
+4111	stripe_address_label_address	Address
+4112	stripe_address_label_address_line1	Address line 1
+4113	stripe_address_label_address_line1_optional	Address line 1 (optional)
+4114	stripe_address_label_address_line2	Address line 2
+4115	stripe_address_label_address_line2_optional	Address line 2 (optional)
+4116	stripe_address_label_address_optional	Address (optional)
+4117	stripe_address_label_ae_emirate	Emirate
+4118	stripe_address_label_apt_optional	Apt. (optional)
+4119	stripe_address_label_au_suburb_or_city	Suburb or city
+4120	stripe_address_label_bb_jm_parish	Parish
+4121	stripe_address_label_cedex	Cedex
+4123	stripe_address_label_city_optional	City (optional)
+4125	stripe_address_label_country_or_region	Country or region
+4126	stripe_address_label_county	County
+4127	stripe_address_label_county_optional	County (optional)
+4128	stripe_address_label_department	Department
+4129	stripe_address_label_district	District
+4130	stripe_address_label_full_name	Full name
+4131	stripe_address_label_hk_area	Area
+4132	stripe_address_label_ie_eircode	Eircode
+4133	stripe_address_label_ie_townland	Townland
+4134	stripe_address_label_in_pin	Pin
+4135	stripe_address_label_island	Island
+4136	stripe_address_label_jp_prefecture	Prefecture
+4137	stripe_address_label_kr_do_si	Do Si
+4139	stripe_address_label_neighborhood	Neighborhood
+4140	stripe_address_label_oblast	Oblast
+4141	stripe_address_label_phone_number	Phone number
+4142	stripe_address_label_phone_number_optional	Phone number (optional)
+4143	stripe_address_label_post_town	Post or Town
+4144	stripe_address_label_postal_code	Postal code
+4145	stripe_address_label_postal_code_optional	Postal code (optional)
+4146	stripe_address_label_postcode	Postcode
+4147	stripe_address_label_postcode_optional	Postcode (optional)
+4148	stripe_address_label_province	Province
+4149	stripe_address_label_province_optional	Province (optional)
+4150	stripe_address_label_region_generic	State / Province / Region
+4151	stripe_address_label_region_generic_optional	State / Province / Region (optional)
+4153	stripe_address_label_state_optional	State (optional)
+4154	stripe_address_label_suburb	Suburb
+4155	stripe_address_label_village_township	Village or Township
+4157	stripe_address_label_zip_code_optional	ZIP code (optional)
+4158	stripe_address_label_zip_postal_code	ZIP/Postal code
+4159	stripe_address_label_zip_postal_code_optional	ZIP / Postal code (optional)
+4160	stripe_address_name_required	Please enter your name
+4161	stripe_address_phone_number_required	Please enter your phone number
+4162	stripe_address_postal_code_incomplete	Your postal code is incomplete.
+4163	stripe_address_postal_code_invalid	Your postal code is invalid.
+4164	stripe_address_postcode_invalid	Your postcode is invalid
+4165	stripe_address_province_required	Please enter your province
+4166	stripe_address_region_generic_required	Please enter your State/Province/Region
+4167	stripe_address_required	Please enter your address
+4169	stripe_address_state_required	Please enter your state
+4170	stripe_address_suggestions	Suggestions powered by
+4171	stripe_address_zip_incomplete	Your ZIP code is incomplete.
+4172	stripe_address_zip_invalid	Your ZIP code is invalid.
+4173	stripe_address_zip_or_postal_invalid	Your ZIP/postal code is invalid.
+4174	stripe_address_zip_postal_invalid	Your ZIP/Postal code is invalid
+4175	stripe_affirm_buy_now_pay_later	Pay over time with <img src="affirm">.
+4176	stripe_affirm_buy_now_pay_later_plaintext	Pay over time with Affirm
+4177	stripe_afterpay_clearpay_marketing	Buy now or pay later with <img/>
+4178	stripe_afterpay_clearpay_message	Pay in <num_installments/> interest-free payments of <installment_price/> with <img/>
+4179	stripe_afterpay_clearpay_subtitle	%1$d interest-free payments of %2$s
+4180	stripe_afterpay_subtitle	Buy now or pay later with Afterpay
+4181	stripe_amazon_pay_mandate	By confirming your payment with Amazon Pay, you allow %s to charge your Amazon Pay account for future payments in accordance with their terms.
+4182	stripe_au_becs_account_name	Name on account
+4183	stripe_au_becs_bsb_number	BSB number
+4184	stripe_au_becs_mandate	By providing your bank account details and confirming this payment, you agree to this Direct Debit Request and the <a href="https://stripe.com/au-becs-dd-service-agreement/legal">Direct Debit Request service agreement</a>, and authorise Stripe Payments Australia Pty Ltd ACN 160 180 343 Direct Debit User ID number 507156 (“Stripe”) to debit your account through the Bulk Electronic Clearing System (BECS) on behalf of %s (the "Merchant") for any amounts separately communicated to you by the Merchant. You certify that you are either an account holder or an authorised signatory on the account listed above.
+4186	stripe_bacs_account_number	Account number
+4187	stripe_bacs_account_number_incomplete	Your account number is incomplete.
+4188	stripe_bacs_bank_account_title	Bank account
+4189	stripe_bacs_confirm_mandate_label	I understand that Stripe will be collecting Direct Debits on behalf of %s and confirm that I am the account holder and the only person required to authorise debits from this account.
+4190	stripe_bacs_sort_code	Sort code
+4191	stripe_bacs_sort_code_incomplete	Your sort code is incomplete.
+4192	stripe_bank_account_ending_in	Bank account ending in %s
+4193	stripe_bank_account_plus_last_4	Bank account ···· %s
+4194	stripe_bank_account_with_last_4	Bank account ····%s
+4195	stripe_becs_mandate_acceptance	"\n By providing your bank account details and confirming this payment, you agree to this\n Direct Debit Request and the Direct Debit Request service agreement, and authorise\n Stripe Payments Australia Pty Ltd ACN 160 180 343 Direct Debit User ID number 507156\n (“Stripe”) to debit your account through the Bulk Electronic Clearing System (BECS) on\n behalf of %1$s (the "Merchant") for any amounts separately communicated to you\n by the Merchant. You certify that you are either an account holder or an authorised\n signatory on the account listed above.\n"
+4197	stripe_becs_widget_account_number_incomplete	The account number you entered is incomplete.
+4198	stripe_becs_widget_account_number_required	Your account number is required.
+4199	stripe_becs_widget_bsb	BSB
+4200	stripe_becs_widget_bsb_incomplete	The BSB you entered is incomplete.
+4201	stripe_becs_widget_bsb_invalid	The BSB you entered is invalid.
+4203	stripe_becs_widget_email_invalid	Your email address is invalid.
+4204	stripe_becs_widget_email_required	Your email address is required.
+4206	stripe_becs_widget_name_required	Your name is required.
+4207	stripe_billing_details	Billing address
+4208	stripe_billing_same_as_shipping	Billing address is same as shipping
+4209	stripe_blank_and_required	This field cannot be blank.
+4210	stripe_blik_code	BLIK code
+4211	stripe_blik_confirm_payment	"Confirm the payment in your bank's app within %s to complete the purchase."
+4212	stripe_boleto_tax_id_label	CPF/CNPJ
+4214	stripe_card_brand_choice_choose_card_brand	Choose a card brand

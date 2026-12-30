@@ -1,0 +1,140 @@
+2306	memberdataexport_error_headline	There Was an Error
+2307	memberdataexport_error_message	There was an error with the export data feature.
+2308	memberdataexport_screen_title	Export My Data
+2312	membership_edit_family_plan	Edit Family Plan
+2315	membership_failed_checkout	Failed checkout
+2316	membership_family_member_menu	Family Member Menu
+2320	membership_invite_sent_ratio	We’ve sent an invite. Your plan will be adjusted if your invite is accepted. Existing WHOOP credits will be merged into the family plan.
+2321	membership_invite_sent_title	INVITE SENT TO
+2323	membership_profile_image	Profile Image
+92	membership_recoveries[one]	Membership starts
+93	membership_recoveries[other]	%1$s Recoveries
+2324	membership_remove	Remove
+2325	membership_remove_member_action	Remove Member
+2326	membership_remove_member_prompt	Remove %1$s from family?
+2328	membership_services	membership services
+2329	membership_services_description	Get help or ask a question
+2330	membership_success_order_subtitle	Your membership has been extended
+2331	membership_success_order_title	ORDER PLACED
+2332	membership_successful_checkout	Successful checkout
+2333	membership_tier	Membership tier
+2334	membership_withdraw_invite	WITHDRAW INVITE
+2335	menstrual_cycle_coaching	Cycle Insights
+2336	mental_health_banner_text_body	Complete three monthly surveys to unlock new MPA insights
+2337	mental_health_banner_text_title	Track your mental health (Beta)
+2338	menu_close	Close menu
+2340	message_action_copy	Copy
+2342	meter_cd_info	More info on your stress score
+2344	metrics_velocity	velocity (m/s)
+2346	mfa_challenge_button_submit	SUBMIT
+2347	mfa_challenge_code_delay_hint	Your code may take up to one minute to arrive.
+2348	mfa_challenge_header_email	Enter the code sent to your email address
+2349	mfa_challenge_header_phone	Enter the code sent to your phone number
+2350	mfa_challenge_incorrect_code_error_message	The code you entered is incorrect or has expired
+2351	mfa_challenge_post_sign_in_error_message	Code was correct, but failed to load account metadata. Please try again.
+2352	mfa_challenge_resend_code_part_1	"DIDN'T GET THE CODE?"
+2353	mfa_challenge_resend_code_part_2	RESEND IT
+2355	mfa_challenge_subheader	A code was sent to %s, please enter it below to complete sign in
+2356	mfa_challenge_title	ENTER CODE
+2357	mfa_challenge_wait_error_message	Please wait 30 seconds before resending the code.
+2358	mfa_change_account_email	CHANGE ACCOUNT EMAIL
+2359	mfa_consent_load_failed_description	"We couldn't load this. Please try again."
+2361	mfa_input_email_subtitle	We will send a code using your registered WHOOP account email. To change your email used for MFA, you must change your WHOOP account email.
+2362	mfa_input_email_subtitle_onboarding	We will send a code to the email you just entered.
+2363	mfa_input_email_switch_button	USE MY PHONE NUMBER INSTEAD
+2364	mfa_input_email_title	Confirm your email address
+2366	mfa_input_phone_helper	US phone numbers only.
+2368	mfa_input_phone_subtitle	"We will send you a code using your phone number.\n\nUS phone numbers only."
+2369	mfa_input_phone_switch_button	USE MY EMAIL INSTEAD
+2370	mfa_input_phone_title	Enter your phone number
+2371	mfa_input_wrong_email_button	Wrong email?
+2372	mfa_management_disable_error	Error disabling MFA. Try again later
+2373	mfa_management_email_header	LINKED EMAIL
+2374	mfa_management_phone_header	LINKED PHONE NUMBER
+2377	mfa_progress_button_next	NEXT
+2381	mfa_setup_intro_description	"Protect your data and keep it private by adding another layer of security.\n\nWe're committed to providing you with tools and controls to safeguard your data.\n\nWhen you turn on MFA, you consent to using it as another means to authenticate your account."
+2382	mfa_setup_intro_description_enforcement	"We require another layer of security on your account to protect your data and keep it private.\n\nTo access certain features, you'll need to complete this setup.\n\nWhen you turn on MFA, you consent to using it as another means to authenticate your account."
+2383	mfa_setup_intro_title	Set up Multi-Factor Authentication (MFA)
+2384	mfa_setup_intro_title_enforcement	Multi-Factor Authentication (MFA) is Required
+2385	mfa_setup_learn_more	LEARN MORE ABOUT MFA
+2386	mfa_setup_outro_description	"Your WHOOP app and web experiences will now have an extra layer of security at login.\n\nYou can update your MFA setting in the More tab under My Account."
+2388	mfa_setup_outro_title	MFA is now enabled
+2389	mfa_setup_skip_button	Skip
+2390	mfa_setup_title	Setup MFA
+2391	mfa_switch	MULTI-FACTOR AUTHENTICATION (MFA)
+2392	mini_arch_progress_modal_no_data	"Couldn't load data."
+2393	missing_details_dialog_description	Not all Rep & Weight fields are completed. Would you like to save anyway?
+2394	missing_details_dialog_title	MISSING DETAILS
+2396	more_items	+%d More
+2397	more_options	More Options
+2398	more_recoveries_needed	"You must have at least 4\nRecovery scores in the past\n30 days to display Profile\nStatistics."
+2400	most_upvoted	Most Upvoted
+2401	motion_tracking_session_notification_content	Tap to return to your workout.
+2402	motion_tracking_session_notification_title	Tracking Strength Workout
+2403	ms_lowercase	ms
+94	mtrl_badge_content_description[one]	%d new notification
+95	mtrl_badge_content_description[other]	%d new notifications
+2404	mtrl_badge_numberless_content_description	New notification
+2407	mtrl_checkbox_button_icon_path_checked	M14,18.2 11.4,15.6 10,17 14,21 22,13 20.6,11.6z
+2408	mtrl_checkbox_button_icon_path_group_name	icon
+2409	mtrl_checkbox_button_icon_path_indeterminate	M13.4,15 11,15 11,17 13.4,17 21,17 21,15z
+2410	mtrl_checkbox_button_icon_path_name	icon path
+2411	mtrl_checkbox_button_path_checked	M23,7H9C7.9,7,7,7.9,7,9v14c0,1.1,0.9,2,2,2h14c1.1,0,2-0.9,2-2V9C25,7.9,24.1,7,23,7z
+2412	mtrl_checkbox_button_path_group_name	button
+2413	mtrl_checkbox_button_path_name	button path
+2414	mtrl_checkbox_button_path_unchecked	M23,7H9C7.9,7,7,7.9,7,9v14c0,1.1,0.9,2,2,2h14c1.1,0,2-0.9,2-2V9C25,7.9,24.1,7,23,7z M23,23H9V9h14V23z
+2415	mtrl_checkbox_state_description_checked	Checked
+2417	mtrl_checkbox_state_description_unchecked	Not checked
+2418	mtrl_chip_close_icon_content_description	Remove %1$s
+2419	mtrl_exceed_max_badge_number_content_description	More than %1$d new notifications
+2423	mtrl_picker_announce_current_range_selection	Start date selection: %1$s – End date selection: %2$s
+2425	mtrl_picker_announce_current_selection_none	none
+2429	mtrl_picker_date_header_title	Select Date
+2432	mtrl_picker_end_date_description	End date %1$s
+2433	mtrl_picker_invalid_format	Invalid format.
+2434	mtrl_picker_invalid_format_example	Example: %1$s
+2435	mtrl_picker_invalid_format_use	Use: %1$s
+2436	mtrl_picker_invalid_range	Invalid range.
+2437	mtrl_picker_navigate_to_current_year_description	Navigate to current year %1$d
+2438	mtrl_picker_navigate_to_year_description	Navigate to year %1$d
+2439	mtrl_picker_out_of_range	Out of range: %1$s
+2440	mtrl_picker_range_header_only_end_selected	Start date – %1$s
+2441	mtrl_picker_range_header_only_start_selected	%1$s – End date
+2443	mtrl_picker_range_header_title	Select Range
+2444	mtrl_picker_range_header_unselected	Start date – End date
+2446	mtrl_picker_start_date_description	Start date %1$s
+2451	mtrl_picker_text_input_month_abbr	m
+2453	mtrl_picker_today_description	Today %1$s
+2455	mtrl_picker_toggle_to_day_selection	Switch to Calendar view
+2457	mtrl_picker_toggle_to_year_selection	Switch to year view
+2458	mtrl_picker_toggled_to_day_selection	Switched to Calendar view
+2459	mtrl_picker_toggled_to_year_selection	Switched to year view
+2461	mtrl_switch_thumb_path_checked	M4,16 A12,12 0 0,1 16,4 H16 A12,12 0 0,1 16,28 H16 A12,12 0 0,1 4,16
+2462	mtrl_switch_thumb_path_morphing	M0,16 A11,11 0 0,1 11,5 H21 A11,11 0 0,1 21,27 H11 A11,11 0 0,1 0,16
+2463	mtrl_switch_thumb_path_name	circle
+2464	mtrl_switch_thumb_path_pressed	M2,16 A14,14 0 0,1 16,2 H16 A14,14 0 0,1 16,30 H16 A14,14 0 0,1 2,16
+2465	mtrl_switch_thumb_path_unchecked	M8,16 A8,8 0 0,1 16,8 H16 A8,8 0 0,1 16,24 H16 A8,8 0 0,1 8,16
+2466	mtrl_switch_track_decoration_path	M1,16 A15,15 0 0,1 16,1 H36 A15,15 0 0,1 36,31 H16 A15,15 0 0,1 1,16
+2467	mtrl_switch_track_path	M0,16 A16,16 0 0,1 16,0 H36 A16,16 0 0,1 36,32 H16 A16,16 0 0,1 0,16
+2471	mute_notification	Mute Notifications
+2472	mute_notification_description	Stop receiving notifications for this team.
+2473	my_account_card_expired_subtext	%1$s ••••%2$s expired. Add a new payment method.
+2474	my_account_card_expiring_subtext	%1$s ••••%2$s expiring soon
+2476	my_account_payment_failed_subtext	Action required: Update your payment method
+2477	my_teams	My teams
+2478	name_strap_error_empty	Device name cannot be blank
+2479	name_strap_error_length	Device name is too long
+2480	name_strap_hint	Name
+2481	name_workout	NAME YOUR WORKOUT
+2482	name_workout_placeholder	e.g. Morning Routine
+2483	name_your_strap	Name Your Whoop
+2486	native_store_loading_product	Loading product
+2487	native_store_loading_shop	Loading shop
+2488	native_store_offer_ends_in	%1$s Ends in %2$s
+2489	native_store_offer_time_remaining	%1$dh %2$dm
+2490	native_store_plp_empty	No products found
+2491	native_store_plp_quick_add	Add to cart
+2492	native_store_plp_quick_add_error	"Couldn't add to cart. Please try again."
+98	native_store_plp_results[one]	%d Result
+99	native_store_plp_results[other]	%d Results
+2495	native_store_product_video_description	%1$s, video

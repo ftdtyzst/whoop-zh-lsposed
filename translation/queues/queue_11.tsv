@@ -1,0 +1,140 @@
+2129	low_heart_rate_title	Low Heart Rate
+2131	low_stress_legend_label	Low Stress
+2132	lowest	lowest
+2133	lowest_highest_hrv_rhr_all_time_info	Your lowest and highest HRV/RHR values since you started. Extreme HRV outliers may have been filtered out for accuracy.
+2134	lowest_highest_hrv_rhr_thirty_info	Your HRV/RHR typical range represented by 25th and 75th percentiles as well as the median over the last 30 days.
+2136	m3_loading_indicator_content_description	Loading
+2137	m3_ref_typeface_brand_medium	sans-serif-medium
+2138	m3_ref_typeface_brand_regular	sans-serif
+2141	m3_sys_motion_easing_emphasized	path(M 0,0 C 0.05, 0, 0.133333, 0.06, 0.166666, 0.4 C 0.208333, 0.82, 0.25, 1, 1, 1)
+2142	m3_sys_motion_easing_emphasized_accelerate	cubic-bezier(0.3, 0, 0.8, 0.2)
+2143	m3_sys_motion_easing_emphasized_decelerate	cubic-bezier(0.1, 0.7, 0.1, 1)
+2144	m3_sys_motion_easing_emphasized_path_data	M 0,0 C 0.05, 0, 0.133333, 0.06, 0.166666, 0.4 C 0.208333, 0.82, 0.25, 1, 1, 1
+2145	m3_sys_motion_easing_legacy	cubic-bezier(0.4, 0, 0.2, 1)
+2146	m3_sys_motion_easing_legacy_accelerate	cubic-bezier(0.4, 0, 1, 1)
+2147	m3_sys_motion_easing_legacy_decelerate	cubic-bezier(0, 0, 0.2, 1)
+2148	m3_sys_motion_easing_linear	cubic-bezier(0, 0, 1, 1)
+2149	m3_sys_motion_easing_standard	cubic-bezier(0.2, 0, 0, 1)
+2150	m3_sys_motion_easing_standard_accelerate	cubic-bezier(0.3, 0, 1, 1)
+2151	m3_sys_motion_easing_standard_decelerate	cubic-bezier(0, 0, 0, 1)
+2152	m3c_bottom_sheet_collapse_description	Collapse bottom sheet
+2153	m3c_bottom_sheet_dismiss_description	Dismiss bottom sheet
+2155	m3c_bottom_sheet_expand_description	Expand bottom sheet
+2156	m3c_bottom_sheet_pane_title	Bottom Sheet
+2157	m3c_date_input_headline	Entered date
+2158	m3c_date_input_headline_description	Entered date: %1$s
+2159	m3c_date_input_invalid_for_pattern	Date does not match expected pattern: %1$s
+2160	m3c_date_input_invalid_not_allowed	Date not allowed: %1$s
+2161	m3c_date_input_invalid_year_range	Date out of expected year range %1$s - %2$s
+2162	m3c_date_input_label	Date
+2165	m3c_date_picker_headline	Selected date
+2166	m3c_date_picker_headline_description	Current selection: %1$s
+2167	m3c_date_picker_navigate_to_year_description	Navigate to year %1$s
+2169	m3c_date_picker_scroll_to_earlier_years	Scroll to show earlier years
+2170	m3c_date_picker_scroll_to_later_years	Scroll to show later years
+2171	m3c_date_picker_switch_to_calendar_mode	Switch to calendar input mode
+2172	m3c_date_picker_switch_to_day_selection	Swipe to select a year, or tap to switch back to selecting a day
+2173	m3c_date_picker_switch_to_input_mode	Switch to text input mode
+2174	m3c_date_picker_switch_to_next_month	Change to next month
+2175	m3c_date_picker_switch_to_previous_month	Change to previous month
+2176	m3c_date_picker_switch_to_year_selection	Switch to selecting a year
+2179	m3c_date_picker_year_picker_pane_title	Year picker visible
+2180	m3c_date_range_input_invalid_range_input	Invalid date range input
+2181	m3c_date_range_input_title	Enter dates
+2182	m3c_date_range_picker_day_in_range	In range
+2183	m3c_date_range_picker_end_headline	End date
+2184	m3c_date_range_picker_scroll_to_next_month	Scroll to show the next month
+2185	m3c_date_range_picker_scroll_to_previous_month	Scroll to show the previous month
+2186	m3c_date_range_picker_start_headline	Start date
+2187	m3c_date_range_picker_title	Select dates
+2188	m3c_dialog	Dialog
+2191	m3c_dropdown_menu_toggle	Toggle dropdown menu
+2192	m3c_floating_toolbar_collapse	Collapse toolbar
+2193	m3c_floating_toolbar_expand	Expand toolbar
+2196	m3c_snackbar_pane_title	Alert
+2197	m3c_suggestions_available	Suggestions below
+2198	m3c_time_input_dialog_title	Enter Time
+2199	m3c_time_picker_am	AM
+2200	m3c_time_picker_dialog_title	Select Time
+2201	m3c_time_picker_hour	Hour
+2202	m3c_time_picker_hour_24h_suffix	%1$d hours
+2203	m3c_time_picker_hour_selection	Select hour
+2204	m3c_time_picker_hour_suffix	"%1$d o'clock"
+2205	m3c_time_picker_hour_text_field	for hour
+2206	m3c_time_picker_minute	Minute
+2207	m3c_time_picker_minute_selection	Select minutes
+2209	m3c_time_picker_minute_text_field	for minutes
+2210	m3c_time_picker_period_toggle_description	Select AM or PM
+2211	m3c_time_picker_pm	PM
+2212	m3c_time_picker_toggle_keyboard	Switch to text input mode for the time input
+2213	m3c_time_picker_toggle_touch	Switch to clock mode for the time input
+2214	m3c_tooltip_long_press_label	Show tooltip
+2215	m3c_tooltip_pane_description	Tooltip
+2216	m3c_wide_navigation_rail_close_rail	Close rail
+2217	m3c_wide_navigation_rail_pane_title	Navigation rail
+2218	make_sure_your_bluetooth_is_enabled	Make sure your phone’s Bluetooth is enabled.
+2219	manual_measurements	MEASUREMENTS
+2220	manual_measurements_add	ADD MANUAL MEASUREMENT
+2221	manual_measurements_add_button	ADD MEASUREMENT
+2222	manual_measurements_body_fat	Body fat
+2223	manual_measurements_day	What Day?
+2224	manual_measurements_lean_body_mass	Lean body mass
+2225	manual_measurements_time	What Time?
+2227	manual_measurements_when	WHEN
+2228	mapbox_attributionErrorNoBrowser	"No web browser installed on device, can't open web page."
+2229	mapbox_attributionGeofencingConsentedNegative	Disable Geofencing
+2230	mapbox_attributionGeofencingConsentedPositive	Keep Geofencing enabled
+2231	mapbox_attributionGeofencingMessage	This app uses Mapbox Geofencing to detect your device’s presence in areas the app developer has defined. Only the app developer can see where those areas are. You have the option to disable Mapbox Geofencing, which may affect app functionality.
+2232	mapbox_attributionGeofencingRevokedNegative	Keep Geofencing disabled
+2233	mapbox_attributionGeofencingRevokedPositive	Enable Geofencing
+2234	mapbox_attributionGeofencingTitle	Allow this app to use Geofencing
+2240	mapbox_attributionsDialogTitle	Powered by Mapbox Maps
+2235	mapbox_attributionTelemetryMessage	You are helping to make OpenStreetMap and Mapbox maps better by contributing anonymous usage data.
+2236	mapbox_attributionTelemetryNegative	Stop participating
+2237	mapbox_attributionTelemetryNeutral	More info
+2238	mapbox_attributionTelemetryPositive	Participate
+2239	mapbox_attributionTelemetryTitle	Make Mapbox Maps Better
+2241	mapbox_compassContentDescription	Map compass. Activate to reset the map rotation to North.
+2242	mapbox_geofencing_consent	Mapbox Geofencing
+2243	mapbox_privacy_policy	Mapbox Privacy Policy
+2244	mapbox_telemetryImproveMap	Improve This Map
+2246	mapbox_telemetrySettings	Mapbox Telemetry
+2247	mapbox_warning_attribution_disabled	Attribution must be enabled if you use data from sources that require it. See https://docs.mapbox.com/help/getting-started/attribution/ for more details.
+2248	mapbox_warning_logo_disabled	The Mapbox logo wordmark must remain enabled in accordance with our Terms of Service. See https://www.mapbox.com/legal/tos for more details.
+2251	material_hour_24h_suffix	%1$s hours
+2253	material_hour_suffix	"%1$s o'clock"
+2255	material_minute_suffix	%1$s minutes
+2256	material_motion_easing_accelerated	cubic-bezier(0.4, 0.0, 1.0, 1.0)
+2257	material_motion_easing_decelerated	cubic-bezier(0.0, 0.0, 0.2, 1.0)
+2259	material_motion_easing_linear	cubic-bezier(0.0, 0.0, 1.0, 1.0)
+2260	material_motion_easing_standard	cubic-bezier(0.4, 0.0, 0.2, 1.0)
+2261	material_slider_range_end	Range end
+2262	material_slider_range_start	Range start
+2263	material_slider_value	Value
+2265	material_timepicker_clock_mode_description	Switch to clock mode for the time input.
+2269	material_timepicker_select_time	Select time
+2270	material_timepicker_text_input_mode_description	Switch to text input mode for the time input.
+2271	max	Max
+2273	mdtp_am	am
+2277	mdtp_day_of_week_label_typeface	sans-serif-light
+2278	mdtp_day_picker_description	Month grid of days
+2279	mdtp_deleted_key	%1$s deleted
+2281	mdtp_hour_picker_description	Hours circular slider
+2282	mdtp_item_is_selected	%1$s selected
+2283	mdtp_minute_picker_description	Minutes circular slider
+2285	mdtp_pm	pm
+2289	mdtp_second_picker_description	Seconds circular slider
+2290	mdtp_select_day	Select month and day
+2291	mdtp_select_hours	Select hours
+2293	mdtp_select_seconds	Select seconds
+2294	mdtp_select_year	Select year
+2295	mdtp_time	Time
+2298	mdtp_year_picker_description	Year list
+2299	median	Median
+2300	medium	medium
+2302	medium_stress_legend_label	Medium Stress
+90	member_level_out_of_total[one]	%1$s more Recovery to Level %2$s
+91	member_level_out_of_total[other]	%1$s more Recoveries to Level %2$s
+2303	member_levels_congrats	Congrats! You’ve reached the highest level!
+2304	member_since	Member Since
+2305	member_stories	Member Stories

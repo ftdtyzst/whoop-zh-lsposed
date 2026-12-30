@@ -1,0 +1,140 @@
+5144	weightlifting_track_muscular_load_info	In order to provide accurate Muscular Load, you can link your custom exercise to a similar existing exercise.
+5146	weightlifting_undo_last_completed_set	UNDO LAST COMPLETED SET
+5147	weightlifting_up_next	Up Next:
+5148	weightlifting_update_template_failed	Your workout saved successfully but we failed to update your routine.
+5149	weightlifting_update_template_failed_background	Your workout saved successfully but we failed to update your routine. Your routine changes will be processed soon. You can close this screen without losing your data.
+5150	weightlifting_warmup	WARMUP
+5151	weightlifting_warmup_titlecase	Warmup
+5152	weightlifting_warmup_vow_body	Warming up before a workout activates your muscles and helps prevent injury. 5–10 minutes of light cardio at 50–60% of your max HR and stretching is recommended for warm ups.
+5153	weightlifting_warmup_vow_title	WARMUP PERIOD
+5154	welcome_gen4_paragraph	The most advanced personalized fitness and health wearable is finally here. Discover the latest features, updates, and more.
+5155	welcome_gen4_title	Get to know your 4.0
+5157	welcome_to_whoop	Welcome to Whoop
+5158	welcome_to_whoop_overview_description	Begin your journey with our step-to-step guide where you can learn how to unlock performance.
+5159	welcome_to_whoop_overview_get_started	Get Started
+5165	whoop_disconnected	Whoop Disconnected
+5178	whoop_labs_add_comment	ADD COMMENT
+5179	whoop_labs_add_note	add note
+5180	whoop_labs_agree	I agree
+5181	whoop_labs_all_steps_completed	Thank you for submitting your study! Your participation in this study is crucial to our research and helps us uncover new health insights.
+5182	whoop_labs_almost_done	Almost Done: %s
+5183	whoop_labs_already_in_progress	Study already in progress
+5184	whoop_labs_application_registration_failed	Application registration failed
+5185	whoop_labs_blood_pressure	blood pressure reading
+5186	whoop_labs_bluetooth_discovery_location_permission_prompt_message	Because some Bluetooth devices contain location information, you must grant the coarse location permission in order to scan for devices.
+5187	whoop_labs_bluetooth_discovery_location_permission_prompt_title	Permission Needed
+5188	whoop_labs_body_location	Body location
+5189	whoop_labs_bp_too_high	Too high
+5190	whoop_labs_bp_too_low	Too low
+5191	whoop_labs_bp_unit	mmhg
+5192	whoop_labs_broadcasting	Broadcasting
+5193	whoop_labs_cancel_study	CANCEL STUDY
+5194	whoop_labs_cancel_study_device_dialog_body	Are you sure you want to cancel the study?
+5196	whoop_labs_confirm_submit_study_body	Are you sure you want to submit study %s started at %s, ended %s?
+5197	whoop_labs_confirm_submit_study_title	Confirm study submission
+5198	whoop_labs_connect_hr_device_dialog_body	Connect with %s?
+5199	whoop_labs_connect_hr_device_dialog_title	CONNECT?
+5200	whoop_labs_connecting_hr_device	%s (connecting…)
+5201	whoop_labs_cooldown_description	"You can next participate in this study on %s at %s.\n"
+5202	whoop_labs_could_not_create_output_folder	Will not write output: Not able to create output folder.
+5203	whoop_labs_could_not_discover_hr_characteristic	Could not find service characteristic for HR
+5204	whoop_labs_could_not_discover_hr_service	Could NOT discover services for HR
+5205	whoop_labs_could_not_get_descriptor	Could not get descriptor
+5206	whoop_labs_could_not_set_characteristic_notification	Could not set characteristic notification
+5207	whoop_labs_could_not_write_descriptor	Could not write descriptor
+5208	whoop_labs_diastolic	Diastolic
+5210	whoop_labs_discard_study_device_dialog_body	Are you sure you want to discard the study?
+5211	whoop_labs_discard_study_device_dialog_title	DISCARD STUDY
+5212	whoop_labs_disconnect_device_dialog_body	Disconnect from %s
+5213	whoop_labs_disconnect_device_dialog_title	DISCONNECT?
+5215	whoop_labs_end_study	end study
+5216	whoop_labs_end_study_dialog_body	Are you sure you want to end the study?
+5217	whoop_labs_end_study_dialog_title	END STUDY
+5218	whoop_labs_end_study_instructions	Please press end study when you have completed your study.
+5219	whoop_labs_end_study_title	study in progress…
+5220	whoop_labs_end_time	End time
+5222	whoop_labs_error_connecting_to_device	Error connecting to device: $1%s
+5223	whoop_labs_error_during_scan	Error during scan: %s
+5224	whoop_labs_error_getting_research_studies	There was an error getting research studies. Please try again later
+5225	whoop_labs_error_loading_campaign_details	There was an error getting research studies.
+5226	whoop_labs_error_reading_bthr_body_notification	"Strap snug to your skin? Just put it on, we'll auto connect and keep the study running."
+5227	whoop_labs_error_reading_bthr_title_notification	Chest strap secure?
+5228	whoop_labs_error_reading_legal_agreement_message	There was en error reading the document. Please try again.
+5229	whoop_labs_error_sending_start_command_to_strap	Not able to start study: Could not send Start command to WHOOP strap.
+5230	whoop_labs_error_submitting_study_support	There was en error submitting your study. Please try again later.
+5231	whoop_labs_error_submitting_study_title	Error submitting study
+5233	whoop_labs_error_uploading_hr_data	Error uploading HR data: $1%s
+5234	whoop_labs_error_uploading_study_data	Error uploading study data, please try again.
+5235	whoop_labs_error_user_already_in_campaign	Oops! Looks like you tried to navigate to %s, but you are currently collecting data for %s. Please close this message, end your study based on the protocol criteria and submit the data before you start %s
+5236	whoop_labs_error_writing_descriptor	Error writing descriptor to enable notification
+5237	whoop_labs_external_hr_not_found	No Heart Rate monitors found
+5238	whoop_labs_external_hr_scan_btn	scan
+5239	whoop_labs_external_hr_scanning	Scanning…
+5240	whoop_labs_external_hr_sensors	external hr sensors
+5241	whoop_labs_feature_unsupported	Feature unsupported
+5242	whoop_labs_form_complete	FORM COMPLETE!
+5243	whoop_labs_form_submitted_successfully	Form submitted successfully
+5244	whoop_labs_heart_rate_file_empty	Heart rate data file empty
+5247	whoop_labs_internal_error	Internal error
+5248	whoop_labs_legal_title	legal documentation
+5250	whoop_labs_next	next
+5251	whoop_labs_no_activity_selected_dialog_body	Please select an Activity
+5252	whoop_labs_no_hr_device_dialog_body	You are about to start a study without a paired external HR sensor, are you sure you want to continue?
+5253	whoop_labs_no_hr_device_dialog_title	NO EXTERNAL SENSOR
+5254	whoop_labs_no_output_file_found	App error No output file exists
+5255	whoop_labs_no_research_studies_found	No research studies found. Stay up to date with the latest app and firmware versions to see the latest WHOOP Labs opportunities.
+5256	whoop_labs_no_whoop_strap_dialog_body	A WHOOP strap is required to start a study
+5257	whoop_labs_not_broadcasting	Not broadcasting
+5259	whoop_labs_notifications_channel_whoop_labs_study_running_name	Study in progress
+5260	whoop_labs_out_of_hardware_resources	Out of hardware resources
+5261	whoop_labs_please_complete_form	Please complete the form
+5262	whoop_labs_previous	previous
+5263	whoop_labs_research_studies_subtitle	Stay up to date with the latest app and firmware versions to see the latest WHOOP Labs opportunities.
+5264	whoop_labs_research_studies_title	RESEARCH STUDIES
+5265	whoop_labs_scan_already_started	Scan already started
+5266	whoop_labs_select_activity	select activity
+5267	whoop_labs_select_position	select position
+5269	whoop_labs_service_study_notification_message	Whoop Labs study in progress
+5272	whoop_labs_start_study	start study
+5273	whoop_labs_start_study_instructions	Please press start when you are ready to begin the study.
+5274	whoop_labs_start_study_title	participate in a study
+5275	whoop_labs_start_time	Start time
+5276	whoop_labs_strap_not_connected	Cannot submit study: Whoop Strap not connected.
+5277	whoop_labs_strap_status_bluetooth_off_heading	Bluetooth Disabled
+5278	whoop_labs_strap_status_bluetooth_unsupported_heading	Bluetooth Not Supported
+5279	whoop_labs_study_icon_content_description	study icon
+5280	whoop_labs_study_title	WHOOP LABS
+5281	whoop_labs_submit_study	submit study
+5282	whoop_labs_submit_study_description	Select an activity and where you wore your WHOOP. Tap “submit study” below when you’re done.
+5283	whoop_labs_submit_study_instructions	Please select an activity and verify when you started and ended your study. Press submit study when done.
+5284	whoop_labs_submit_study_title	almost done…
+5285	whoop_labs_systolic	Systolic
+5286	whoop_labs_thank_you	THANK YOU!
+5287	whoop_labs_timestamp_dialog_label	document timestamp
+5288	whoop_labs_timestamp_dialog_note_hint	Optionally add a short description
+5290	whoop_labs_unknown_campaign	Unknown campaign
+5291	whoop_levels	LEVELS
+5292	whoop_pro_redeem_free_band	Redeem your free item in the Store
+5294	whoop_status_maintenance_feature_performance	Feature performance may be impacted as the app undergoes maintenance to improve WHOOP. All your data will be saved.
+5295	whoop_status_maintenance_in_progress	MAINTENANCE IN PROGRESS
+5297	whoopbot_ai_journal_settings_title	AI & JOURNAL
+5299	whoopbot_attachment_count_error	You can attach up to 5 files
+5300	whoopbot_attachment_size_error	Total attachment size cannot exceed 50 MB
+5301	whoopbot_conciseness_condensed	CONDENSED
+5302	whoopbot_conciseness_condensed_subtitle	Responses are direct and to the point.
+5303	whoopbot_conciseness_default	DEFAULT (RECOMMENDED)
+5304	whoopbot_conciseness_default_subtitle	Responses are optimized for the specific conversation, so you may receive more detailed responses.
+5305	whoopbot_conciseness_mode_header	Response length determines how detailed your WHOOP Coach responses will be. Select your preferred response length below:
+5306	whoopbot_conciseness_title	RESPONSE LENGTH
+5307	whoopbot_context_hub_icon_content_description	Open context hub
+5308	whoopbot_context_hub_icon_label	Memory
+5310	whoopbot_copy_to_clipboard	Copy to clipboard
+5311	whoopbot_debug_dialog_title	Debug Info
+5313	whoopbot_disclaimer_body	"Chat with WHOOP uses your approximate location to provide personalized insights based on weather, air quality, and UV index.\nYour location is only used while you're chatting with WHOOP and is not shared. You can update this anytime in your device settings."
+5315	whoopbot_disclaimer_secondary_action	NOT NOW
+5316	whoopbot_disclaimer_title	ENABLE LOCATION SERVICES
+5318	whoopbot_education_hub_show	SHOW
+5319	whoopbot_empty_cta_text	Start new conversation
+5320	whoopbot_empty_subtitle	Once you start a new conversation with WHOOP your history will show up here.
+5321	whoopbot_empty_title	NO CONVERSATIONS YET
+5323	whoopbot_errorMessage	WHOOP was unable to generate a response to your message. Please try again

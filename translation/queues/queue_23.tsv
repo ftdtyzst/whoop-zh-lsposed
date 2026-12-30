@@ -1,0 +1,140 @@
+4215	stripe_card_brand_choice_no_selection	No selection
+4216	stripe_card_brand_choice_selection_header	Select card brand (optional)
+4217	stripe_card_brand_icons_content_description	Supported cards: %1$s
+4218	stripe_card_brand_not_accepted	(not accepted)
+4219	stripe_card_brand_not_accepted_with_brand	%1$s (not accepted)
+4220	stripe_card_declined	Your card was declined
+4221	stripe_card_ending_in	%1$s ending in %2$s
+4222	stripe_card_funding_only_credit	Only credit cards are accepted
+4223	stripe_card_funding_only_credit_prepaid	Only credit and prepaid cards are accepted
+4224	stripe_card_funding_only_debit	Only debit cards are accepted
+4225	stripe_card_funding_only_debit_credit	Only debit and credit cards are accepted
+4226	stripe_card_funding_only_debit_prepaid	Only debit and prepaid cards are accepted
+4227	stripe_card_funding_only_prepaid	Only prepaid cards are accepted
+4230	stripe_card_number_with_brands_content_description	Card number. Supported cards include %s
+4233	stripe_card_with_tap_or_enter_manually	Tap or enter manually
+4234	stripe_cash_app_pay_mandate	"By continuing, you authorize %1$s to debit your Cash App account for this payment and future payments in accordance with %2$s's terms, until this authorization is revoked. You can change this anytime in your Cash App Settings."
+4235	stripe_cashapp_afterpay_subtitle	Buy now or pay later with Cash App Afterpay
+4236	stripe_change	Change
+4237	stripe_clearpay_subtitle	Buy now or pay later with Clearpay
+4239	stripe_confirm_close_form_body	Your payment information will not be saved.
+4240	stripe_confirm_close_form_title	Do you want to close this form?
+4241	stripe_confirming_transaction_status	Confirming transaction
+4242	stripe_contact_information	Contact information
+4247	stripe_cvc_number_hint	CVC
+4248	stripe_delete_payment_method	Delete Payment Method
+4249	stripe_delete_payment_method_prompt_title	Delete payment method?
+4250	stripe_disallowed_card_brand	%s is not accepted
+4254	stripe_email_is_invalid	Your email is invalid.
+4255	stripe_eps_bank	EPS Bank
+4258	stripe_expiration_date_content_description	Expiration date. %s %s
+4259	stripe_expiration_date_empty_content_description	Expiration date. Two digit month and two digit year, empty
+4260	stripe_expiration_date_hint	MM / YY
+4261	stripe_expiration_date_month_complete_content_description	Expiration date. %s and two digit year, empty
+4262	stripe_expiration_date_year_incomplete_content_description	Expiration date. %s and two digit year, incomplete
+4263	stripe_expired_card	Your card has expired
+4265	stripe_expiry_label_short	Expiry
+4266	stripe_failure_connection_error	We are experiencing issues connecting to our payments provider. Please check your internet connection and try again.
+4267	stripe_failure_reason_authentication	We are unable to authenticate your payment method. Please choose a different payment method and try again.
+4268	stripe_failure_reason_timed_out	Timed out authenticating your payment method -- try again
+4270	stripe_fc_lite_exit_confirm	Yes, exit
+4271	stripe_fc_lite_exit_message	"You haven't finished linking your bank account and all progress will be lost."
+4272	stripe_fc_lite_exit_title	Are you sure you want to exit?
+4273	stripe_field_required	This is required
+4274	stripe_form_label_optional	%s (optional)
+4275	stripe_fpx_bank	FPX Bank
+4276	stripe_fpx_bank_offline	%s - Offline
+4277	stripe_generic_decline	Your payment method was declined.
+4279	stripe_google_pay_total	Total
+4280	stripe_hcaptcha_loading_text	Verifying you are human
+4281	stripe_hcaptcha_logo_description	hcaptcha logo
+4282	stripe_iban	IBAN
+4283	stripe_iban_incomplete	The IBAN you entered is incomplete.
+4284	stripe_iban_invalid_country	The IBAN you entered is invalid, "%s" is not a supported country code.
+4285	stripe_iban_invalid_start	Your IBAN should start with a two-letter country code.
+4286	stripe_ideal_bank	iDEAL Bank
+4287	stripe_incomplete_blik_code	Your BLIK code is incomplete.
+4288	stripe_incomplete_expiry_date	"Your card's expiration date is incomplete."
+4289	stripe_incomplete_phone_number	Incomplete phone number
+4290	stripe_inline_sign_up_header	Save your info for secure 1-click checkout with Link
+4291	stripe_inline_sign_up_header_default_opt_in	Save my info for faster checkout with Link
+4292	stripe_inline_sign_up_header_default_opt_in_with_brand	Save my info for faster checkout with %s
+4293	stripe_inline_sign_up_toggle	Create an account with Link for faster checkout across the web
+4294	stripe_inline_sign_up_toggle_with_brand	Create an account with %s for faster checkout across the web
+4295	stripe_insufficient_funds	Your card has insufficient funds.
+4296	stripe_internal_error	An internal error occurred.
+4297	stripe_invalid_bank_account_iban	The IBAN you entered is invalid.
+4298	stripe_invalid_blik_code	Your BLIK code is invalid.
+4299	stripe_invalid_card_number	"Your card's number is invalid."
+4300	stripe_invalid_cvc	"Your card's security code is invalid."
+4301	stripe_invalid_email_address	Invalid email address: %s
+4302	stripe_invalid_expiry_month	"Your card's expiration month is invalid."
+4303	stripe_invalid_expiry_year	"Your card's expiration year is invalid."
+4304	stripe_invalid_owner_name	Your name is invalid.
+4305	stripe_invalid_shipping_information	Invalid Shipping Address
+4306	stripe_invalid_upi_id	Invalid UPI ID
+4308	stripe_klarna_buy_now_pay_later	Buy now or pay later with Klarna.
+4309	stripe_klarna_mandate	"By continuing to Klarna, you allow %1$s to charge your Klarna account for future payments in accordance with their terms and Klarna's terms. You can change this at any time in your Klarna app or by reaching out to %2$s."
+4310	stripe_klarna_pay_later	Pay later with Klarna
+4311	stripe_konbini_confirmation_number_label	Phone
+4312	stripe_label_payment_method	Payment method details
+4313	stripe_link	Link
+4314	stripe_link_card_type_credit	%1$s Credit
+4315	stripe_link_card_type_debit	%1$s Debit
+4316	stripe_link_card_type_prepaid	%1$s Prepaid
+4317	stripe_link_card_type_unknown	%1$s Card
+4318	stripe_link_confirm_payment_title	Confirm payment details
+4319	stripe_link_email_suggestion	Did you mean %1$s? %2$s.
+4320	stripe_link_email_suggestion_update	Yes, update
+4321	stripe_link_log_in_or_sign_up	Log in or sign up
+4322	stripe_link_onramp_carf_declaration_accept_button_text	Accept
+4324	stripe_link_onramp_carf_declaration_screen_title	Declarations
+4327	stripe_link_onramp_kyc_verification_dob_field_title	Date of birth
+4329	stripe_link_onramp_kyc_verification_screen_title	Confirm your information
+4330	stripe_link_onramp_kyc_verification_ssn_field_title	Last 4 digits of SSN
+4331	stripe_link_sign_in_or_sign_up	Sign in or sign up
+4332	stripe_link_sign_up	Agree and continue
+4333	stripe_link_sign_up_header	Fast, secure, 1⁠-⁠click checkout
+4334	stripe_link_sign_up_header_v2	Fast, secure checkout
+4335	stripe_link_sign_up_message	Save your payment information with Link, and securely check out in 1-click on Link-supported sites.
+4336	stripe_link_sign_up_message_v2	Pay faster everywhere Link is accepted.
+4337	stripe_link_sign_up_message_v2_with_brand	Pay faster everywhere %s is accepted.
+4338	stripe_link_sign_up_terms	By continuing you agree to the <terms>Terms</terms> and <privacy>Privacy Policy</privacy>.
+4339	stripe_link_simple_secure_payments	Simple, secure one-click payments
+4340	stripe_link_update_card_confirm_cta	Update card
+4341	stripe_link_update_card_default_card	This is your default
+4343	stripe_link_verification_message	Enter the code sent to %s to use your saved information.
+4344	stripe_link_verification_message_short	Enter the code sent to %s.
+4346	stripe_log_out	Log out of Link
+4347	stripe_log_out_with_brand	Log out of %s
+4348	stripe_name_on_card	Name on card
+4349	stripe_network_error	Network error
+4350	stripe_network_error_message	An error occurred. Check your connection and try again.
+4351	stripe_nfc_expired_error	Card expired. Try another card.
+4352	stripe_nfc_scan_hold_card_behind_phone	Hold card behind phone
+4353	stripe_onelink	Onelink
+4354	stripe_or_enter_manually	or enter manually
+4355	stripe_p24_bank	Przelewy24 Bank
+4356	stripe_pay_button_amount	Pay %s
+4357	stripe_pay_with_link	Pay with Link
+4358	stripe_pay_with_link_format	Pay with %s
+4360	stripe_payment_method_add_new_card	Add new card…
+4361	stripe_payment_method_add_new_fpx	Select Bank Account (FPX)…
+4362	stripe_payment_method_bank	Bank
+4363	stripe_payment_method_debit_or_credit_card	Debit or credit card
+4364	stripe_paymentsheet_ach_continue_mandate	By continuing, you agree to authorize payments pursuant to <terms>these terms</terms>.
+4365	stripe_paymentsheet_ach_save_mandate	By saving your bank account for %s you agree to authorize payments pursuant to <terms>these terms</terms>.
+4366	stripe_paymentsheet_ach_something_went_wrong	"Something went wrong when linking your account.\nPlease try again later."
+4367	stripe_paymentsheet_add_card	Add card
+4368	stripe_paymentsheet_add_new_card	Add new card
+4369	stripe_paymentsheet_add_payment_method_button_label	+ Add
+4370	stripe_paymentsheet_add_payment_method_card_information	Card information
+4371	stripe_paymentsheet_add_payment_method_title	Add your payment information
+4372	stripe_paymentsheet_add_us_bank_account	Add US bank account
+4373	stripe_paymentsheet_added_card	Added card
+4374	stripe_paymentsheet_address_element_primary_button	Save address
+4375	stripe_paymentsheet_address_element_shipping_address	Shipping Address
+4376	stripe_paymentsheet_address_element_use_billing_as_shipping	Use billing address for shipping
+4377	stripe_paymentsheet_bacs_email_mandate	An email will be sent to %s within three business days to confirm the setup of this debit instruction.
+4378	stripe_paymentsheet_bacs_guarantee	Direct Debit Guarantee
+4379	stripe_paymentsheet_bacs_guarantee_format	<a href=%1$s>%2$s</a>
