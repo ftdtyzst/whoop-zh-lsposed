@@ -13,11 +13,12 @@
 ## 当前状态
 
 - 模块包名：`com.whoopzh.module`（应用名「WHOOP 汉化」）
-- 当前版本：**v2.14**（versionCode 25）
+- 当前版本：**v2.15**（versionCode 26）
 - 目标应用：WHOOP **5.484.0**（versionCode 721181）
-- 当前内嵌中英映射：**5891 条**
+- 当前内嵌中英映射：**5899 条**
 - 测试环境：Android 17 / KernelSU + Zygisk LSPosed / xposedApi 102
-- 已在真机验证加载：`entries=5891 hooksOK=14 hooksFailed=0`（`debug=false`）
+- JVM 测试：`TrendContextTest` 49 项、动态规则自测与静态查询通过
+- 上一版 v2.14 已在真机确认：`entries=5891 hooksOK=14 hooksFailed=0`（`debug=false`）；v2.15 构建时 ADB 未连接手机，待在手机上覆盖安装后确认 `entries=5899`
 
 ### 它做什么
 
@@ -31,8 +32,10 @@
   - 校准提示：`Wear WHOOP to sleep for N more nights to ...`
   - 睡眠规划：`Go to bed at 10:35 PM today to maximize your Sleep Consistency tomorrow.`
   - 趋势页：`W/M` 周/月、日期范围、`You spent ...`、`You have burned an average of ...`
-  - 日志日期：`What's happening today, December 30?`
+  - 日志/洞察：`What's happening today, December 30?`、`Confirm your journal entry from ...`、`Your average sleep efficiency this month was ...`、`Log a Strain activity on N or more days this month`
+  - 账户安全：MFA 引导弹窗（`Protect Your Account in Seconds` 等）
   - 卡路里/时长单位、周次日期等
+- 近期补充：恢复/负荷提示、卡路里趋势、MFA、恢复影响因素洞察、睡眠效率趋势、一月启程挑战；跨年与区间日期（`DEC 3, 26 - JAN 1, 27`、`DEC 30 TO DEC 31`）等
 
 模块本身不申请网络权限，不收集或上传数据。可选的诊断开关只把未命中的界面文本写入本机 LSPosed 日志，用于补充词条；详见下文。
 
@@ -47,7 +50,7 @@
 
 ## 安装
 
-1. 从本仓库的 **Releases** 页面下载最新 APK（例如 `WhoopZh-v2.14.apk`）。
+1. 从本仓库的 **Releases** 页面下载最新 APK（例如 `WhoopZh-v2.15.apk`）。
 2. 在已安装 LSPosed 的 Android 设备上安装 APK。覆盖安装时请使用同一签名的包；如果换了签名，需要先卸载旧版。
 3. 打开 LSPosed 管理器 → 模块 → 启用「WHOOP 汉化」。
 4. 在模块作用域中勾选 **WHOOP**（`com.whoop.android`）。
@@ -56,7 +59,7 @@
 
 ```text
 [WhoopZH] handleLoadPackage pkg=com.whoop.android proc=com.whoop.android xposedApi=102 debug=false
-[WhoopZH] installed: entries=5891 hooksOK=14 hooksFailed=0 ...
+[WhoopZH] installed: entries=5899 hooksOK=14 hooksFailed=0 ...
 ```
 
 如果日志里出现 `hook failed:` 或没有任何 `WhoopZH` 记录，请检查 LSPosed 是否启用、作用域是否正确，以及是否真正重启了 WHOOP。

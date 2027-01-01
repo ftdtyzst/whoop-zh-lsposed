@@ -198,6 +198,9 @@ public class MainHook implements IXposedHookLoadPackage {
     private static final java.util.regex.Pattern P_CAL_AVG = java.util.regex.Pattern.compile("^You (?:have )?burned an average of ([\\d,]+) calories (this month|this week|today)\\. Wear your WHOOP consistently to see how this changes over time\\.$");
     private static final java.util.regex.Pattern P_BEDTIME = java.util.regex.Pattern.compile("^Go to bed at (\\d{1,2}):(\\d{2})\\s+(AM|PM)\\s+today to maximize your Sleep Consistency tomorrow\\.$");
     private static final java.util.regex.Pattern P_JOURNAL_DAY = java.util.regex.Pattern.compile("^What[\\u2019']s happening today, (January|February|March|April|May|June|July|August|September|October|November|December) (\\d{1,2})\\?$");
+    private static final java.util.regex.Pattern P_JOURNAL_CONFIRM = java.util.regex.Pattern.compile("^Confirm your journal entry from (January|February|March|April|May|June|July|August|September|October|November|December) (\\d{1,2})(?: - (yesterday|today))?\\.$");
+    private static final java.util.regex.Pattern P_AVG_SLEEP_EFF = java.util.regex.Pattern.compile("^Your average sleep efficiency this month was (\\d+)%\\.(?: Wear your WHOOP to bed each night to track how this changes over time\\.)?$");
+    private static final java.util.regex.Pattern P_STRAIN_ACTIVITY_DAYS = java.util.regex.Pattern.compile("^Log a Strain activity on (\\d+) or more days this month$");
 
     private static String monthFullZh(String m) {
         switch (m) {
@@ -397,6 +400,27 @@ public class MainHook implements IXposedHookLoadPackage {
         mt = P_JOURNAL_DAY.matcher(text);
         if (mt.matches()) {
             return "今天（" + monthFullZh(mt.group(1)) + " 月 " + mt.group(2) + " 日）发生了什么？";
+        }
+        mt = P_JOURNAL_CONFIRM.matcher(text);
+        if (mt.matches()) {
+            String relative = "";
+            if (mt.group(3) != null) {
+                relative = "（" + ("yesterday".equals(mt.group(3)) ? "昨天" : "今天") + "）";
+            }
+            return "确认你 " + monthFullZh(mt.group(1)) + " 月 " + mt.group(2) + " 日"
+                    + relative + "的日志记录。";
+        }
+        mt = P_AVG_SLEEP_EFF.matcher(text);
+        if (mt.matches()) {
+            String base = "本月你的平均睡眠效率为 " + mt.group(1) + "%。";
+            if (text.contains("Wear your WHOOP")) {
+                return base + "每晚佩戴 WHOOP 入睡，观察这一数值随时间的变化。";
+            }
+            return base;
+        }
+        mt = P_STRAIN_ACTIVITY_DAYS.matcher(text);
+        if (mt.matches()) {
+            return "本月至少有 " + mt.group(1) + " 天记录一项负荷活动";
         }
         String trendDate = TrendContext.trendDate(text);
         if (trendDate != null) {

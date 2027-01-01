@@ -29,6 +29,10 @@ public final class TrendContext {
     private static final Pattern TREND_RANGE = Pattern.compile(
             "^(JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC) (\\d{1,2}) - "
                     + "(JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC) (\\d{1,2}), (\\d{2})$");
+    private static final Pattern TREND_RANGE_YEARS = Pattern.compile(
+            "(?i)^([A-Z]{3}) (\\d{1,2}), (\\d{2}) - ([A-Z]{3}) (\\d{1,2}), (\\d{2})$");
+    private static final Pattern MONTH_DAY_TO = Pattern.compile(
+            "(?i)^([A-Z]{3}) (\\d{1,2}) TO ([A-Z]{3}) (\\d{1,2})$");
     private static final Pattern AVG_TODAY = Pattern.compile(
             "^Average does not include today \\(([A-Z][a-z]{2}) (\\d{1,2})\\)$");
     private static final Pattern DAY_MONTH = Pattern.compile(
@@ -78,6 +82,7 @@ public final class TrendContext {
                 || s.equals("\u534a\u5e74")
                 || s.equals("6\u4e2a\u6708")
                 || TREND_RANGE.matcher(s).matches()
+                || TREND_RANGE_YEARS.matcher(s).matches()
                 || AVG_TODAY.matcher(s).matches()
                 || s.contains("\u8d8b\u52bf\u89c6\u56fe")
                 || s.contains("TREND VIEW")
@@ -169,6 +174,29 @@ public final class TrendContext {
             // date instead of in the middle of "12月", keeping both lines balanced.
             return "20" + m.group(5) + "\u5e74" + m1 + "\u6708" + m.group(2) + "\u65e5\n- "
                     + m2 + "\u6708" + m.group(4) + "\u65e5";
+        }
+        m = TREND_RANGE_YEARS.matcher(text);
+        if (m.matches()) {
+            String m1 = monthNumber(m.group(1));
+            String m2 = monthNumber(m.group(4));
+            if (m1 == null || m2 == null) {
+                return null;
+            }
+            String y1 = "20" + m.group(3);
+            String y2 = "20" + m.group(6);
+            String second = y1.equals(y2)
+                    ? m2 + "\u6708" + m.group(5) + "\u65e5"
+                    : y2 + "\u5e74" + m2 + "\u6708" + m.group(5) + "\u65e5";
+            return y1 + "\u5e74" + m1 + "\u6708" + m.group(2) + "\u65e5\n- " + second;
+        }
+        m = MONTH_DAY_TO.matcher(text);
+        if (m.matches()) {
+            String m1 = monthNumber(m.group(1));
+            String m2 = monthNumber(m.group(3));
+            if (m1 == null || m2 == null) {
+                return null;
+            }
+            return m1 + "\u6708" + m.group(2) + "\u65e5\u81f3" + m2 + "\u6708" + m.group(4) + "\u65e5";
         }
         m = AVG_TODAY.matcher(text);
         if (m.matches()) {

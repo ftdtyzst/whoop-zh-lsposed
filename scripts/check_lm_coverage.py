@@ -36,6 +36,12 @@ RAW = [
     r"^You (?:have )?burned an average of [\d,]+ calories (this month|this week|today)\. Wear your WHOOP consistently to see how this changes over time\.$",
     r"^Go to bed at \d{1,2}:\d{2}\s+(AM|PM)\s+today to maximize your Sleep Consistency tomorrow\.$",
     r"^What[’']s happening today, (January|February|March|April|May|June|July|August|September|October|November|December) \d{1,2}\?$",
+    # v2.15: journal confirmation, Trends cross-year range/journal range, sleep efficiency, Strain challenge.
+    r"^Confirm your journal entry from (January|February|March|April|May|June|July|August|September|October|November|December) \d{1,2}(?: - (yesterday|today))?\.$",
+    r"^Your average sleep efficiency this month was \d+%\.(?: Wear your WHOOP to bed each night to track how this changes over time\.)?$",
+    r"^Log a Strain activity on \d+ or more days this month$",
+    r"(?i)^[A-Z]{3} \d{1,2}, \d{2} - [A-Z]{3} \d{1,2}, \d{2}$",
+    r"(?i)^[A-Z]{3} \d{1,2} TO [A-Z]{3} \d{1,2}$",
 ]
 pats = [re.compile(p) for p in RAW]
 

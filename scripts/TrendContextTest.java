@@ -52,6 +52,12 @@ public class TrendContextTest {
         eq("range context W", TrendContext.periodLabel("W", "W"), "周");
         eq("range context M", TrendContext.periodLabel("M", "M"), "月");
 
+        // A cross-year range with a year after each date also identifies Trends.
+        TrendContext.reset();
+        record("DEC 3, 26 - JAN 1, 27", "2026年12月3日\n- 2027年1月1日");
+        eq("year-range context W", TrendContext.periodLabel("W", "W"), "周");
+        eq("year-range context M", TrendContext.periodLabel("M", "M"), "月");
+
         // Footnote marker.
         TrendContext.reset();
         record("Average does not include today (Dec 29)", "平均值不包含今天（12月29日）");
@@ -102,6 +108,9 @@ public class TrendContextTest {
         eq("range DEC 2", TrendContext.trendDate("DEC 2 - DEC 29, 26"), "2026年12月2日\n- 12月29日");
         eq("range JUL 3", TrendContext.trendDate("JUL 3 - DEC 29, 26"), "2026年7月3日\n- 12月29日");
         eq("range single digit start", TrendContext.trendDate("NOV 1 - NOV 7, 26"), "2026年11月1日\n- 11月7日");
+        eq("range cross-year", TrendContext.trendDate("DEC 3, 26 - JAN 1, 27"), "2026年12月3日\n- 2027年1月1日");
+        eq("range same-year", TrendContext.trendDate("DEC 3, 26 - DEC 29, 26"), "2026年12月3日\n- 12月29日");
+        eq("journal date range", TrendContext.trendDate("DEC 30 TO DEC 31"), "12月30日至12月31日");
         eq("avg today", TrendContext.trendDate("Average does not include today (Dec 29)"), "平均值不包含今天（12月29日）");
         eq("day MON", TrendContext.trendDate("MON, DEC 28"), "12月28日（周一）");
         eq("day SUN", TrendContext.trendDate("SUN, DEC 27"), "12月27日（周日）");
